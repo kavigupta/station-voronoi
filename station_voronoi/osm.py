@@ -6,13 +6,13 @@ import time
 
 import requests
 
-MIRRORS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+MIRRORS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+]
 HEADERS = {"User-Agent": "station-voronoi/0.1"}
-STATES = (
-    "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD "
-    "TN TX UT VT VA WA WV WI WY"
-).split()
-AREAS = {state: f'area["ISO3166-2"="US-{state}"][admin_level=4]' for state in STATES} | {"PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
+AREAS = {"US": 'area["ISO3166-1"="US"][admin_level=2]', "PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
 STATION_RAILWAY = ("station", "halt", "tram_stop")
 LINE_ROUTES = ("subway", "light_rail", "tram")
 STATION_FIELDS = [
@@ -39,13 +39,18 @@ def overpass(query, cache_dir):
     if os.path.exists(path):
         with open(path) as f:
             return json.load(f)
-    for attempt in range(8):
-        response = requests.post(MIRRORS[attempt % len(MIRRORS)], data={"data": query}, headers=HEADERS, timeout=900)
-        if response.status_code == 200:
-            break
-        # 429 and 504 mean the server is busy
-        time.sleep(30 * (attempt + 1))
-    response.raise_for_status()
+    for attempt in range(12):
+        try:
+            response = requests.post(MIRRORS[attempt % len(MIRRORS)], data={"data": query}, headers=HEADERS, timeout=900)
+            # a query that runs out of time or memory still answers 200, with the error in a remark
+            if response.status_code == 200 and "runtime error" not in response.json().get("remark", ""):
+                break
+        except (requests.RequestException, ValueError):
+            pass
+        # busy servers answer 429, 502 or 504, or not at all
+        time.sleep(10 * (attempt + 1))
+    else:
+        raise RuntimeError(f"no Overpass mirror answered {query}")
     os.makedirs(cache_dir, exist_ok=True)
     with open(path + ".tmp", "w") as f:
         f.write(response.text)
