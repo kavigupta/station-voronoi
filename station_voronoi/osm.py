@@ -42,9 +42,10 @@ def overpass(query, cache_dir):
     for attempt in range(12):
         try:
             response = requests.post(MIRRORS[attempt % len(MIRRORS)], data={"data": query}, headers=HEADERS, timeout=900)
-            if response.status_code == 200:
+            # a query that runs out of time or memory still answers 200, with the error in a remark
+            if response.status_code == 200 and "runtime error" not in response.json().get("remark", ""):
                 break
-        except requests.RequestException:
+        except (requests.RequestException, ValueError):
             pass
         # busy servers answer 429, 502 or 504, or not at all
         time.sleep(10 * (attempt + 1))
