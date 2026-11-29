@@ -60,3 +60,18 @@ def test_alightings_and_embedded_boxes_are_not_counted():
 def test_lines_in_one_row_are_summed():
     rows = [("Passengers", "May 2025", "Red Line: 1,851 (avg. weekday) Green Line: 883 (avg. weekday)"), ("Passengers", "2019", "9,999")]
     assert wikipedia.boardings(rows) == (1851 + 883, "daily")
+
+
+def test_ranks_and_alternative_units_are_not_counted():
+    rows = [
+        ("Passengers", "undated", "NJ Transit 2025 168 (average weekday) Rank 104 of 153 PATCO 2025 2,079 (average weekday) Rank 3 of 14")
+    ]
+    assert wikipedia.boardings(rows) == (168 + 2079, "daily")
+    rows = [("Passengers", "undated", "47 daily weekday boardings (2025) 11,999 total boardings (2025)")]
+    assert wikipedia.boardings(rows) == (47, "daily")
+    assert wikipedia.boardings([("Passengers", "2014", "55 (weekday), 476 (weekend)")]) == (55, "daily")
+
+
+def test_row_unit_applies_to_counts_without_one():
+    rows = [("Passengers", "2017", "400 boardings 486 alightings (Terminal A) 425 boardings 387 alightings (Terminal B) (weekday average)")]
+    assert wikipedia.boardings(rows) == (825, "daily")

@@ -21,8 +21,8 @@ Q10748806,Maravilla station,141,392.0,daily
 Q1080527,Union Station (Washington Metro),1288,18393.0,daily
 Q108935445,Middlebury station,205,11.8,annual
 Q109135926,Ferrisburgh–Vergennes station,191,5.1,annual
-Q109579435,Amory Street station,283,2000.0,guessed daily
-Q109579626,Babcock Street station,276,2554.0,guessed daily
+Q109579435,Amory Street station,283,2000.0,daily
+Q109579626,Babcock Street station,276,2554.0,daily
 Q109945066,Airport station (Utah Transit Authority),175,,
 Q1100105,Talmadge Hill station,196,432.0,daily
 Q1100162,Manitou station,1029,30.0,guessed daily
@@ -63,7 +63,7 @@ Q11681426,Ellsworth–Federal station,182,,
 Q11681527,Erie–Torresdale station,194,,
 Q11690095,MacArthur station (BART),804,4843.0,daily
 Q11693094,Mission San Diego station,149,,
-Q116957999,Bryson City Depot,198,,
+Q116957999,Bryson City Depot,198,547.9,annual
 Q11704150,Susquehanna–Dauphin station,172,,
 Q12015055,Illinois Terminal,657,349.3,annual
 Q12056116,Delawanna station,241,397.0,daily
@@ -185,10 +185,10 @@ Q14711421,5600 West Old Bingham Highway station,42,,
 Q14711743,Kimballs Lane station,55,,
 Q14711882,Temple Square station,113,,
 Q14712607,Innovation Center station,684,1095.0,daily
-Q14713586,Angle Lake station,445,,
-Q14713788,Lakewood station,282,,
+Q14713586,Angle Lake station,445,5000.0,daily
+Q14713788,Lakewood station,282,209.0,daily
 Q14713814,Mercer Island station,463,,
-Q14713900,South Tacoma station,151,,
+Q14713900,South Tacoma station,151,101.0,daily
 Q14714984,Madison station (Connecticut),277,97.0,daily
 Q14715334,Old Orchard Beach station,240,24.0,annual
 Q14715418,East Somerville station,298,2730.0,daily
@@ -211,7 +211,7 @@ Q15242430,Link Belt station,141,23.0,daily
 Q15253236,Mesta station,30,28.0,daily
 Q15256667,Mount Airy station,121,,
 Q15256858,Mount Joy station (Pennsylvania),206,37.7,annual
-Q15260125,Moylan–Rose Valley station,77,,
+Q15260125,Moylan–Rose Valley station,77,486.0,daily
 Q15260150,Mt. Lebanon station,97,2885.0,daily
 Q15261791,Neshaminy Falls station,129,319.0,daily
 Q15262492,North Avenue station (Light RailLink),96,932.0,daily
@@ -373,7 +373,7 @@ Q1983255,West Farms Square–East Tremont Avenue station,759,3304.7,annual
 Q1984831,170th Street station (IND Concourse Line),441,3230.7,annual
 Q19875961,Central Station (Houston),158,3532.0,daily
 Q19876555,Joliet Gateway Center,860,1091.1,annual; daily
-Q19877115,Shoreline North/185th station,296,,
+Q19877115,Shoreline North/185th station,296,1311.0,daily
 Q19877749,SE Tacoma/Johnson Creek station,61,,
 Q1989092,110th Street station (IRT Lexington Avenue Line),540,6614.2,annual
 Q1993140,New Lots Avenue station (IRT New Lots Line),1175,2937.3,annual
@@ -390,7 +390,7 @@ Q2021516,Mosholu Parkway station,591,4016.0,annual
 Q2024981,75th Street–Elderts Lane station,482,2326.9,annual
 Q2027571,Prince Street station,581,9908.7,annual
 Q20311215,12th Street station (DART),252,,
-Q20313219,BelRed station,161,,
+Q20313219,BelRed station,161,461.0,daily
 Q2033264,23rd Street–Baruch College station,824,16524.3,annual
 Q2033763,Rockaway Avenue station (IRT New Lots Line),408,2698.0,annual
 Q2042249,Bay Ridge–95th Street station,756,3403.6,annual
@@ -406,9 +406,9 @@ Q2069431,182nd–183rd Streets station,395,2650.6,annual
 Q2070847,77th Street station (IRT Lexington Avenue Line),736,18067.7,annual
 Q20709192,Camp Wisdom station,62,472.0,daily
 Q20712278,Oregon Coast Scenic Railroad,963,,
-Q20712294,Spring District station,195,,
-Q20712504,Mountlake Terrace station,393,,
-Q20712543,Shoreline South/148th station,357,,
+Q20712294,Spring District station,195,637.0,daily
+Q20712504,Mountlake Terrace station,393,1612.0,daily
+Q20712543,Shoreline South/148th station,357,1535.0,daily
 Q20714314,38th & Blake station,210,1795.0,daily
 Q20715069,Shiloh Road station,213,,
 Q20715117,UNT Dallas station,98,771.0,daily
@@ -919,7 +919,7 @@ Q302474,Myrtle–Willoughby Avenues station,388,3449.4,annual
 Q3030502,Disneyland Monorail,3344,,
 Q3031699,Kimball station,355,2289.1,guessed annual
 Q3031716,Howard station (CTA),1007,2914.2,guessed annual
-Q3031989,Ogilvie Transportation Center,4003,,
+Q3031989,Ogilvie Transportation Center,4003,106800.0,daily
 Q3031994,LaSalle Street Station,2849,,
 Q3032072,O'Hare station,1093,9077.9,guessed annual
 Q3032235,Diversey station,206,2905.7,guessed annual
@@ -943,9 +943,9 @@ Q3095603,Albany station (Oregon),280,63.2,annual
 Q3095631,Amsterdam station (New York),357,18.8,annual
 Q3095647,Antioch–Pittsburg station,298,48.9,annual
 Q3095691,Auburn station (California),343,12.8,annual
-Q3095725,Edmonds station (Washington),414,,
+Q3095725,Edmonds station (Washington),414,96.0,annual
 Q3095753,Eugene station (Amtrak),457,164.5,annual
-Q3095760,Everett Station,884,,
+Q3095760,Everett Station,884,117.6,annual
 Q3095798,Irvine Transportation Center,483,1038.8,annual; daily
 Q3095811,Oakland–Jack London Square station,1134,337.7,annual
 Q3095815,Oceanside Transit Center,1103,512.8,annual; daily
@@ -1009,7 +1009,7 @@ Q3097760,Solana Beach station,543,278.1,annual
 Q3097798,Lompoc–Surf station,387,13.2,annual
 Q3097811,William F. Walsh Regional Transportation Center,689,221.8,annual
 Q3097873,Ticonderoga station,220,2.4,annual
-Q3097914,Tukwila station,366,,
+Q3097914,Tukwila station,366,123.1,annual
 Q3097955,Ventura station,307,109.5,annual
 Q3098062,Wasco station,202,32.3,annual
 Q3098075,Westport station (New York),213,5.0,annual
@@ -1059,7 +1059,7 @@ Q3345691,Noyes station,252,482.5,guessed annual
 Q3347837,Oak Park station (CTA Blue Line),262,490.6,guessed annual
 Q3347865,Oakton–Skokie station,378,400.3,guessed annual
 Q3372690,Paulina station,201,1485.7,guessed annual
-Q3374785,Baltimore Penn Station,2396,3652.6,guessed annual
+Q3374785,Baltimore Penn Station,2396,1826.3,annual
 Q3376646,Balboa Park station,745,7708.0,daily
 Q3395304,Polk station,192,1864.1,guessed annual
 Q3410720,Pulaski station (CTA Blue Line),265,559.2,guessed annual
@@ -1083,7 +1083,7 @@ Q3539511,Wellington station (MBTA),555,7174.0,daily
 Q3547211,UIC–Halsted station,388,3211.3,guessed annual
 Q3550021,Denver Union Station,4747,24534.1,annual; daily
 Q3550022,Tampa Union Station,1209,199.0,annual
-Q3554388,Van Buren Street station,731,,
+Q3554388,Van Buren Street station,731,10000.0,daily
 Q3561863,Clarendon station,384,3452.0,daily
 Q3562475,Sullivan Square station,674,8305.0,daily
 Q3562508,Community College station,442,4159.0,daily
@@ -1105,7 +1105,7 @@ Q3567469,Western station (CTA Brown Line),273,1813.3,guessed annual
 Q3567470,Western station (CTA Orange Line),145,2085.0,guessed annual
 Q3567471,Western station (CTA Pink Line),140,751.3,guessed annual
 Q3567480,Western station (CTA Blue Line Forest Park branch),250,527.7,guessed annual
-Q3570,Washington Union Station,9541,16466.4,guessed annual
+Q3570,Washington Union Station,9541,8233.2,annual
 Q3660983,Tufts Medical Center station,368,5976.0,daily
 Q3672576,Massachusetts Avenue station,298,5627.0,daily
 Q3675991,Back Bay station,2242,23595.8,annual; daily
@@ -1123,7 +1123,7 @@ Q3952874,Wonderland station,860,6866.0,daily
 Q4027126,Bowdoin station,755,2127.0,daily
 Q4038675,Federal Circle (AirTrain JFK station),8162,,
 Q4042697,Lefferts Boulevard (AirTrain JFK station),8162,,
-Q4044493,Montauk station,994,531.0,daily; guessed daily
+Q4044493,Montauk station,994,55.0,daily
 Q4049823,Southampton station (LIRR),182,72.0,daily
 Q4069171,Aquarium station (MBTA),745,5130.0,daily
 Q4073688,Airport station (GCRTA),405,,
@@ -1285,9 +1285,9 @@ Q4646683,9th Street station (Charlotte),77,,
 Q4646684,Ninth Street station (PATH),713,3429.1,guessed annual
 Q4646685,9th Street–Congress Street station,192,2870.0,daily
 Q4646737,9–10th & Locust station,229,1286.0,daily
-Q4654508,NRG Station,1172,,
+Q4654508,NRG Station,1172,4295.0,daily
 Q4666871,Aberdeen–Matawan station,325,1228.0,daily
-Q4666875,Aberdeen station (Maryland),517,146.2,guessed annual
+Q4666875,Aberdeen station (Maryland),517,73.1,annual
 Q4667859,Abington station,85,376.0,daily
 Q4669684,Absecon station,181,128.0,daily
 Q4678452,Alewife station,1634,11514.0,daily
@@ -1320,7 +1320,7 @@ Q4736954,Altoona Transportation Center,451,30.4,annual
 Q4737340,Alum Rock Transit Center,183,,
 Q4737877,UC San Diego Health East station,95,,
 Q4737884,Alvarado Transportation Center,1238,80.7,annual
-Q4739113,Amagansett station,249,112.0,daily; guessed daily
+Q4739113,Amagansett station,249,20.0,daily
 Q4740750,Amaya Drive station,69,,
 Q4741530,Ambler station,168,1138.0,daily
 Q4742787,America Plaza station,230,,
@@ -1386,7 +1386,7 @@ Q4816352,Atlantic City Rail Terminal,896,446.0,daily
 Q4816554,Atlantic Street station,78,14.0,daily
 Q4816574,Atlantic Terminal,2749,21829.0,daily
 Q4818562,Attleboro station (Massachusetts),311,1220.0,daily
-Q4819233,Auburn station (Sound Transit),204,,
+Q4819233,Auburn station (Sound Transit),204,382.0,daily
 Q4819347,Auburndale station (LIRR),271,2907.0,guessed daily
 Q4819350,Auburndale station (MBTA),177,171.0,daily
 Q4822143,Auraria West station,142,2524.0,daily
@@ -1401,7 +1401,7 @@ Q4833119,APU/Citrus College station,306,744.0,daily
 Q4833120,Azusa Downtown station,280,970.0,daily
 Q4836841,BWI Business District station,114,204.0,daily
 Q4836842,BWI Airport station (Light RailLink),317,994.0,daily
-Q4836843,BWI Rail Station,1403,2496.6,guessed annual
+Q4836843,BWI Rail Station,1403,1248.3,annual
 Q4838490,Babylon station,694,13366.0,guessed daily
 Q4838881,Bachman station,114,2099.0,daily
 Q4839332,Back of the Hill station,300,35.0,daily
@@ -1438,7 +1438,7 @@ Q4874793,Bayshore/NASA station,99,,
 Q4874794,Bayshore station (Caltrain),409,130.0,daily
 Q4874820,Bayside station (LIRR),394,7905.0,guessed daily
 Q4875902,Beacon station,826,2828.0,guessed daily
-Q4875949,Beacon Hill station (Sound Transit),427,,
+Q4875949,Beacon Hill station (Sound Transit),427,3005.0,daily
 Q4876022,Beaconsfield station (MBTA),176,1075.0,daily
 Q4876083,Beagle station,33,26.0,daily
 Q4877315,Beatty Road station,57,,
@@ -1502,7 +1502,7 @@ Q4899506,Beverly Depot,318,1011.0,daily
 Q4899517,Beverly Farms station,100,83.0,daily
 Q4899619,Beverly Shores station,239,47.0,daily
 Q4899852,Beyer Boulevard station,106,,
-Q4903565,Museum Park station,89,,
+Q4903565,Museum Park station,89,192.0,daily
 Q4905947,Big Lake station,185,,
 Q4906551,Big Timber Road/Elgin station,273,699.0,daily
 Q4913571,Biloxi station,392,4.1,annual
@@ -1611,7 +1611,7 @@ Q5035278,Capen Street station,186,41.0,daily
 Q5035831,Capitol/Rice Street station,90,709.0,daily
 Q5035834,Capitol station (Caltrain),153,49.0,daily
 Q5035835,Capitol station (VTA),61,,
-Q5035881,Capitol Hill station,697,,
+Q5035881,Capitol Hill station,697,9715.0,daily
 Q5038020,Carbondale station,571,112.5,annual
 Q5041138,Carle Place station,235,921.0,daily
 Q5041329,Carlinville station,196,12.8,annual
@@ -1738,7 +1738,7 @@ Q5148684,17th Street/SMC station,240,1647.0,daily
 Q5148685,Downtown Santa Monica station,577,4845.0,daily
 Q5148687,Colorado station,85,1641.0,daily
 Q5149600,Columbia station (South Carolina),421,42.6,annual
-Q5149643,Columbia City station,211,,
+Q5149643,Columbia City station,211,2334.0,daily
 Q5149850,Columbia Station (Washington),246,17.1,annual
 Q5149987,Columbus station,437,32.2,annual
 Q5152406,Commerce station (California),341,33.0,daily
@@ -2361,7 +2361,7 @@ Q5882561,Hollywood station (Illinois),190,120.0,daily
 Q5882579,Hollywood/NE 42nd Ave station,192,,
 Q5883670,Holmesburg Junction station,156,471.0,daily
 Q5890675,Homewood station,406,1234.3,annual; daily
-Q5908296,Wilburton station (Sound Transit),224,,
+Q5908296,Wilburton station (Sound Transit),224,276.0,daily
 Q5909399,Hostetter station,70,,
 Q5919683,Pershing Square station,765,4469.0,daily
 Q5919757,Civic Center/Grand Park station,586,2150.0,daily
@@ -2399,7 +2399,7 @@ Q6021555,Indian School/Central Avenue station,53,,
 Q6023370,Indiana Railway Museum,542,,
 Q6028120,Industry station,168,197.0,daily
 Q6035047,Inman Park/Reynoldstown station,209,2525.0,daily
-Q6050198,International District/Chinatown station,831,,
+Q6050198,International District/Chinatown station,831,5701.0,daily
 Q605495,49th Street station (BMT Broadway Line),990,20237.3,annual
 Q6061492,Inwood station (LIRR),210,755.0,daily
 Q6061494,Inwood/Love Field station,211,1006.0,daily
@@ -2462,7 +2462,7 @@ Q6391302,Kenosha station,744,345.0,daily
 Q6391421,115th Street/Kensington station,217,1136.0,daily
 Q6391422,Kensington station (Maryland),421,60.0,daily
 Q6391424,Kensington station (MARTA),312,5950.0,daily
-Q6391588,Kent station (Sound Transit),233,,
+Q6391588,Kent station (Sound Transit),233,397.0,daily
 Q6391931,Kent Street station,352,386.0,daily
 Q6392502,47th Street/Kenwood station,133,94.0,daily
 Q6397893,Kew Gardens station (LIRR),565,1778.0,daily
@@ -2576,7 +2576,7 @@ Q6550919,Lincoln Park station,132,43.0,daily
 Q6552169,Lindbergh Center station,420,8604.0,guessed daily
 Q6552270,Linden station (NJ Transit),334,1924.0,daily
 Q6552386,Lindenhurst station,212,3178.0,guessed daily
-Q6552399,Lindenwold station,649,,
+Q6552399,Lindenwold station,649,2247.0,daily
 Q6554849,Linthicum station,103,443.0,daily
 Q6558993,Lisle station,146,1895.0,daily
 Q657681,East 105th Street station,522,1601.4,annual
@@ -2618,7 +2618,7 @@ Q6708390,Lynbrook station,299,9536.0,daily
 Q6708500,Kemper Street station,500,109.0,annual
 Q6708893,Lynn station,624,470.0,daily
 Q6709453,Lynnfield station,95,,
-Q6709485,Lynnwood City Center station,1205,,
+Q6709485,Lynnwood City Center station,1205,4330.0,daily
 Q6709768,Lyons station,140,223.0,daily
 Q6710352,Lytle station,52,453.0,daily
 Q6716588,MLK Jr. station (CapMetro Rail),93,,
@@ -2760,7 +2760,7 @@ Q6914807,Morton station,115,612.0,daily
 Q6914865,Morton Grove station,157,967.0,daily
 Q6914948,Morton Street station,131,427.0,daily
 Q6919451,Mount Arlington station,293,61.0,daily
-Q6919565,Mount Baker station,289,,
+Q6919565,Mount Baker station,289,2575.0,daily
 Q6921551,Mt. Juliet station,102,,
 Q6921682,Mount Kisco station,196,1445.0,guessed daily
 Q6923062,Mount Prospect station,110,1879.0,daily
@@ -2773,7 +2773,7 @@ Q6925239,Mountain Station,341,227.0,daily
 Q6925317,Mountain View station (NJ Transit),189,34.0,daily
 Q693299,75th Avenue station,721,2097.2,annual
 Q6933265,Muirkirk station (MARC),148,279.0,daily
-Q6933524,Mukilteo station,204,,
+Q6933524,Mukilteo station,204,47.0,daily
 Q6935771,Mundelein station,196,276.0,daily
 Q6936835,Munroe station (Pittsburgh),25,30.0,daily
 Q6939156,Murray Central station,221,,
@@ -2854,7 +2854,7 @@ Q7057144,North Wales station,110,974.0,daily
 Q7057397,North Wilmington station,138,27.0,daily
 Q7057580,"Union Station (Northampton, Massachusetts)",447,53.3,annual
 Q7057721,Northbrook station,140,1259.0,daily
-Q7059440,Northgate station (Sound Transit),594,,
+Q7059440,Northgate station (Sound Transit),594,4213.0,daily
 Q7059620,Northport station,221,2335.0,daily
 Q7059638,Northridge station,347,359.4,annual; daily
 Q7059725,Northside station,130,1389.0,guessed annual
@@ -2911,7 +2911,7 @@ Q7103010,179th Street/Orland Park station,115,208.0,daily
 Q7103029,Orlando Health/Amtrak station,905,393.2,annual; guessed annual
 Q7106364,Osceola station,242,18.6,annual
 Q7107523,Ossining station,407,1656.0,guessed daily
-Q7108560,Othello station,399,,
+Q7108560,Othello station,399,2606.0,daily
 Q7108845,Otisville station,165,,
 Q7110015,Ottumwa station,327,11.7,annual
 Q7113566,Overbrook station,299,774.0,daily
@@ -2974,13 +2974,13 @@ Q7166374,Pepper Road station,51,158.0,daily
 Q7166484,Ball Arena–Elitch Gardens station,261,974.0,daily
 Q7170010,Perryville station,588,128.0,daily
 Q7170810,Perth Amboy station,355,525.0,daily
-Q7182722,Airport Terminal stations (SEPTA),231,1631.0,daily; guessed daily
+Q7182722,Airport Terminal stations (SEPTA),231,1631.0,daily
 Q7185549,Philipse Manor station,434,389.0,guessed daily
 Q7185995,Philmont station,71,595.0,daily
 Q7190543,Picayune station,135,3.4,annual
 Q7195320,Pine Ridge station,49,,
 Q7195808,Pingree Road station,126,707.0,daily
-Q7196793,Pioneer Square station (Sound Transit),620,,
+Q7196793,Pioneer Square station (Sound Transit),620,3558.0,daily
 Q7199190,Pittsburg/Bay Point station,646,2674.0,daily
 Q7200061,Piñero station,90,,
 Q7200676,Plainfield station,325,559.0,daily
@@ -3037,7 +3037,7 @@ Q7259476,111th Street/Pullman station,132,31.0,daily
 Q7260908,Purcell station,138,2.8,annual
 Q7261006,Purdy's station,293,492.0,guessed daily
 Q7261286,Puritas–West 150th station,116,,
-Q7262633,Puyallup station,155,,
+Q7262633,Puyallup station,155,518.0,daily
 Q7268905,Quantico station,523,28.1,annual
 Q7269549,Quatama station,120,,
 Q7270419,Queen Lane station,91,427.0,daily
@@ -3051,7 +3051,7 @@ Q7280014,Radburn station,161,866.0,daily
 Q7281478,Radnor station (SEPTA Regional Rail),16,586.0,daily
 Q7283637,Rahway station,525,2291.0,daily
 Q7284900,Judkins Park station,370,,
-Q7284903,Rainier Beach station,264,,
+Q7284903,Rainier Beach station,264,1778.0,daily
 Q7290197,Ramsey station (NJ Transit),226,352.0,daily
 Q7290198,Ramsey station (Metro Transit),136,,
 Q7290243,Ramsey Route 17 station,376,499.0,daily
@@ -3114,7 +3114,7 @@ Q7338673,Riverton station,70,,
 Q7338787,Riverwalk station,76,,
 Q7338796,Riverway station,256,495.0,daily
 Q7341046,Robbins station,66,65.0,daily
-Q7345848,Robert J. Cabral Station,411,5094.0,guessed daily
+Q7345848,Robert J. Cabral Station,411,7.0,annual
 Q7350121,Robert Street station,62,384.0,daily
 Q7354660,Rock Road station,78,1408.0,daily
 Q7355536,Rockport station,220,140.0,daily
@@ -3125,7 +3125,7 @@ Q7357542,Roebling station,85,,
 Q7359319,Rogers Park station,177,1393.0,daily
 Q7361210,Rolling Road station,153,,
 Q7365733,Ronkonkoma station,1537,15021.0,daily
-Q7366407,Roosevelt station (Sound Transit),423,,
+Q7366407,Roosevelt station (Sound Transit),423,3993.0,daily
 Q7367066,Rosa Parks Transit Station,387,,
 Q7367102,Rosa Parks Hempstead Transit Center,368,2367.0,daily
 Q7368158,Rosedale station (LIRR),303,2476.0,daily
@@ -3155,7 +3155,7 @@ Q7384861,Rydal station,80,,
 Q7384948,Rye station (Metro-North),284,2443.0,daily
 Q7385028,Ryers station,76,357.0,daily
 Q7389488,SDSU Transit Center,428,,
-Q7392027,SODO station (Sound Transit),413,,
+Q7392027,SODO station (Sound Transit),413,2055.0,daily
 Q7396892,Saco Transportation Center,207,71.0,annual
 Q7399365,Sagrado Corazón station,267,,
 Q7401395,Saint James station (VTA),41,,
@@ -3175,7 +3175,7 @@ Q7414795,San Marco station,128,,
 Q7414807,San Marcos Civic Center station,56,,
 Q7414822,San Marcos station,186,14.3,annual
 Q7414857,San Martin station,111,25.0,daily
-Q7415224,San Rafael Transit Center,205,,
+Q7415224,San Rafael Transit Center,205,4500.0,daily
 Q7415405,San Ysidro Transit Center,726,,
 Q7416155,Sanderson station,399,0.4,annual
 Q7416328,Sandia Pueblo station,77,,
@@ -3211,7 +3211,7 @@ Q7432149,School Board station,129,,
 Q7432281,School Lane station,41,,
 Q7432884,Schriever station,173,1.8,annual
 Q7433590,Science Park station (MBTA),408,873.0,daily
-Q7439822,SeaTac/Airport station,839,,
+Q7439822,SeaTac/Airport station,839,10118.0,daily
 Q7439860,Sea Cliff station,175,519.0,daily
 Q7440223,Seabrook station,232,517.0,daily
 Q7440370,Seaford station (LIRR),178,3796.0,daily
@@ -3251,7 +3251,7 @@ Q7565352,South Acton station (MBTA),210,463.0,daily
 Q7565941,South Amboy station,324,675.0,daily
 Q7566077,South Attleboro station,342,19.0,daily
 Q7566232,South Bank station (Pittsburgh),85,141.0,daily
-Q7566294,South Bellevue station,345,,
+Q7566294,South Bellevue station,345,902.0,daily
 Q7566297,South Bend International Airport station,514,227.0,daily
 Q7566299,South Bend station,606,25.6,annual
 Q7566510,South Capitol station,127,,
@@ -3314,7 +3314,7 @@ Q7590044,St. Martins station,90,,
 Q7590578,Saint Mary's Street station,208,1532.0,daily
 Q7591214,St. Paul station (DART),119,2922.0,daily
 Q7591640,St. Rose of Lima Park station,152,,
-Q7596464,Stadium station (Sound Transit),382,,
+Q7596464,Stadium station (Sound Transit),382,2003.0,daily
 Q7596465,Stadium station (MetroLink),282,1180.0,daily
 Q7596466,Stadium station (Utah Transit Authority),77,,
 Q7596495,Stadium Village station,211,1495.0,daily
@@ -3350,7 +3350,7 @@ Q7637729,Summer–Best station,145,642.3,guessed annual
 Q7637753,Summit station (Illinois),339,128.0,annual; daily
 Q7637756,Summit station (NJ Transit),534,2604.0,daily
 Q7637771,Summit Avenue station (MBTA Green Line C branch),306,945.0,daily
-Q7637953,Sumner station,125,,
+Q7637953,Sumner station,125,310.0,daily
 Q76381247,Tecolote Road station,91,,
 Q7638560,Sun Valley station,123,78.0,daily
 Q7640924,Sunnyvale station,353,1770.0,daily
@@ -3366,7 +3366,7 @@ Q7660589,Sylmar/San Fernando station,208,377.0,daily
 Q7662967,Syosset station,263,6041.0,daily
 Q7667715,T&P Station,1218,455.0,daily
 Q7668233,T. F. Green Airport station,577,124.0,daily
-Q7673991,Tacoma Dome Station,952,,
+Q7673991,Tacoma Dome Station,952,1155.2,annual
 Q7674052,Tacony station,132,,
 Q7679009,Talbot Avenue station,136,427.0,daily
 Q7681228,Tamien station,731,243.0,daily
@@ -3430,7 +3430,7 @@ Q7850602,Tualatin station,118,,
 Q7850609,Hillsboro Health District station,59,,
 Q7851021,Tuckahoe station,230,1956.0,guessed daily
 Q7851141,Tucson station,517,34.6,annual
-Q7851881,Tukwila International Boulevard station,549,,
+Q7851881,Tukwila International Boulevard station,549,3880.0,daily
 Q7852306,Tulpehocken station,93,,
 Q7856646,Tuscaloosa station,275,14.7,annual
 Q7856845,Tustin station,187,695.0,daily
@@ -3442,12 +3442,12 @@ Q7861902,Tyvola station,122,,
 Q7864123,UCSF/Chase Center station,282,,
 Q7864688,UH–Downtown station,56,392.0,daily
 Q7875717,Quincy Center station,534,7921.0,daily
-Q7876198,U District station,550,,
+Q7876198,U District station,550,7526.0,daily
 Q7876239,U Street station,522,5592.0,daily
 Q7885326,Union station (NJ Transit),348,1128.0,daily
 Q7885541,Union City station,305,2351.0,daily
 Q7885653,Union Depot (El Paso),681,20.1,annual
-Q7886040,Union Square station (Somerville),609,,
+Q7886040,Union Square station (Somerville),609,3645.0,guessed daily
 Q7886064,"Union Station (Burlington, Vermont)",788,36.3,annual
 Q7886068,"Union Station (Erie, Pennsylvania)",655,25.1,annual
 Q7886071,Kansas City Union Station,3962,225.8,annual
@@ -3467,11 +3467,11 @@ Q7894730,University Heights station,361,5720.0,guessed daily
 Q7894825,University Medical Center station,76,,
 Q7894858,University Park station,339,808.0,daily
 Q7894933,University South Campus station,74,,
-Q7894945,Symphony station (Sound Transit),887,,
+Q7894945,Symphony station (Sound Transit),887,5261.0,daily
 Q7895106,Mt. Royal/MICA station,144,703.0,daily
 Q7895318,University of Dallas station,83,177.0,daily
 Q7895330,University of Denver station,93,999.0,daily
-Q7896563,University of Washington station,679,,
+Q7896563,University of Washington station,679,5827.0,daily
 Q7898298,Uphams Corner station,120,364.0,daily
 Q7898338,Upland station,123,287.0,daily
 Q7898806,Upper Montclair station,200,487.0,daily
@@ -3609,7 +3609,7 @@ Q7988635,Westfield station (NJ Transit),347,1418.0,daily
 Q7988636,Westfield station (Pittsburgh),74,185.0,daily
 Q7988820,Westgate station (Metro Transit),171,656.0,daily
 Q7988865,Westhampton station,179,27.0,daily
-Q7988964,Westlake station (Sound Transit),1327,,
+Q7988964,Westlake station (Sound Transit),1327,12548.0,daily
 Q7989246,Westmont station (Illinois),102,1083.0,daily
 Q7989272,Westmoreland station (DART),105,1771.0,daily
 Q7989583,Westport station (Light RailLink),80,604.0,daily
