@@ -1,6 +1,6 @@
 import argparse
 
-from station_voronoi import osm, pageviews
+from station_voronoi import osm, wikipedia
 
 
 def main():
@@ -9,12 +9,12 @@ def main():
     parser.add_argument("--cache", default="cache")
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("fetch-osm", help="fetch stations and rail transit routes in the US and Puerto Rico")
-    commands.add_parser("fetch-pageviews", help="fetch English Wikipedia views of stations with a Wikidata item")
+    commands.add_parser("fetch-wikipedia", help="fetch English Wikipedia views and infobox boardings of stations with a Wikidata item")
     args = parser.parse_args()
     if args.command == "fetch-osm":
         osm.fetch(args.data, f"{args.cache}/overpass")
-    elif args.command == "fetch-pageviews":
-        pageviews.fetch(args.data, args.cache)
+    elif args.command == "fetch-wikipedia":
+        wikipedia.fetch(args.data, args.cache)
 
 
 if __name__ == "__main__":
