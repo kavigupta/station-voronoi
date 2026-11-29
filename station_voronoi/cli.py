@@ -8,7 +8,7 @@ def main():
     parser.add_argument("--data", default="data")
     parser.add_argument("--cache", default="cache")
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("fetch-osm", help="fetch stations and rail transit routes for every state, Puerto Rico and DC")
+    commands.add_parser("fetch-osm", help="fetch stations and rail transit routes in the US and Puerto Rico")
     args = parser.parse_args()
     if args.command == "fetch-osm":
         osm.fetch(args.data, f"{args.cache}/overpass")

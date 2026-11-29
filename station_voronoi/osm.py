@@ -12,11 +12,7 @@ MIRRORS = [
     "https://overpass.kumi.systems/api/interpreter",
 ]
 HEADERS = {"User-Agent": "station-voronoi/0.1"}
-STATES = (
-    "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD "
-    "TN TX UT VT VA WA WV WI WY"
-).split()
-AREAS = {state: f'area["ISO3166-2"="US-{state}"][admin_level=4]' for state in STATES} | {"PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
+AREAS = {"US": 'area["ISO3166-1"="US"][admin_level=2]', "PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
 STATION_RAILWAY = ("station", "halt", "tram_stop")
 LINE_ROUTES = ("subway", "light_rail", "tram")
 STATION_FIELDS = [
