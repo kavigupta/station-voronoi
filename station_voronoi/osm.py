@@ -6,7 +6,11 @@ import time
 
 import requests
 
-MIRRORS = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"]
+MIRRORS = [
+    "https://overpass-api.de/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+]
 HEADERS = {"User-Agent": "station-voronoi/0.1"}
 STATES = (
     "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD "
@@ -39,13 +43,17 @@ def overpass(query, cache_dir):
     if os.path.exists(path):
         with open(path) as f:
             return json.load(f)
-    for attempt in range(8):
-        response = requests.post(MIRRORS[attempt % len(MIRRORS)], data={"data": query}, headers=HEADERS, timeout=900)
-        if response.status_code == 200:
-            break
-        # 429 and 504 mean the server is busy
-        time.sleep(30 * (attempt + 1))
-    response.raise_for_status()
+    for attempt in range(12):
+        try:
+            response = requests.post(MIRRORS[attempt % len(MIRRORS)], data={"data": query}, headers=HEADERS, timeout=900)
+            if response.status_code == 200:
+                break
+        except requests.RequestException:
+            pass
+        # busy servers answer 429, 502 or 504, or not at all
+        time.sleep(10 * (attempt + 1))
+    else:
+        raise RuntimeError(f"no Overpass mirror answered {query}")
     os.makedirs(cache_dir, exist_ok=True)
     with open(path + ".tmp", "w") as f:
         f.write(response.text)
