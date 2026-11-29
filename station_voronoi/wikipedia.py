@@ -297,8 +297,11 @@ def boardings(rows):
 
 
 def fetch(data_dir, cache_dir):
-    with open(os.path.join(data_dir, "osm_stations.csv")) as f:
-        qids = sorted({row["wikidata"] for row in csv.DictReader(f) if row["wikidata"].startswith("Q")})
+    qids = set()
+    for name in ("osm_stations.csv", "bus_stations.csv"):
+        with open(os.path.join(data_dir, name)) as f:
+            qids |= {row["wikidata"] for row in csv.DictReader(f) if row["wikidata"].startswith("Q")}
+    qids = sorted(qids)
     title = titles(qids, os.path.join(cache_dir, "wikidata"))
     names = sorted(set(title.values()))
     total = {}
