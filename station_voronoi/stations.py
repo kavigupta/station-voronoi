@@ -3,6 +3,7 @@ import re
 
 import numpy as np
 import pandas as pd
+from scipy.optimize import isotonic_regression
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 from scipy.spatial import cKDTree
@@ -11,8 +12,10 @@ EARTH_RADIUS = 6_371_000
 # entries under one name this close are one station, e.g. a station's node, platform way and relation
 SAME_STATION_METERS = 500
 LINE_METERS = 200
+# a stated count this many times what the station's views predict is taken to be a mistake in the infobox
+IMPLAUSIBLE = 100
 STREET = re.compile(r"\b(?:Street|St|Road|Rd|Avenue|Ave|Boulevard|Blvd|Drive|Lane|Way|Place|Parkway|Highway)\b")
-FIELDS = ["station_id", "name", "lon", "lat", "lines", "views", "wikidata", "osm_ids", "dropped"]
+FIELDS = ["station_id", "name", "lon", "lat", "lines", "views", "boardings", "boardings_source", "wikidata", "osm_ids", "dropped"]
 
 
 def unit_xyz(lon, lat):
@@ -40,11 +43,16 @@ def why_dropped(entries):
     )
 
 
-def group(entries, views):
+def group(entries, wiki):
     """One row per station: entries sharing a name within SAME_STATION_METERS of each other."""
     xyz = unit_xyz(entries.lon.values, entries.lat.values)
     pairs = [(i, j) for i, j in cKDTree(xyz).query_pairs(SAME_STATION_METERS) if entries.name.iat[i] == entries.name.iat[j]]
-    entries = entries.assign(station=components(len(entries), pairs), views=entries.wikidata.map(views).fillna(0).astype(int))
+    entries = entries.assign(
+        station=components(len(entries), pairs),
+        views=entries.wikidata.map(wiki.views).fillna(0).astype(int),
+        boardings=entries.wikidata.map(wiki.boardings),
+        boardings_source=entries.wikidata.map(wiki.boardings_unit).fillna(""),
+    )
     # the entry with the most views supplies the wikidata item
     entries = entries.sort_values(["station", "views"], ascending=[True, False])
     return entries.groupby("station", sort=False).agg(
@@ -52,9 +60,31 @@ def group(entries, views):
         lon=("lon", "mean"),
         lat=("lat", "mean"),
         views=("views", "max"),
+        boardings=("boardings", "first"),
+        boardings_source=("boardings_source", "first"),
         wikidata=("wikidata", "first"),
         osm_ids=("osm_key", lambda keys: " ".join(sorted(keys))),
     )
+
+
+def views_fit(views, boardings):
+    """Boardings predicted from views by the nondecreasing fit of log boardings on log views."""
+    known = np.isfinite(boardings) & (boardings > 0)
+    x, y = np.log1p(views[known]), np.log(boardings[known])
+    order = np.argsort(x, kind="stable")
+    fit = isotonic_regression(y[order]).x
+    # equal views must get one estimate, so the fit is averaged over ties before interpolating
+    xs, inverse = np.unique(x[order], return_inverse=True)
+    ys = np.bincount(inverse, fit) / np.bincount(inverse)
+    return np.exp(np.interp(np.log1p(views), xs, ys))
+
+
+def impute_boardings(views, boardings):
+    """Boardings, and whether each was estimated from views because it was missing or implausible."""
+    predicted = views_fit(views, boardings)
+    estimated = ~(boardings > 0) | (boardings > IMPLAUSIBLE * predicted)
+    predicted = views_fit(views, np.where(estimated, np.nan, boardings))
+    return np.where(estimated, predicted, boardings), estimated
 
 
 def line_groups(stops):
@@ -78,12 +108,19 @@ def build(data_dir):
     entries[["lon", "lat"]] = entries[["lon", "lat"]].astype(float)
     entries["osm_key"] = entries.osm_type + "/" + entries.osm_id
     stops = pd.read_csv(os.path.join(data_dir, "line_stops.csv"))
-    views = pd.read_csv(os.path.join(data_dir, "pageviews.csv")).set_index("wikidata").views
+    wiki = pd.read_csv(os.path.join(data_dir, "wikipedia.csv")).set_index("wikidata")
 
     reason = why_dropped(entries)
-    stations = group(entries[reason == ""].reset_index(drop=True), views)
+    stations = group(entries[reason == ""].reset_index(drop=True), wiki)
     stations["lines"] = count_lines(stations, stops)
     stations["dropped"] = np.where(stations.name.str.contains(STREET) & (stations.lines < 2), "street name, not a transfer", "")
+    boardings, estimated = impute_boardings(stations.views.values, stations.boardings.values)
+    stations["boardings"] = boardings.round(1)
+    stations["boardings_source"] = np.where(
+        stations.boardings_source == "",
+        "estimated from views",
+        np.where(estimated, "estimated from views, infobox implausible", stations.boardings_source),
+    )
     dropped = entries[reason != ""].assign(dropped=reason[reason != ""], lines=0, views=0, osm_ids=lambda e: e.osm_key)
     table = pd.concat([stations, dropped], ignore_index=True)
     table = table.sort_values(["dropped", "lat", "lon", "name"]).reset_index(drop=True)
