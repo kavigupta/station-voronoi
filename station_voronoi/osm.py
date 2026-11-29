@@ -15,7 +15,21 @@ STATES = (
 AREAS = {state: f'area["ISO3166-2"="US-{state}"][admin_level=4]' for state in STATES} | {"PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
 STATION_RAILWAY = ("station", "halt", "tram_stop")
 LINE_ROUTES = ("subway", "light_rail", "tram")
-STATION_FIELDS = ["osm_type", "osm_id", "name", "lon", "lat", "railway", "network", "operator", "wikidata", "usage", "disused", "historic"]
+STATION_FIELDS = [
+    "osm_type",
+    "osm_id",
+    "name",
+    "lon",
+    "lat",
+    "railway",
+    "station",
+    "network",
+    "operator",
+    "wikidata",
+    "usage",
+    "disused",
+    "historic",
+]
 STOP_FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
 
 
@@ -63,6 +77,7 @@ def station_rows(elements):
                 lon=point["lon"],
                 lat=point["lat"],
                 railway=tags["railway"],
+                station=tags.get("station", ""),
                 network=tags.get("network", ""),
                 operator=tags.get("operator", ""),
                 wikidata=tags.get("wikidata", ""),
