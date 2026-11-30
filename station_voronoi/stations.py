@@ -15,7 +15,7 @@ LINE_METERS = 200
 # a stated count this many times what the station's views predict is taken to be a mistake in the infobox
 IMPLAUSIBLE = 100
 STREET = re.compile(r"\b(?:Street|St|Road|Rd|Avenue|Ave|Boulevard|Blvd|Drive|Lane|Way|Place|Parkway|Highway)\b")
-FIELDS = ["station_id", "name", "lon", "lat", "lines", "views", "boardings", "boardings_source", "wikidata", "osm_ids", "dropped"]
+FIELDS = ["station_id", "name", "mode", "lon", "lat", "lines", "views", "boardings", "boardings_source", "wikidata", "osm_ids", "dropped"]
 
 
 def unit_xyz(lon, lat):
@@ -67,6 +67,18 @@ def group(entries, wiki):
     )
 
 
+def bus_stations(bus, rail_items, wiki):
+    """Bus stations whose Wikidata item is not also a rail station's."""
+    bus = bus[~bus.wikidata.isin(rail_items)]
+    return bus.assign(
+        views=bus.wikidata.map(wiki.views).fillna(0).astype(int),
+        boardings=bus.wikidata.map(wiki.boardings),
+        boardings_source=bus.wikidata.map(wiki.boardings_unit).fillna(""),
+        osm_ids="",
+        lines=0,
+    )
+
+
 def views_fit(views, boardings):
     """Boardings predicted from views by the nondecreasing fit of log boardings on log views."""
     known = np.isfinite(boardings) & (boardings > 0)
@@ -114,14 +126,20 @@ def build(data_dir):
     stations = group(entries[reason == ""].reset_index(drop=True), wiki)
     stations["lines"] = count_lines(stations, stops)
     stations["dropped"] = np.where(stations.name.str.contains(STREET) & (stations.lines < 2), "street name, not a transfer", "")
-    boardings, estimated = impute_boardings(stations.views.values, stations.boardings.values)
+    bus = bus_stations(pd.read_csv(os.path.join(data_dir, "bus_stations.csv")), entries.wikidata, wiki)
+    stations = pd.concat([stations.assign(mode="rail"), bus.assign(mode="bus", dropped="")], ignore_index=True)
+    # bus and rail ridership relate to views differently, so each mode gets its own fit
+    boardings, estimated = np.empty(len(stations)), np.empty(len(stations), bool)
+    for mode in ("rail", "bus"):
+        rows = (stations["mode"] == mode).values
+        boardings[rows], estimated[rows] = impute_boardings(stations.views.values[rows], stations.boardings.values[rows])
     stations["boardings"] = boardings.round(1)
     stations["boardings_source"] = np.where(
         stations.boardings_source == "",
         "estimated from views",
         np.where(estimated, "estimated from views, infobox implausible", stations.boardings_source),
     )
-    dropped = entries[reason != ""].assign(dropped=reason[reason != ""], lines=0, views=0, osm_ids=lambda e: e.osm_key)
+    dropped = entries[reason != ""].assign(dropped=reason[reason != ""], mode="rail", lines=0, views=0, osm_ids=lambda e: e.osm_key)
     table = pd.concat([stations, dropped], ignore_index=True)
     table = table.sort_values(["dropped", "lat", "lon", "name"]).reset_index(drop=True)
     table["station_id"] = np.arange(len(table))

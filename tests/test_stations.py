@@ -52,3 +52,10 @@ def test_missing_boardings_follow_views_monotonically():
     assert 20 < result[3] < 200
     assert result[4] == pytest.approx(2000)
     assert result[5] == pytest.approx(20)
+
+
+def test_bus_stations_skip_rail_items():
+    bus = pd.DataFrame({"wikidata": ["Q1", "Q9"], "name": ["Davis busway", "Nubian"], "lon": [0.0, 1.0], "lat": [0.0, 1.0]})
+    wiki = pd.DataFrame({"views": [50, 876], "boardings": [None, 3128.0], "boardings_unit": [None, "daily"]}, index=["Q1", "Q9"])
+    found = stations.bus_stations(bus, pd.Series(["Q1", ""]), wiki)
+    assert found[["name", "views", "boardings", "boardings_source", "lines"]].values.tolist() == [["Nubian", 876, 3128.0, "daily", 0]]
