@@ -1,6 +1,5 @@
-from station_voronoi.sparql import sparql
+from station_voronoi.net import WIKIDATA, sparql
 
-ENDPOINT = "https://query.wikidata.org/sparql"
 BUS_STATION, BUS_STOP = "Q494829", "Q953806"
 QUERY = f"""
 SELECT ?item (SAMPLE(?label) AS ?name) (SAMPLE(?loc) AS ?point) WHERE {{
@@ -24,4 +23,4 @@ def rows(bindings):
 
 
 def bus_stops(cache_dir):
-    return rows(sparql(ENDPOINT, QUERY, cache_dir)["results"]["bindings"])
+    return rows(sparql(WIKIDATA, QUERY, cache_dir))
