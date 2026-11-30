@@ -68,13 +68,26 @@ def group(entries, wiki):
 
 
 def bus_stations(bus, rail_items, wiki):
-    """Bus stations whose Wikidata item is not also a rail station's."""
-    bus = bus[~bus.wikidata.isin(rail_items)]
-    return bus.assign(
-        views=bus.wikidata.map(wiki.views).fillna(0).astype(int),
-        boardings=bus.wikidata.map(wiki.boardings),
-        boardings_source=bus.wikidata.map(wiki.boardings_unit).fillna(""),
-        osm_ids="",
+    """One row per Wikidata item of the bus stops that is not a rail station's and has an English article."""
+    bus = bus[~bus.wikidata.isin(rail_items) & bus.wikidata.isin(wiki.index)]
+    # an item's OpenStreetMap objects, when it has any, give its name and position
+    in_osm = bus.wikidata.isin(bus.wikidata[bus.source == "osm"])
+    bus = bus[(bus.source == "osm") | ~in_osm].sort_values(["wikidata", "osm_type", "osm_id"])
+    xyz = unit_xyz(bus.lon.values, bus.lat.values)
+    center = pd.DataFrame(xyz).groupby(bus.wikidata.values).transform("mean").values
+    # items tagged on objects far apart are agencies or streets, not stops
+    spread = pd.Series(np.linalg.norm(xyz - center, axis=1)).groupby(bus.wikidata.values).max()
+    bus = bus[bus.wikidata.map(spread).values <= SAME_STATION_METERS]
+    grouped = bus.groupby("wikidata", as_index=False).agg(
+        name=("name", "first"),
+        lon=("lon", "mean"),
+        lat=("lat", "mean"),
+        osm_ids=("osm_key", lambda keys: " ".join(k for k in keys if k != "/")),
+    )
+    return grouped.assign(
+        views=grouped.wikidata.map(wiki.views).fillna(0).astype(int),
+        boardings=grouped.wikidata.map(wiki.boardings),
+        boardings_source=grouped.wikidata.map(wiki.boardings_unit).fillna(""),
         lines=0,
     )
 
@@ -116,16 +129,17 @@ def count_lines(stations, stops):
 
 
 def build(data_dir):
-    entries = pd.read_csv(os.path.join(data_dir, "osm_stations.csv"), dtype=str, keep_default_na=False)
-    entries[["lon", "lat"]] = entries[["lon", "lat"]].astype(float)
-    entries["osm_key"] = entries.osm_type + "/" + entries.osm_id
+    all_stops = pd.read_csv(os.path.join(data_dir, "stops.csv"), dtype=str, keep_default_na=False)
+    all_stops[["lon", "lat"]] = all_stops[["lon", "lat"]].astype(float)
+    all_stops["osm_key"] = all_stops.osm_type + "/" + all_stops.osm_id
+    entries = all_stops[all_stops.railway != ""].reset_index(drop=True)
     stops = pd.read_csv(os.path.join(data_dir, "line_stops.csv"))
     wiki = pd.read_csv(os.path.join(data_dir, "wikipedia.csv")).set_index("wikidata")
 
     reason = why_dropped(entries)
     stations = group(entries[reason == ""].reset_index(drop=True), wiki)
     stations["lines"] = count_lines(stations, stops)
-    bus = bus_stations(pd.read_csv(os.path.join(data_dir, "bus_stations.csv")), entries.wikidata, wiki)
+    bus = bus_stations(all_stops[(all_stops.railway == "") & (all_stops.bus == "yes")], entries.wikidata, wiki)
     stations = pd.concat([stations.assign(mode="rail"), bus.assign(mode="bus")], ignore_index=True)
     stations["dropped"] = np.where(stations.name.str.contains(STREET) & (stations.lines < 2), "street name, not a transfer", "")
     # bus and rail ridership relate to views differently, so each mode gets its own fit

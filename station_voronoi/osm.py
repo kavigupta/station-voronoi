@@ -2,9 +2,13 @@ import csv
 import hashlib
 import json
 import os
+import re
 import time
 
 import requests
+
+from station_voronoi import wikidata
+from station_voronoi.sparql import sparql
 
 MIRRORS = [
     "https://overpass-api.de/api/interpreter",
@@ -13,9 +17,26 @@ MIRRORS = [
 ]
 HEADERS = {"User-Agent": "station-voronoi/0.1"}
 AREAS = {"US": 'area["ISO3166-1"="US"][admin_level=2]', "PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
+QLEVER = "https://qlever.dev/api/osm-planet"
+# relations 148838 and 4422604 are the US and Puerto Rico
+BUS_QUERY = """
+PREFIX osmkey: <https://www.openstreetmap.org/wiki/Key:>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX ogc: <http://www.opengis.net/rdf#>
+PREFIX osmrel: <https://www.openstreetmap.org/relation/>
+SELECT DISTINCT ?osm ?name ?wd ?wkt ?railway ?network ?operator WHERE {
+  VALUES ?country { osmrel:148838 osmrel:4422604 }
+  { ?osm osmkey:highway "bus_stop" } UNION { ?osm osmkey:amenity "bus_station" } UNION { ?osm osmkey:bus "yes" }
+  ?osm osmkey:wikidata ?wd ; osmkey:name ?name ; ogc:sfIntersects ?country ; geo:hasGeometry/geo:asWKT ?wkt .
+  OPTIONAL { ?osm osmkey:railway ?railway }
+  OPTIONAL { ?osm osmkey:network ?network }
+  OPTIONAL { ?osm osmkey:operator ?operator }
+}
+"""
 STATION_RAILWAY = ("station", "halt", "tram_stop")
 LINE_ROUTES = ("subway", "light_rail", "tram")
-STATION_FIELDS = [
+FIELDS = [
+    "source",
     "osm_type",
     "osm_id",
     "name",
@@ -23,6 +44,7 @@ STATION_FIELDS = [
     "lat",
     "railway",
     "station",
+    "bus",
     "network",
     "operator",
     "wikidata",
@@ -30,7 +52,7 @@ STATION_FIELDS = [
     "disused",
     "historic",
 ]
-STOP_FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
+LINE_STOP_FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
 
 
 def overpass(query, cache_dir):
@@ -63,6 +85,36 @@ def stations_query(area):
     return f'[out:json][timeout:900];{area}->.a;nwr["railway"~"^({railway})$"](area.a);out center tags;'
 
 
+def bus_rows(cache_dir):
+    """Named bus stops, stations and platforms with a Wikidata item, from QLever, since Overpass times out filtering every US bus stop."""
+    bindings = sparql(QLEVER, BUS_QUERY, cache_dir)["results"]["bindings"]
+    rows = []
+    for b in bindings:
+        osm_type, osm_id = b["osm"]["value"].rsplit("/", 2)[1:]
+        lon, lat = centroid(b["wkt"]["value"])
+        tags = {k: b[k]["value"] for k in ("railway", "network", "operator") if k in b}
+        rows.append(
+            dict(
+                source="osm",
+                osm_type=osm_type,
+                osm_id=int(osm_id),
+                name=b["name"]["value"],
+                lon=lon,
+                lat=lat,
+                bus="yes",
+                wikidata=b["wd"]["value"],
+                **tags,
+            )
+        )
+    return rows
+
+
+def centroid(wkt):
+    """The mean of a WKT geometry's vertices, which is close enough to its center for a stop."""
+    xy = [float(v) for v in re.findall(r"-?\d+(?:\.\d+)?", wkt)]
+    return sum(xy[0::2]) / (len(xy) // 2), sum(xy[1::2]) / (len(xy) // 2)
+
+
 def routes_query(area):
     routes = "|".join(LINE_ROUTES)
     return f'[out:json][timeout:900];{area}->.a;rel["route"~"^({routes})$"](area.a)->.r;.r out body;node(r.r);out;'
@@ -76,13 +128,15 @@ def station_rows(elements):
             continue
         rows.append(
             dict(
+                source="osm",
                 osm_type=e["type"],
                 osm_id=e["id"],
                 name=tags.get("name", ""),
                 lon=point["lon"],
                 lat=point["lat"],
-                railway=tags["railway"],
+                railway=tags.get("railway", ""),
                 station=tags.get("station", ""),
+                bus="yes" if tags.get("highway") == "bus_stop" or tags.get("amenity") == "bus_station" or tags.get("bus") == "yes" else "",
                 network=tags.get("network", ""),
                 operator=tags.get("operator", ""),
                 wikidata=tags.get("wikidata", ""),
@@ -120,19 +174,22 @@ def stop_rows(elements):
 
 def write_csv(path, rows, fields, key):
     """Writes rows without duplicates, sorted by `key` so reruns give identical files."""
-    unique = {tuple(row[f] for f in key): row for row in rows}
+    unique = {tuple(row.get(f, "") for f in key): row for row in rows}
     os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
     with open(path, "w", newline="") as f:
-        writer = csv.DictWriter(f, fields, lineterminator="\n")
+        writer = csv.DictWriter(f, fields, restval="", lineterminator="\n")
         writer.writeheader()
         writer.writerows(unique[k] for k in sorted(unique))
 
 
 def fetch(data_dir, cache_dir):
-    stations, stops = [], []
+    stops, line_stops = wikidata.bus_stops(os.path.join(cache_dir, "sparql")), []
     for name, area in AREAS.items():
         print(f"fetching {name}", flush=True)
-        stations += station_rows(overpass(stations_query(area), cache_dir)["elements"])
-        stops += stop_rows(overpass(routes_query(area), cache_dir)["elements"])
-    write_csv(os.path.join(data_dir, "osm_stations.csv"), stations, STATION_FIELDS, ("osm_type", "osm_id"))
-    write_csv(os.path.join(data_dir, "line_stops.csv"), stops, STOP_FIELDS, ("route_id", "node_id"))
+        overpass_cache = os.path.join(cache_dir, "overpass")
+        stops += station_rows(overpass(stations_query(area), overpass_cache)["elements"])
+        line_stops += stop_rows(overpass(routes_query(area), overpass_cache)["elements"])
+    rail = {(r["osm_type"], r["osm_id"]) for r in stops if r["source"] == "osm"}
+    stops += [r for r in bus_rows(os.path.join(cache_dir, "sparql")) if (r["osm_type"], r["osm_id"]) not in rail]
+    write_csv(os.path.join(data_dir, "stops.csv"), stops, FIELDS, ("source", "osm_type", "osm_id", "wikidata"))
+    write_csv(os.path.join(data_dir, "line_stops.csv"), line_stops, LINE_STOP_FIELDS, ("route_id", "node_id"))

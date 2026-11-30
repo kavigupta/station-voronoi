@@ -54,8 +54,18 @@ def test_missing_boardings_follow_views_monotonically():
     assert result[5] == pytest.approx(20)
 
 
-def test_bus_stations_skip_rail_items():
-    bus = pd.DataFrame({"wikidata": ["Q1", "Q9"], "name": ["Davis busway", "Nubian"], "lon": [0.0, 1.0], "lat": [0.0, 1.0]})
-    wiki = pd.DataFrame({"views": [50, 876], "boardings": [None, 3128.0], "boardings_unit": [None, "daily"]}, index=["Q1", "Q9"])
+def test_bus_stations_prefer_osm_and_skip_rail_and_spread_items():
+    rows = [
+        ("wikidata", "", "", "Davis busway", 0.0, "Q1"),
+        ("wikidata", "", "", "Nubian station", 1.0, "Q9"),
+        ("osm", "node", "5", "Nubian", 1.001, "Q9"),
+        ("osm", "node", "6", "Stop A", 2.0, "Q7"),
+        ("osm", "node", "7", "Stop B", 2.1, "Q7"),
+    ]
+    bus = pd.DataFrame(rows, columns=["source", "osm_type", "osm_id", "name", "lon", "wikidata"]).assign(lat=0.0)
+    bus["osm_key"] = bus.osm_type + "/" + bus.osm_id
+    wiki = pd.DataFrame(
+        {"views": [50, 876, 3], "boardings": [None, 3128.0, None], "boardings_unit": [None, "daily", None]}, index=["Q1", "Q9", "Q7"]
+    )
     found = stations.bus_stations(bus, pd.Series(["Q1", ""]), wiki)
-    assert found[["name", "views", "boardings", "boardings_source", "lines"]].values.tolist() == [["Nubian", 876, 3128.0, "daily", 0]]
+    assert found[["name", "lon", "osm_ids", "views", "boardings", "lines"]].values.tolist() == [["Nubian", 1.001, "node/5", 876, 3128.0, 0]]
