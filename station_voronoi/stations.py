@@ -125,9 +125,9 @@ def build(data_dir):
     reason = why_dropped(entries)
     stations = group(entries[reason == ""].reset_index(drop=True), wiki)
     stations["lines"] = count_lines(stations, stops)
-    stations["dropped"] = np.where(stations.name.str.contains(STREET) & (stations.lines < 2), "street name, not a transfer", "")
     bus = bus_stations(pd.read_csv(os.path.join(data_dir, "bus_stations.csv")), entries.wikidata, wiki)
-    stations = pd.concat([stations.assign(mode="rail"), bus.assign(mode="bus", dropped="")], ignore_index=True)
+    stations = pd.concat([stations.assign(mode="rail"), bus.assign(mode="bus")], ignore_index=True)
+    stations["dropped"] = np.where(stations.name.str.contains(STREET) & (stations.lines < 2), "street name, not a transfer", "")
     # bus and rail ridership relate to views differently, so each mode gets its own fit
     boardings, estimated = np.empty(len(stations)), np.empty(len(stations), bool)
     for mode in ("rail", "bus"):
