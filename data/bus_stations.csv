@@ -1,4 +1,5 @@
 wikidata,name,lon,lat
+Q126110,Greyhound Bus Terminal,-77.0275,38.90055556
 Q267973,Canoga station,-118.597,34.1906
 Q537041,Nubian station,-71.084,42.3295
 Q1190614,Port Authority Bus Terminal,-73.991111111,40.756666666
@@ -10,6 +11,7 @@ Q3101988,George Washington Bridge Bus Station,-73.938333,40.848889
 Q3736904,Ruggles station,-71.0892,42.3366
 Q4549626,140th Street,-93.2175,44.748
 Q4549843,147th Street,-93.2177,44.7352
+Q4551620,165th Street Bus Terminal,-73.7955,40.7075
 Q4635922,37th Street / USC,-118.28,34.0175
 Q4638396,I-35W & 46th Street station,-93.274784,44.919674
 Q4638400,46th Street,-93.2199,44.9207
@@ -42,6 +44,7 @@ Q5056898,Cedar Street station,-72.7544,41.6964
 Q5061678,Central Pointe,-111.896796973,40.723468122
 Q5086171,Charlotte Transportation Center,-80.841389,35.225
 Q5090033,Bellingham Square station,-71.0342,42.3957
+Q5123369,City Point Bus Terminal,-71.03146,42.33855
 Q5124080,Cityplace/Uptown,-96.793154,32.805621
 Q5124880,Clackamas Town Center Transit Center,-122.567678,45.435605
 Q5130844,Clearfield,-112.013889,41.094722
@@ -129,6 +132,7 @@ Q6939156,Murray Central,-111.895,40.6601
 Q6939402,Murray North,-111.894,40.6768
 Q7018265,Newington Junction station,-72.736944,41.715278
 Q7050651,Nordhoff,-118.59696,34.23554
+Q7055715,North Irving Transit Center,-96.9338,32.8763
 Q7055790,North Killingsworth Street,-122.682222,45.562778
 Q7055976,North Lombard Transit Center,-122.682222,45.577222
 Q7056557,North Rosa Parks Way,-122.682222,45.57
@@ -137,6 +141,7 @@ Q7057802,Northeast 82nd Avenue,-122.57824,45.533388
 Q7059440,Northgate,-122.328,47.7031
 Q7059895,Northwest 6th & Davis Street,-122.67645,45.52414
 Q7060167,Northwest Plano Park & Ride,-96.8282,33.0705
+Q7075964,Ocean City Tenth Street Station,-74.5786,39.2789
 Q7079923,Ogden Central Station,-111.980556,41.224444
 Q7085261,Old Town / Chinatown,-122.671389,45.525
 Q7101131,Oregon City Transit Center,-122.604333,45.360083
@@ -152,6 +157,7 @@ Q7148202,Patsaouras Transit Plaza,-118.23305556,34.05527778
 Q7182708,Philadelphia Greyhound Terminal,-75.1571,39.9529
 Q7196676,Pioneer Courthouse / Southwest 6th Stop,-122.67877,45.51873
 Q7196793,Pioneer Square,-122.330556,47.601944
+Q7204105,Pleasant View,-112.010556,41.3075
 Q7252771,Provo Central,-111.660833,40.225556
 Q7303754,Red Bird Transit Center,-96.8557,32.6803
 Q7330939,Richmond Parkway Transit Center,-122.31622,37.985991
@@ -201,8 +207,10 @@ Q7911924,Vallejo Station,-122.263,38.1008
 Q7912015,Valley College,-118.422,34.1719
 Q7913554,Van Nuys,-118.449,34.1805
 Q7972221,Washington Square Transit Center,-122.7788,45.4527
+Q7974519,Watertown Yard,-71.1855,42.3643
 Q7984725,West Chester Transportation Center,-75.6074,39.9579
 Q7985590,West Jordan City Center,-111.936,40.6049
+Q7986753,West Valley Central,-111.9591,40.6944
 Q8022288,Willow Creek / Southwest 185th Avenue Transit Center,-122.870193,45.517264
 Q8033259,Woods Cross,-111.903056,40.880556
 Q8034225,Worcester Square station,-71.0758,42.3374
@@ -215,6 +223,7 @@ Q12072622,Weehawken Port Imperial,-74.0129,40.7759
 Q14680769,Veterans Way/College Avenue,-111.936,33.426
 Q14681891,Eastridge Transit Center,-121.810935,37.327922
 Q14681935,Emeryville station,-122.292477,37.840682
+Q14684246,Warner Center,-118.601,34.1804
 Q14686023,Lynx Central Station,-81.3809,28.5485
 Q14708935,Interstate / Rose Quarter,-122.668,45.5303
 Q14709071,Millikan Way,-122.821,45.4953
@@ -249,7 +258,9 @@ Q19460068,Government Center,-77.43309,37.5405
 Q19460590,Blytheville Greyhound Bus Station,-89.9081,35.9281
 Q19580731,Hermitage-Meadow,-77.4755168,37.5604681
 Q19582616,Willow Lawn,-77.497277777,37.584555555
+Q19650906,Ann Arbor Bus Depot,-83.74928056,42.28164722
 Q19867558,Scott's Addition,-77.474037,37.565414
+Q19877007,Milwaukie Transit Center,-122.640484008,45.444821175
 Q19877749,Southeast Tacoma Street/Johnson Creek,-122.637649,45.46283
 Q19877788,VCU–VUU station,-77.450516,37.550751
 Q19878063,Staples Mill,-77.493577,37.581563
@@ -263,6 +274,7 @@ Q20967691,Southeast 17th Avenue and Holgate Boulevard,-122.648431,45.49117
 Q20967692,Southeast 17th & Rhine MAX Station,-122.648123,45.498182
 Q20967693,Southeast Park Street,-122.635134,45.430684
 Q20967698,South Waterfront/SW Moody,-122.671898,45.502616
+Q22023329,Mount Timpanogos Transit Center,-111.6766,40.2762
 Q22713708,White Plains TransCenter,-73.773611111,41.033888888
 Q23137277,Petersburg Trailways Bus Station,-77.40166667,37.22805556
 Q24259735,King of Prussia Transit Center,-75.392778,40.089444
