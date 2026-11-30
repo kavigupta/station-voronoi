@@ -4,22 +4,21 @@ import re
 
 from station_voronoi import wikidata
 from station_voronoi.cached_queries import QLEVER_OSM, overpass, sparql
+from station_voronoi.regions import REGIONS
 
-AREAS = {"US": 'area["ISO3166-1"="US"][admin_level=2]', "PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
-# relations 148838 and 4422604 are the US and Puerto Rico
-BUS_QUERY = """
+BUS_QUERY = f"""
 PREFIX osmkey: <https://www.openstreetmap.org/wiki/Key:>
 PREFIX geo: <http://www.opengis.net/ont/geosparql#>
 PREFIX ogc: <http://www.opengis.net/rdf#>
 PREFIX osmrel: <https://www.openstreetmap.org/relation/>
-SELECT DISTINCT ?osm ?name ?wd ?wkt ?railway ?network ?operator WHERE {
-  VALUES ?country { osmrel:148838 osmrel:4422604 }
-  { ?osm osmkey:highway "bus_stop" } UNION { ?osm osmkey:amenity "bus_station" } UNION { ?osm osmkey:bus "yes" }
+SELECT DISTINCT ?osm ?name ?wd ?wkt ?railway ?network ?operator WHERE {{
+  VALUES ?country {{ {' '.join(f'osmrel:{r.osm_relation}' for r in REGIONS)} }}
+  {{ ?osm osmkey:highway "bus_stop" }} UNION {{ ?osm osmkey:amenity "bus_station" }} UNION {{ ?osm osmkey:bus "yes" }}
   ?osm osmkey:wikidata ?wd ; osmkey:name ?name ; ogc:sfIntersects ?country ; geo:hasGeometry/geo:asWKT ?wkt .
-  OPTIONAL { ?osm osmkey:railway ?railway }
-  OPTIONAL { ?osm osmkey:network ?network }
-  OPTIONAL { ?osm osmkey:operator ?operator }
-}
+  OPTIONAL {{ ?osm osmkey:railway ?railway }}
+  OPTIONAL {{ ?osm osmkey:network ?network }}
+  OPTIONAL {{ ?osm osmkey:operator ?operator }}
+}}
 """
 STATION_RAILWAY = ("station", "halt", "tram_stop")
 LINE_ROUTES = ("subway", "light_rail", "tram")
@@ -41,6 +40,10 @@ FIELDS = [
     "historic",
 ]
 ROUTE_FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
+
+
+def area(region):
+    return f'area["ISO3166-1"="{region.iso}"][admin_level=2]'
 
 
 def stations_query(area):
@@ -146,11 +149,11 @@ def write_csv(path, rows, fields, key):
 
 def fetch(data_dir, cache_dir):
     stops, routes = wikidata.bus_stops(os.path.join(cache_dir, "sparql")), []
-    for name, area in AREAS.items():
-        print(f"fetching {name}", flush=True)
+    for region in REGIONS:
+        print(f"fetching {region.iso}", flush=True)
         overpass_cache = os.path.join(cache_dir, "overpass")
-        stops += station_rows(overpass(stations_query(area), overpass_cache)["elements"])
-        routes += route_rows(overpass(routes_query(area), overpass_cache)["elements"])
+        stops += station_rows(overpass(stations_query(area(region)), overpass_cache)["elements"])
+        routes += route_rows(overpass(routes_query(area(region)), overpass_cache)["elements"])
     rail = {(r["osm_type"], r["osm_id"]) for r in stops if r["source"] == "osm"}
     stops += [r for r in bus_rows(os.path.join(cache_dir, "sparql")) if (r["osm_type"], r["osm_id"]) not in rail]
     write_csv(os.path.join(data_dir, "stops.csv"), stops, FIELDS, ("source", "osm_type", "osm_id", "wikidata"))
