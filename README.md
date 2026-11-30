@@ -1,14 +1,54 @@
 # station-voronoi
 
+
 ## Install
 
 ```
 pip install -e .
 ```
 
-## Data
+## Steps
 
-Each step reads the previous steps' files in `data/` and writes its own there.
+Each step reads earlier steps' files in `data/` and writes its own there.
 
-- `station-voronoi fetch-stops` writes `stops.csv`, every stop that might be a station, and `routes.csv`, the stops of every subway, light rail and tram route in the US and Puerto Rico. `stops.csv` has every OpenStreetMap rail station, halt and tram stop; every named OpenStreetMap bus stop, bus station or bus platform with a Wikidata item, found through QLever's OpenStreetMap endpoint; and every Wikidata bus station or bus stop with coordinates and an English Wikipedia article. `source` says where each row came from, and `bus` marks the bus ones.
-- `station-voronoi fetch-wikipedia` writes `wikipedia.csv`, the English Wikipedia views over the last 60 days of each stop with a Wikidata item, and the daily boardings in its infobox. Counts given per year or month are converted to per day, and Amtrak's counts, which include alightings, are halved. `boardings_unit` says how each count's unit was decided: stated (`daily`, `monthly`, `annual`) or, when the infobox doesn't say, guessed from its size (`guessed annual` at 20,000 or more, else `guessed daily`).
+### `station-voronoi fetch-stops`
+
+Covers the US and Puerto Rico.
+
+`stops.csv`: one row per possible station.
+
+- Sources:
+  - OpenStreetMap rail stations, halts and tram stops
+  - OpenStreetMap bus stops, stations and platforms with a name and a Wikidata item, via QLever
+  - Wikidata bus stations and stops with coordinates and an English Wikipedia article
+- Columns:
+  - `source`: `osm` or `wikidata`
+  - `osm_type`, `osm_id`: OpenStreetMap object (blank for Wikidata rows)
+  - `name`, `lon`, `lat`
+  - `railway`: `station`, `halt`, `tram_stop`, or blank for bus
+  - `station`: OpenStreetMap `station` tag, e.g. `subway`
+  - `bus`: `yes` for bus stops
+  - `network`, `operator`, `wikidata`
+  - `usage`: OpenStreetMap `usage` tag, e.g. `tourism`
+  - `disused`: `yes` if tagged disused or abandoned
+  - `historic`: `yes` if tagged as a historic railway station
+
+`routes.csv`: one row per stop of each subway, light rail and tram route.
+
+- `route_id`: OpenStreetMap route relation
+- `route`: `subway`, `light_rail` or `tram`
+- `ref`: route ref, or name
+- `node_id`, `lon`, `lat`: the stop
+
+### `station-voronoi fetch-wikipedia`
+
+`wikipedia.csv`: one row per Wikidata item in `stops.csv` with an English article.
+
+- `wikidata`, `title`
+- `views`: page views over the last 60 days
+- `boardings`: daily boardings from the infobox, or blank
+  - yearly and monthly counts converted to daily
+  - Amtrak counts halved, since they include alightings
+- `boardings_unit`:
+  - stated: `daily`, `monthly` or `annual`
+  - unstated: `guessed annual` at 20,000 or more, else `guessed daily`
