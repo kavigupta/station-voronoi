@@ -16,7 +16,6 @@ SELECT ?item (SAMPLE(?label) AS ?name) (SAMPLE(?loc) AS ?point) WHERE {{
   ?item wdt:P31 ?kind; wdt:P17 wd:Q30; wdt:P625 ?loc.
   ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
   ?item rdfs:label ?label. FILTER(lang(?label) = "en")
-  FILTER NOT EXISTS {{ ?item wdt:P576|wdt:P3999 [] }}
 }}
 GROUP BY ?item
 """
