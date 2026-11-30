@@ -1,23 +1,11 @@
 import csv
-import hashlib
-import json
 import os
 import re
-import time
-
-import requests
 
 from station_voronoi import wikidata
-from station_voronoi.sparql import sparql
+from station_voronoi.net import QLEVER_OSM, overpass, sparql
 
-MIRRORS = [
-    "https://overpass-api.de/api/interpreter",
-    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-    "https://overpass.kumi.systems/api/interpreter",
-]
-HEADERS = {"User-Agent": "station-voronoi/0.1"}
 AREAS = {"US": 'area["ISO3166-1"="US"][admin_level=2]', "PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
-QLEVER = "https://qlever.dev/api/osm-planet"
 # relations 148838 and 4422604 are the US and Puerto Rico
 BUS_QUERY = """
 PREFIX osmkey: <https://www.openstreetmap.org/wiki/Key:>
@@ -55,31 +43,6 @@ FIELDS = [
 LINE_STOP_FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
 
 
-def overpass(query, cache_dir):
-    """The JSON response to `query`, cached in `cache_dir` by the query's hash."""
-    path = os.path.join(cache_dir, hashlib.sha256(query.encode()).hexdigest() + ".json")
-    if os.path.exists(path):
-        with open(path) as f:
-            return json.load(f)
-    for attempt in range(12):
-        try:
-            response = requests.post(MIRRORS[attempt % len(MIRRORS)], data={"data": query}, headers=HEADERS, timeout=900)
-            # a query that runs out of time or memory still answers 200, with the error in a remark
-            if response.status_code == 200 and "runtime error" not in response.json().get("remark", ""):
-                break
-        except (requests.RequestException, ValueError):
-            pass
-        # busy servers answer 429, 502 or 504, or not at all
-        time.sleep(10 * (attempt + 1))
-    else:
-        raise RuntimeError(f"no Overpass mirror answered {query}")
-    os.makedirs(cache_dir, exist_ok=True)
-    with open(path + ".tmp", "w") as f:
-        f.write(response.text)
-    os.replace(path + ".tmp", path)
-    return response.json()
-
-
 def stations_query(area):
     railway = "|".join(STATION_RAILWAY)
     return f'[out:json][timeout:900];{area}->.a;nwr["railway"~"^({railway})$"](area.a);out center tags;'
@@ -87,9 +50,8 @@ def stations_query(area):
 
 def bus_rows(cache_dir):
     """Named bus stops, stations and platforms with a Wikidata item, from QLever, since Overpass times out filtering every US bus stop."""
-    bindings = sparql(QLEVER, BUS_QUERY, cache_dir)["results"]["bindings"]
     rows = []
-    for b in bindings:
+    for b in sparql(QLEVER_OSM, BUS_QUERY, cache_dir):
         osm_type, osm_id = b["osm"]["value"].rsplit("/", 2)[1:]
         lon, lat = centroid(b["wkt"]["value"])
         tags = {k: b[k]["value"] for k in ("railway", "network", "operator") if k in b}
