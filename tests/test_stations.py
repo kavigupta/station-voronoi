@@ -5,19 +5,19 @@ import pytest
 from station_voronoi import stations
 
 
-def stops_frame(rows):
+def routes_frame(rows):
     return pd.DataFrame(rows, columns=["route_id", "node_id", "lon", "lat"])
 
 
 def test_interlined_routes_are_one_line():
     # routes 1 and 2 share node 10 somewhere, route 3 never shares a node
-    stops = stops_frame([(1, 10, 0, 0), (2, 10, 0, 0), (2, 11, 0, 0.01), (3, 12, 0, 0.01)])
+    stops = routes_frame([(1, 10, 0, 0), (2, 10, 0, 0), (2, 11, 0, 0.01), (3, 12, 0, 0.01)])
     line = stations.line_groups(stops)
     assert line[0] == line[1] == line[2] != line[3]
 
 
 def test_count_lines_within_radius():
-    stops = stops_frame([(1, 10, 0, 0), (2, 11, 0, 0.001), (3, 12, 0, 0.01)])
+    stops = routes_frame([(1, 10, 0, 0), (2, 11, 0, 0.001), (3, 12, 0, 0.01)])
     places = pd.DataFrame({"lon": [0.0], "lat": [0.0]})
     # 0.001 degrees of latitude is about 111 m, 0.01 is about 1.1 km
     assert stations.count_lines(places, stops).tolist() == [2]

@@ -40,7 +40,7 @@ FIELDS = [
     "disused",
     "historic",
 ]
-LINE_STOP_FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
+ROUTE_FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
 
 
 def stations_query(area):
@@ -110,7 +110,7 @@ def station_rows(elements):
     return rows
 
 
-def stop_rows(elements):
+def route_rows(elements):
     """One row per node member of each route relation."""
     nodes = {e["id"]: e for e in elements if e["type"] == "node"}
     rows = []
@@ -145,13 +145,13 @@ def write_csv(path, rows, fields, key):
 
 
 def fetch(data_dir, cache_dir):
-    stops, line_stops = wikidata.bus_stops(os.path.join(cache_dir, "sparql")), []
+    stops, routes = wikidata.bus_stops(os.path.join(cache_dir, "sparql")), []
     for name, area in AREAS.items():
         print(f"fetching {name}", flush=True)
         overpass_cache = os.path.join(cache_dir, "overpass")
         stops += station_rows(overpass(stations_query(area), overpass_cache)["elements"])
-        line_stops += stop_rows(overpass(routes_query(area), overpass_cache)["elements"])
+        routes += route_rows(overpass(routes_query(area), overpass_cache)["elements"])
     rail = {(r["osm_type"], r["osm_id"]) for r in stops if r["source"] == "osm"}
     stops += [r for r in bus_rows(os.path.join(cache_dir, "sparql")) if (r["osm_type"], r["osm_id"]) not in rail]
     write_csv(os.path.join(data_dir, "stops.csv"), stops, FIELDS, ("source", "osm_type", "osm_id", "wikidata"))
-    write_csv(os.path.join(data_dir, "line_stops.csv"), line_stops, LINE_STOP_FIELDS, ("route_id", "node_id"))
+    write_csv(os.path.join(data_dir, "routes.csv"), routes, ROUTE_FIELDS, ("route_id", "node_id"))

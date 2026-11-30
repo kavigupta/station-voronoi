@@ -112,18 +112,17 @@ def impute_boardings(views, boardings):
     return np.where(estimated, predicted, boardings), estimated
 
 
-def line_groups(stops):
+def line_groups(routes):
     """Each stop's line, with routes that share any stop node (interlined routes) as one line."""
-    routes = stops.route_id.values
-    ids, route_index = np.unique(routes, return_inverse=True)
-    by_node = pd.Series(route_index).groupby(stops.node_id.values).unique()
+    ids, route_index = np.unique(routes.route_id.values, return_inverse=True)
+    by_node = pd.Series(route_index).groupby(routes.node_id.values).unique()
     pairs = {(a[0], b) for a in by_node for b in a[1:]}
     return ids[components(len(ids), pairs)][route_index]
 
 
-def count_lines(stations, stops):
-    line = line_groups(stops)
-    tree = cKDTree(unit_xyz(stops.lon.values, stops.lat.values))
+def count_lines(stations, routes):
+    line = line_groups(routes)
+    tree = cKDTree(unit_xyz(routes.lon.values, routes.lat.values))
     near = tree.query_ball_point(unit_xyz(stations.lon.values, stations.lat.values), LINE_METERS)
     return np.array([len(set(line[i])) for i in near])
 
@@ -133,12 +132,12 @@ def build(data_dir):
     all_stops[["lon", "lat"]] = all_stops[["lon", "lat"]].astype(float)
     all_stops["osm_key"] = all_stops.osm_type + "/" + all_stops.osm_id
     entries = all_stops[all_stops.railway != ""].reset_index(drop=True)
-    stops = pd.read_csv(os.path.join(data_dir, "line_stops.csv"))
+    routes = pd.read_csv(os.path.join(data_dir, "routes.csv"))
     wiki = pd.read_csv(os.path.join(data_dir, "wikipedia.csv")).set_index("wikidata")
 
     reason = why_dropped(entries)
     stations = group(entries[reason == ""].reset_index(drop=True), wiki)
-    stations["lines"] = count_lines(stations, stops)
+    stations["lines"] = count_lines(stations, routes)
     bus = bus_stations(all_stops[(all_stops.railway == "") & (all_stops.bus == "yes")], entries.wikidata, wiki)
     stations = pd.concat([stations.assign(mode="rail"), bus.assign(mode="bus")], ignore_index=True)
     stations["dropped"] = np.where(stations.name.str.contains(STREET) & (stations.lines < 2), "street name, not a transfer", "")
