@@ -1,4 +1,4 @@
-from station_voronoi.net import WIKIDATA, sparql
+from station_voronoi.cached_queries import WIKIDATA, sparql
 
 BUS_STATION, BUS_STOP = "Q494829", "Q953806"
 QUERY = f"""
