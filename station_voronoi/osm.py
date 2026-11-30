@@ -3,7 +3,7 @@ import os
 import re
 
 from station_voronoi import wikidata
-from station_voronoi.net import QLEVER_OSM, overpass, sparql
+from station_voronoi.cached_queries import QLEVER_OSM, overpass, sparql
 
 AREAS = {"US": 'area["ISO3166-1"="US"][admin_level=2]', "PR": 'area["ISO3166-1"="PR"][admin_level=2]'}
 # relations 148838 and 4422604 are the US and Puerto Rico
