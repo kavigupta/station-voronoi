@@ -1,15 +1,79 @@
 # station-voronoi
 
+
 ## Install
 
 ```
 pip install -e .
 ```
 
-## Data
+## Steps
 
-Each step reads the previous steps' files in `data/` and writes its own there.
+Each step reads earlier steps' files in `data/` and writes its own there.
 
-- `station-voronoi fetch-stops` writes `stops.csv`, every stop that might be a station, and `routes.csv`, the stops of every subway, light rail and tram route in the US and Puerto Rico. `stops.csv` has every OpenStreetMap rail station, halt and tram stop; every named OpenStreetMap bus stop, bus station or bus platform with a Wikidata item, found through QLever's OpenStreetMap endpoint; and every Wikidata bus station or bus stop with coordinates and an English Wikipedia article. `source` says where each row came from, and `bus` marks the bus ones.
-- `station-voronoi fetch-wikipedia` writes `wikipedia.csv`, the English Wikipedia views over the last 60 days of each stop with a Wikidata item, and the daily boardings in its infobox. Counts given per year or month are converted to per day, and Amtrak's counts, which include alightings, are halved. `boardings_unit` says how each count's unit was decided: stated (`daily`, `monthly`, `annual`) or, when the infobox doesn't say, guessed from its size (`guessed annual` at 20,000 or more, else `guessed daily`).
-- `station-voronoi stations` writes `stations.csv`. OpenStreetMap entries with the same name within 500 m are one station, and `lines` counts the subway, light rail and tram lines with a stop within 200 m, with routes that share a stop counted as one line. Each station has its infobox boardings, or where there are none, boardings estimated from its views by a nondecreasing fit of log boardings on log views. A count more than 100 times what its views predict is taken to be an infobox mistake and estimated instead. Bus stops in `stops.csv` are added with `mode` `bus` and no lines, so street-named ones are dropped too, one per Wikidata item with an English article that isn't also a rail station's. Items tagged on OpenStreetMap objects more than 500 m apart are skipped, since those are agencies or streets. Missing bus boardings come from a separate fit on bus stations. `boardings_source` is the infobox unit or says the count was estimated. Rows with a `dropped` reason are kept for reference but are not stations.
+### `station-voronoi fetch-stops`
+
+Covers the US and Puerto Rico.
+
+`stops.csv`: one row per possible station.
+
+- Sources:
+  - OpenStreetMap rail stations, halts and tram stops
+  - OpenStreetMap bus stops, stations and platforms with a name and a Wikidata item, via QLever
+  - Wikidata bus stations and stops with coordinates and an English Wikipedia article
+- Columns:
+  - `source`: `osm` or `wikidata`
+  - `osm_type`, `osm_id`: OpenStreetMap object (blank for Wikidata rows)
+  - `name`, `lon`, `lat`
+  - `railway`: `station`, `halt`, `tram_stop`, or blank for bus
+  - `station`: OpenStreetMap `station` tag, e.g. `subway`
+  - `bus`: `yes` for bus stops
+  - `network`, `operator`, `wikidata`
+  - `usage`: OpenStreetMap `usage` tag, e.g. `tourism`
+  - `disused`: `yes` if tagged disused or abandoned
+  - `historic`: `yes` if tagged as a historic railway station
+
+`routes.csv`: one row per stop of each subway, light rail and tram route.
+
+- `route_id`: OpenStreetMap route relation
+- `route`: `subway`, `light_rail` or `tram`
+- `ref`: route ref, or name
+- `node_id`, `lon`, `lat`: the stop
+
+### `station-voronoi fetch-wikipedia`
+
+`wikipedia.csv`: one row per Wikidata item in `stops.csv` with an English article.
+
+- `wikidata`, `title`
+- `views`: page views over the last 60 days
+- `boardings`: daily boardings from the infobox, or blank
+  - yearly and monthly counts converted to daily
+  - Amtrak counts halved, since they include alightings
+- `boardings_unit`:
+  - stated: `daily`, `monthly` or `annual`
+  - unstated: `guessed annual` at 20,000 or more, else `guessed daily`
+
+### `station-voronoi stations`
+
+`stations.csv`: one row per station.
+
+- Rail: OpenStreetMap rail entries with the same name within 500 m
+- Bus: one per Wikidata item, skipping items that
+  - are also a rail station's
+  - have no English article
+  - are tagged on OpenStreetMap objects over 500 m apart (agencies, streets)
+- Columns:
+  - `station_id`
+  - `name`, `lon`, `lat`
+  - `mode`: `rail` or `bus`
+  - `lines`: lines in `routes.csv` with a stop within 200 m; routes sharing a stop are one line; 0 for bus
+  - `views`
+  - `boardings`: from the infobox, else estimated
+    - estimate: nondecreasing fit of log boardings on log views, fit separately for rail and bus
+    - infobox counts over 100× the estimate are replaced by it
+  - `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
+  - `wikidata`
+  - `osm_ids`: space-separated `type/id`s
+  - `dropped`: blank for stations; otherwise one of
+    - `no name`, `tourist railway`, `disused`, `historic`, `miniature railway`
+    - `street name, not a transfer`: named after a street, with under 2 lines
