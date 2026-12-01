@@ -12,7 +12,7 @@ PREFIX geo: <http://www.opengis.net/ont/geosparql#>
 PREFIX ogc: <http://www.opengis.net/rdf#>
 PREFIX osmrel: <https://www.openstreetmap.org/relation/>
 SELECT DISTINCT ?osm ?name ?wd ?wkt ?railway ?network ?operator WHERE {{
-  VALUES ?country {{ {' '.join(f'osmrel:{r.osm_relation}' for r in REGIONS)} }}
+  VALUES ?country {{ {" ".join(f"osmrel:{r.osm_relation}" for r in REGIONS)} }}
   {{ ?osm osmkey:highway "bus_stop" }} UNION {{ ?osm osmkey:amenity "bus_station" }} UNION {{ ?osm osmkey:bus "yes" }}
   ?osm osmkey:wikidata ?wd ; osmkey:name ?name ; ogc:sfIntersects ?country ; geo:hasGeometry/geo:asWKT ?wkt .
   OPTIONAL {{ ?osm osmkey:railway ?railway }}
