@@ -21,7 +21,6 @@ SELECT DISTINCT ?osm ?name ?wd ?wkt ?railway ?network ?operator WHERE {{
 }}
 """
 STATION_RAILWAY = ("station", "halt", "tram_stop")
-LINE_ROUTES = ("subway", "light_rail", "tram")
 FIELDS = [
     "source",
     "osm_type",
@@ -39,11 +38,6 @@ FIELDS = [
     "disused",
     "historic",
 ]
-ROUTE_FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
-
-
-def area(region):
-    return f'area["ISO3166-1"="{region.iso}"][admin_level=2]'
 
 
 def stations_query(area):
@@ -80,11 +74,6 @@ def centroid(wkt):
     return sum(xy[0::2]) / (len(xy) // 2), sum(xy[1::2]) / (len(xy) // 2)
 
 
-def routes_query(area):
-    routes = "|".join(LINE_ROUTES)
-    return f'[out:json][timeout:900];{area}->.a;rel["route"~"^({routes})$"](area.a)->.r;.r out body;node(r.r);out;'
-
-
 def station_rows(elements):
     rows = []
     for e in elements:
@@ -113,30 +102,6 @@ def station_rows(elements):
     return rows
 
 
-def route_rows(elements):
-    """One row per node member of each route relation."""
-    nodes = {e["id"]: e for e in elements if e["type"] == "node"}
-    rows = []
-    for r in elements:
-        if r["type"] != "relation":
-            continue
-        tags = r.get("tags", {})
-        for m in r.get("members", []):
-            if m["type"] == "node" and m["ref"] in nodes:
-                node = nodes[m["ref"]]
-                rows.append(
-                    dict(
-                        route_id=r["id"],
-                        route=tags.get("route", ""),
-                        ref=tags.get("ref") or tags.get("name", ""),
-                        node_id=node["id"],
-                        lon=node["lon"],
-                        lat=node["lat"],
-                    )
-                )
-    return rows
-
-
 def write_csv(path, rows, fields, key):
     """Writes rows without duplicates, sorted by `key` so reruns give identical files."""
     unique = {tuple(row.get(f, "") for f in key): row for row in rows}
@@ -148,13 +113,10 @@ def write_csv(path, rows, fields, key):
 
 
 def fetch(data_dir, cache_dir):
-    stops, routes = wikidata.bus_stops(os.path.join(cache_dir, "sparql")), []
+    stops = wikidata.bus_stops(os.path.join(cache_dir, "sparql"))
     for region in REGIONS:
         print(f"fetching {region.iso}", flush=True)
-        overpass_cache = os.path.join(cache_dir, "overpass")
-        stops += station_rows(overpass(stations_query(area(region)), overpass_cache)["elements"])
-        routes += route_rows(overpass(routes_query(area(region)), overpass_cache)["elements"])
+        stops += station_rows(overpass(stations_query(region.overpass_area), os.path.join(cache_dir, "overpass"))["elements"])
     rail = {(r["osm_type"], r["osm_id"]) for r in stops if r["source"] == "osm"}
     stops += [r for r in bus_rows(os.path.join(cache_dir, "sparql")) if (r["osm_type"], r["osm_id"]) not in rail]
     write_csv(os.path.join(data_dir, "stops.csv"), stops, FIELDS, ("source", "osm_type", "osm_id", "wikidata"))
-    write_csv(os.path.join(data_dir, "routes.csv"), routes, ROUTE_FIELDS, ("route_id", "node_id"))

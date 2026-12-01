@@ -1,6 +1,5 @@
 # station-voronoi
 
-
 ## Install
 
 ```
@@ -33,7 +32,9 @@ Covers the US and Puerto Rico.
   - `disused`: `yes` if tagged disused or abandoned
   - `historic`: `yes` if tagged as a historic railway station
 
-`routes.csv`: one row per stop of each subway, light rail and tram route.
+### `station-voronoi fetch-routes`
+
+`routes.csv`: one row per stop of each subway, light rail and tram route in the US and Puerto Rico.
 
 - `route_id`: OpenStreetMap route relation
 - `route`: `subway`, `light_rail` or `tram`
