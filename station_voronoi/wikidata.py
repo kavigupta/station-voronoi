@@ -5,7 +5,7 @@ BUS_STATION, BUS_STOP = "Q494829", "Q953806"
 QUERY = f"""
 SELECT ?item (SAMPLE(?label) AS ?name) (SAMPLE(?loc) AS ?point) WHERE {{
   VALUES ?kind {{ wd:{BUS_STATION} wd:{BUS_STOP} }}
-  VALUES ?country {{ {' '.join(f'wd:{r.wikidata}' for r in REGIONS)} }}
+  VALUES ?country {{ {" ".join(f"wd:{r.wikidata}" for r in REGIONS)} }}
   ?item wdt:P31 ?kind; wdt:P17 ?country; wdt:P625 ?loc.
   ?article schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>.
   ?item rdfs:label ?label. FILTER(lang(?label) = "en")
