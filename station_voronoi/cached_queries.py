@@ -60,3 +60,19 @@ def sparql(endpoint, query, cache_dir):
         response.raise_for_status()
 
     return cached(query, cache_dir, download)["results"]["bindings"]
+
+
+def mediawiki(url, params, cache_dir, post=False):
+    def download():
+        for attempt in range(6):
+            if post:
+                response = requests.post(url, data=params, headers=HEADERS, timeout=120)
+            else:
+                response = requests.get(url, params=params, headers=HEADERS, timeout=60)
+            if response.status_code != 429:
+                break
+            time.sleep(10 * (attempt + 1))
+        response.raise_for_status()
+        return response.text
+
+    return cached(json.dumps([url, sorted(params.items())]), cache_dir, download)

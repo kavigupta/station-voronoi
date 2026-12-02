@@ -53,6 +53,7 @@ Covers the US and Puerto Rico.
 - `boardings_unit`:
   - stated: `daily`, `monthly` or `annual`
   - unstated: `guessed annual` at 20,000 or more, else `guessed daily`
+  - joined with `; ` when the infobox has counts for several systems, which are summed
 
 ### `station-voronoi stations`
 

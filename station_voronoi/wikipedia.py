@@ -1,14 +1,10 @@
 import csv
-import hashlib
 import html.parser
-import json
 import os
 import re
-import time
 
-import requests
+from station_voronoi.cached_queries import mediawiki
 
-HEADERS = {"User-Agent": "station-voronoi/0.1 (https://github.com/kavigupta/station-voronoi)"}
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 WIKIPEDIA = "https://en.wikipedia.org/w/api.php"
 DAYS = 60
@@ -20,29 +16,6 @@ UNDATED = "undated"
 STATION_INFOBOX = re.compile(r"\{\{\s*Infobox[ _](station|NYCS|New York City Subway station)\s*[|\n]", re.I)
 
 
-def get(url, params, cache_dir, post=False):
-    """The JSON response to a request, cached in `cache_dir` by its parameters."""
-    key = json.dumps([url, sorted(params.items())])
-    path = os.path.join(cache_dir, hashlib.sha256(key.encode()).hexdigest() + ".json")
-    if os.path.exists(path):
-        with open(path) as f:
-            return json.load(f)
-    for attempt in range(6):
-        if post:
-            response = requests.post(url, data=params, headers=HEADERS, timeout=120)
-        else:
-            response = requests.get(url, params=params, headers=HEADERS, timeout=60)
-        if response.status_code != 429:
-            break
-        time.sleep(10 * (attempt + 1))
-    response.raise_for_status()
-    os.makedirs(cache_dir, exist_ok=True)
-    with open(path + ".tmp", "w") as f:
-        f.write(response.text)
-    os.replace(path + ".tmp", path)
-    return response.json()
-
-
 def titles(qids, cache_dir):
     """English Wikipedia title of each Wikidata item that has one."""
     result = {}
@@ -50,7 +23,7 @@ def titles(qids, cache_dir):
         params = dict(
             action="wbgetentities", ids="|".join(qids[i : i + WIKIDATA_BATCH]), props="sitelinks", sitefilter="enwiki", format="json"
         )
-        for qid, entity in get(WIKIDATA, params, cache_dir)["entities"].items():
+        for qid, entity in mediawiki(WIKIDATA, params, cache_dir)["entities"].items():
             link = entity.get("sitelinks", {}).get("enwiki")
             if link:
                 result[qid] = link["title"]
@@ -62,7 +35,7 @@ def views(batch, cache_dir):
     params = dict(action="query", prop="pageviews", pvipdays=DAYS, titles="|".join(batch), redirects=1, format="json", formatversion=2)
     totals = {}
     while True:
-        response = get(WIKIPEDIA, params, cache_dir)
+        response = mediawiki(WIKIPEDIA, params, cache_dir)
         query = response["query"]
         for page in query["pages"]:
             totals[page["title"]] = totals.get(page["title"], 0) + sum(v or 0 for v in page.get("pageviews", {}).values())
@@ -132,7 +105,7 @@ def wikitexts(names, cache_dir):
             format="json",
             formatversion=2,
         )
-        query = get(WIKIPEDIA, params, cache_dir)["query"]
+        query = mediawiki(WIKIPEDIA, params, cache_dir)["query"]
         content = {page["title"]: page["revisions"][0]["slots"]["main"]["content"] for page in query["pages"] if "revisions" in page}
         result |= {title: content[now] for title, now in follow(batch, query).items() if now in content}
     return result
@@ -193,7 +166,7 @@ def render(snippets, cache_dir):
         batch = titles[i : i + RENDER_BATCH]
         text = "".join(f"\n\nSNIPPET{k}END\n\n{snippets[t]}" for k, t in enumerate(batch))
         params = dict(action="parse", text=text, prop="text", contentmodel="wikitext", disablelimitreport=1, format="json", formatversion=2)
-        pieces = re.split(r"SNIPPET(\d+)END", get(WIKIPEDIA, params, cache_dir, post=True)["parse"]["text"])
+        pieces = re.split(r"SNIPPET(\d+)END", mediawiki(WIKIPEDIA, params, cache_dir, post=True)["parse"]["text"])
         for k, piece in zip(pieces[1::2], pieces[2::2], strict=True):
             parser = Infobox()
             parser.feed(piece)
