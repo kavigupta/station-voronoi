@@ -3,14 +3,11 @@ import html.parser
 import os
 import re
 
-from station_voronoi.cached_queries import mediawiki
+from station_voronoi.cached_queries import mediawiki, mediawiki_entities, mediawiki_pages
 
 WIKIDATA = "https://www.wikidata.org/w/api.php"
 WIKIPEDIA = "https://en.wikipedia.org/w/api.php"
 DAYS = 60
-PAGEVIEW_BATCH = 50
-WIKIDATA_BATCH = 50
-WIKITEXT_BATCH = 50
 RENDER_BATCH = 20
 UNDATED = "undated"
 STATION_INFOBOX = re.compile(r"\{\{\s*Infobox[ _](station|NYCS|New York City Subway station)\s*[|\n]", re.I)
@@ -18,31 +15,14 @@ STATION_INFOBOX = re.compile(r"\{\{\s*Infobox[ _](station|NYCS|New York City Sub
 
 def titles(qids, cache_dir):
     """English Wikipedia title of each Wikidata item that has one."""
-    result = {}
-    for i in range(0, len(qids), WIKIDATA_BATCH):
-        params = dict(
-            action="wbgetentities", ids="|".join(qids[i : i + WIKIDATA_BATCH]), props="sitelinks", sitefilter="enwiki", format="json"
-        )
-        for qid, entity in mediawiki(WIKIDATA, params, cache_dir)["entities"].items():
-            link = entity.get("sitelinks", {}).get("enwiki")
-            if link:
-                result[qid] = link["title"]
-    return result
+    entities = mediawiki_entities(WIKIDATA, dict(props="sitelinks", sitefilter="enwiki"), qids, cache_dir)
+    return {qid: e["sitelinks"]["enwiki"]["title"] for qid, e in entities.items() if "enwiki" in e.get("sitelinks", {})}
 
 
-def views(batch, cache_dir):
-    """Views over the last DAYS days of each title in `batch`, following redirects."""
-    params = dict(action="query", prop="pageviews", pvipdays=DAYS, titles="|".join(batch), redirects=1, format="json", formatversion=2)
-    totals = {}
-    while True:
-        response = mediawiki(WIKIPEDIA, params, cache_dir)
-        query = response["query"]
-        for page in query["pages"]:
-            totals[page["title"]] = totals.get(page["title"], 0) + sum(v or 0 for v in page.get("pageviews", {}).values())
-        if "continue" not in response:
-            break
-        params = params | response["continue"]
-    return {title: totals.get(now, 0) for title, now in follow(batch, query).items()}
+def views(names, cache_dir):
+    """Views over the last DAYS days of each title in `names`."""
+    pages = mediawiki_pages(WIKIPEDIA, dict(prop="pageviews", pvipdays=DAYS), names, cache_dir)
+    return {title: sum(v or 0 for v in page.get("pageviews", {}).values()) for title, page in pages.items()}
 
 
 class Infobox(html.parser.HTMLParser):
@@ -80,35 +60,10 @@ class Infobox(html.parser.HTMLParser):
             self.rows[-1][self.cell] += data
 
 
-def follow(requested, query):
-    """The title each requested title ends up at after normalization and redirects."""
-    target = {t: t for t in requested}
-    for step in query.get("normalized", []) + query.get("redirects", []):
-        for title, now in target.items():
-            if now == step["from"]:
-                target[title] = step["to"]
-    return target
-
-
 def wikitexts(names, cache_dir):
     """Current wikitext of each page in `names` that exists."""
-    result = {}
-    for i in range(0, len(names), WIKITEXT_BATCH):
-        batch = names[i : i + WIKITEXT_BATCH]
-        params = dict(
-            action="query",
-            prop="revisions",
-            rvprop="content",
-            rvslots="main",
-            titles="|".join(batch),
-            redirects=1,
-            format="json",
-            formatversion=2,
-        )
-        query = mediawiki(WIKIPEDIA, params, cache_dir)["query"]
-        content = {page["title"]: page["revisions"][0]["slots"]["main"]["content"] for page in query["pages"] if "revisions" in page}
-        result |= {title: content[now] for title, now in follow(batch, query).items() if now in content}
-    return result
+    pages = mediawiki_pages(WIKIPEDIA, dict(prop="revisions", rvprop="content", rvslots="main"), names, cache_dir)
+    return {title: page["revisions"][0]["slots"]["main"]["content"] for title, page in pages.items() if "revisions" in page}
 
 
 def template_at(text, start):
@@ -274,9 +229,7 @@ def fetch(data_dir, cache_dir):
         qids = sorted({row["wikidata"] for row in csv.DictReader(f) if row["wikidata"].startswith("Q")})
     title = titles(qids, os.path.join(cache_dir, "wikidata"))
     names = sorted(set(title.values()))
-    total = {}
-    for i in range(0, len(names), PAGEVIEW_BATCH):
-        total |= views(names[i : i + PAGEVIEW_BATCH], os.path.join(cache_dir, "pageviews"))
+    total = views(names, os.path.join(cache_dir, "pageviews"))
     text = wikitexts(names, os.path.join(cache_dir, "wikitext"))
     snippets = {name: passenger_snippet(name, text[name]) for name in text}
     rendered = render({name: s for name, s in snippets.items() if s}, os.path.join(cache_dir, "render"))
