@@ -31,3 +31,12 @@ Covers the US and Puerto Rico.
   - `usage`: OpenStreetMap `usage` tag, e.g. `tourism`
   - `disused`: `yes` if tagged disused or abandoned
   - `historic`: `yes` if tagged as a historic railway station
+
+### `station-voronoi fetch-routes`
+
+`routes.csv`: one row per stop of each subway, light rail and tram route in the US and Puerto Rico.
+
+- `route_id`: OpenStreetMap route relation
+- `route`: `subway`, `light_rail` or `tram`
+- `ref`: route ref, or name
+- `node_id`, `lon`, `lat`: the stop
