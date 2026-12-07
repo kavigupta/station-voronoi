@@ -1,5 +1,4 @@
 import os
-import re
 
 import numpy as np
 import pandas as pd
@@ -9,7 +8,6 @@ from station_voronoi import impute
 from station_voronoi.spatial import components, unit_xyz
 
 LINE_METERS = 200
-STREET = re.compile(r"\b(?:Street|St|Road|Rd|Avenue|Ave|Boulevard|Blvd|Drive|Lane|Way|Place|Parkway|Highway)\b")
 FIELDS = [
     "source",
     "osm_type",
@@ -54,7 +52,6 @@ def why_dropped(stops, wiki):
             stops.station == "miniature",
             ~rail & stops.wikidata.isin(rail_items),
             ~rail & ~stops.wikidata.isin(wiki.index),
-            stops.name.str.contains(STREET) & (stops.lines < 2),
         ],
         [
             "no name",
@@ -64,7 +61,6 @@ def why_dropped(stops, wiki):
             "miniature railway",
             "bus item is a rail station's",
             "no English article",
-            "street name, not a transfer",
         ],
         "",
     )

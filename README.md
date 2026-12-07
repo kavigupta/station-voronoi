@@ -70,4 +70,3 @@ Covers the US and Puerto Rico.
 - `dropped`: blank for kept stops; otherwise one of
   - `no name`, `tourist railway`, `disused`, `historic`, `miniature railway`
   - `bus item is a rail station's`, `no English article`: bus only
-  - `street name, not a transfer`: named after a street, with under 2 lines

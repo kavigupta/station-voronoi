@@ -36,5 +36,5 @@ def test_bus_stops_of_rail_items_or_without_articles_are_dropped():
         "bus item is a rail station's",
         "",
         "no English article",
-        "street name, not a transfer",
+        "",
     ]
