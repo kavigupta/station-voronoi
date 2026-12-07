@@ -36,7 +36,7 @@ def fetch(data_dir, cache_dir):
     found = {name: ridership(lead_html(name, os.path.join(cache_dir, "lead"))) for name in names}
     with open(os.path.join(data_dir, "wikipedia.csv"), "w", newline="") as f:
         writer = csv.writer(f, lineterminator="\n")
-        writer.writerow(["wikidata", "title", "views", "boardings", "boardings_unit"])
+        writer.writerow(["wikidata", "title", "views", "daily_boardings", "boardings_original_unit"])
         for qid in qids:
             if qid in title:
                 daily = found[title[qid]]

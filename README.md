@@ -47,10 +47,10 @@ Covers the US and Puerto Rico.
 
 - `wikidata`, `title`
 - `views`: page views over the last 60 days
-- `boardings`: daily boardings from the infobox, or blank
+- `daily_boardings`: from the infobox, or blank
   - yearly and monthly counts converted to daily
   - Amtrak counts halved, since they include alightings
-- `boardings_unit`:
+- `boardings_original_unit`: the infobox count's unit
   - stated: `daily`, `monthly` or `annual`
   - unstated: `guessed annual` at 20,000 or more, else `guessed daily`
   - joined with `; ` when the infobox has counts for several systems, which are summed
