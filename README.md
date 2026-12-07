@@ -71,3 +71,20 @@ Covers the US and Puerto Rico.
 - `dropped`: blank for kept stops; otherwise one of
   - `no name`, `tourist railway`, `disused`, `historic`, `miniature railway`
   - `bus item is a rail station's`, `no English article`: bus only
+
+### `station-voronoi stations`
+
+`stations.csv`: one row per station.
+
+- Rail: kept stops in `stops_with_importance.csv` with the same name within 500 m
+- Bus: one per Wikidata item
+  - placed at its OpenStreetMap objects when it has any
+  - skipped if they are over 500 m apart (agencies, streets)
+- Left out: stations named after a street, with under 2 lines
+- Columns:
+  - `station_id`
+  - `name`, `lon`, `lat`
+  - `mode`: `rail` or `bus`
+  - `lines`: distinct `line_ids` of its stops
+  - `views`, `boardings`, `boardings_source`, `wikidata`: of its stop with the most views
+  - `osm_ids`: space-separated `type/id`s
