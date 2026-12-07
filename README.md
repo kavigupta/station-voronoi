@@ -55,27 +55,19 @@ Covers the US and Puerto Rico.
   - unstated: `guessed annual` at 20,000 or more, else `guessed daily`
   - joined with `; ` when the infobox has counts for several systems, which are summed
 
-### `station-voronoi stations`
+### `station-voronoi importance`
 
-`stations.csv`: one row per station.
+`stops_with_importance.csv`: one row per row of `stops.csv`.
 
-- Rail: OpenStreetMap rail entries with the same name within 500 m
-- Bus: one per Wikidata item, skipping items that
-  - are also a rail station's
-  - have no English article
-  - are tagged on OpenStreetMap objects over 500 m apart (agencies, streets)
-- Columns:
-  - `station_id`
-  - `name`, `lon`, `lat`
-  - `mode`: `rail` or `bus`
-  - `lines`: lines in `routes.csv` with a stop within 200 m; routes sharing a stop are one line; 0 for bus
-  - `views`
-  - `boardings`: from the infobox, else estimated
-    - estimate: isotonic fit of log boardings on views, separately for rail and bus
-    - infobox counts over 100× the estimate are replaced by it
-  - `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
-  - `wikidata`
-  - `osm_ids`: space-separated `type/id`s
-  - `dropped`: blank for stations; otherwise one of
-    - `no name`, `tourist railway`, `disused`, `historic`, `miniature railway`
-    - `street name, not a transfer`: named after a street, with under 2 lines
+- `source`, `osm_type`, `osm_id`, `wikidata`, `name`, `lon`, `lat`: from `stops.csv`
+- `mode`: `rail`, or `bus` for stops with no `railway`
+- `lines`: lines in `routes.csv` with a stop within 200 m; routes sharing a stop are one line; 0 for bus
+- `views`: from `wikipedia.csv`, 0 without an article
+- `daily_boardings`: from `wikipedia.csv`, else estimated; blank for dropped stops
+  - estimate: isotonic fit of log boardings on views, separately for rail and bus
+  - infobox counts over 100× the estimate are replaced by it
+- `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
+- `dropped`: blank for kept stops; otherwise one of
+  - `no name`, `tourist railway`, `disused`, `historic`, `miniature railway`
+  - `bus item is a rail station's`, `no English article`: bus only
+  - `street name, not a transfer`: named after a street, with under 2 lines
