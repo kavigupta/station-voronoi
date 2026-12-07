@@ -17,6 +17,7 @@ FIELDS = [
     "mode",
     "lon",
     "lat",
+    "line_ids",
     "lines",
     "views",
     "daily_boardings",
@@ -33,11 +34,12 @@ def line_groups(routes):
     return ids[components(len(ids), pairs)][route_index]
 
 
-def count_lines(stops, routes):
+def nearby_lines(stops, routes):
+    """Space-separated lines with a stop within LINE_METERS of each stop, each named by one of its route relations."""
     line = line_groups(routes)
     tree = cKDTree(unit_xyz(routes.lon.values, routes.lat.values))
     near = tree.query_ball_point(unit_xyz(stops.lon.values, stops.lat.values), LINE_METERS)
-    return np.array([len(set(line[i])) for i in near])
+    return np.array([" ".join(map(str, sorted(set(line[i])))) for i in near], dtype=object)
 
 
 def why_dropped(stops, wiki):
@@ -73,7 +75,8 @@ def build(data_dir):
     wiki = pd.read_csv(os.path.join(data_dir, "wikipedia.csv")).set_index("wikidata")
 
     stops["mode"] = np.where(stops.railway != "", "rail", "bus")
-    stops["lines"] = np.where(stops["mode"] == "rail", count_lines(stops, routes), 0)
+    stops["line_ids"] = np.where(stops["mode"] == "rail", nearby_lines(stops, routes), "")
+    stops["lines"] = stops.line_ids.str.split().str.len()
     stops["views"] = stops.wikidata.map(wiki.views).fillna(0).astype(int)
     stops["boardings"] = stops.wikidata.map(wiki.daily_boardings)
     stops["boardings_source"] = stops.wikidata.map(wiki.boardings_original_unit).fillna("")

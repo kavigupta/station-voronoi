@@ -14,11 +14,11 @@ def test_interlined_routes_are_one_line():
     assert line[0] == line[1] == line[2] != line[3]
 
 
-def test_count_lines_within_radius():
+def test_nearby_lines_within_radius():
     stops = routes_frame([(1, 10, 0, 0), (2, 11, 0, 0.001), (3, 12, 0, 0.01)])
     places = pd.DataFrame({"lon": [0.0], "lat": [0.0]})
     # 0.001 degrees of latitude is about 111 m, 0.01 is about 1.1 km
-    assert importance.count_lines(places, stops).tolist() == [2]
+    assert importance.nearby_lines(places, stops).tolist() == ["1 2"]
 
 
 def test_bus_stops_of_rail_items_or_without_articles_are_dropped():
