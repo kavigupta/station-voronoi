@@ -5,7 +5,7 @@ from station_voronoi.osm import write_csv
 from station_voronoi.regions import REGIONS
 
 LINE_ROUTES = ("subway", "light_rail", "tram")
-FIELDS = ["route_id", "route", "ref", "node_id", "lon", "lat"]
+FIELDS = ["route_id", "route", "ref", "sequence", "node_id", "lon", "lat"]
 
 
 def query(area):
@@ -14,26 +14,26 @@ def query(area):
 
 
 def rows(elements):
-    """One row per node member of each route relation."""
+    """One row per node member of each route relation, numbered in the relation's order."""
     nodes = {e["id"]: e for e in elements if e["type"] == "node"}
     out = []
     for r in elements:
         if r["type"] != "relation":
             continue
         tags = r.get("tags", {})
-        for m in r.get("members", []):
-            if m["type"] == "node" and m["ref"] in nodes:
-                node = nodes[m["ref"]]
-                out.append(
-                    dict(
-                        route_id=r["id"],
-                        route=tags.get("route", ""),
-                        ref=tags.get("ref") or tags.get("name", ""),
-                        node_id=node["id"],
-                        lon=node["lon"],
-                        lat=node["lat"],
-                    )
+        members = [nodes[m["ref"]] for m in r.get("members", []) if m["type"] == "node" and m["ref"] in nodes]
+        for sequence, node in enumerate(members):
+            out.append(
+                dict(
+                    route_id=r["id"],
+                    route=tags.get("route", ""),
+                    ref=tags.get("ref") or tags.get("name", ""),
+                    sequence=sequence,
+                    node_id=node["id"],
+                    lon=node["lon"],
+                    lat=node["lat"],
                 )
+            )
     return out
 
 
@@ -42,4 +42,4 @@ def fetch(data_dir, cache_dir):
     for region in REGIONS:
         print(f"fetching {region.iso}", flush=True)
         routes += rows(overpass(query(region.overpass_area), os.path.join(cache_dir, "overpass"))["elements"])
-    write_csv(os.path.join(data_dir, "routes.csv"), routes, FIELDS, ("route_id", "node_id"))
+    write_csv(os.path.join(data_dir, "routes.csv"), routes, FIELDS, ("route_id", "sequence"))
