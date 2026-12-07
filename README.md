@@ -40,3 +40,17 @@ Covers the US and Puerto Rico.
 - `route`: `subway`, `light_rail` or `tram`
 - `ref`: route ref, or name
 - `node_id`, `lon`, `lat`: the stop
+
+### `station-voronoi fetch-wikipedia`
+
+`wikipedia.csv`: one row per Wikidata item in `stops.csv` with an English article.
+
+- `wikidata`, `title`
+- `views`: page views over the last 60 days
+- `daily_boardings`: from the infobox, or blank
+  - yearly and monthly counts converted to daily
+  - Amtrak counts halved, since they include alightings
+- `boardings_original_unit`: the infobox count's unit
+  - stated: `daily`, `monthly` or `annual`
+  - unstated: `guessed annual` at 20,000 or more, else `guessed daily`
+  - joined with `; ` when the infobox has counts for several systems, which are summed
