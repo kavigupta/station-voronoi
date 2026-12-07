@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "station-voronoi"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["numpy", "pandas", "requests", "scipy"]
+dependencies = ["beautifulsoup4", "numpy", "pandas", "requests", "scipy"]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
