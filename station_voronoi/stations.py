@@ -110,7 +110,7 @@ def degree(exits):
 
 def build(data_dir):
     stops = pd.read_csv(os.path.join(data_dir, "stops_with_importance.csv"), dtype=str, keep_default_na=False)
-    stops = stops[stops.dropped == ""].astype(dict(lon=float, lat=float, views=int))
+    stops = stops.astype(dict(lon=float, lat=float, views=int))
     stops["daily_boardings"] = stops.daily_boardings.astype(float)
     stops["osm_key"] = stops.osm_type + "/" + stops.osm_id
     routes = pd.read_csv(os.path.join(data_dir, "routes.csv"))
