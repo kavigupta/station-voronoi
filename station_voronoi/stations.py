@@ -49,8 +49,8 @@ def group(entries, wiki):
     entries = entries.assign(
         station=components(len(entries), pairs),
         views=entries.wikidata.map(wiki.views).fillna(0).astype(int),
-        boardings=entries.wikidata.map(wiki.boardings),
-        boardings_source=entries.wikidata.map(wiki.boardings_unit).fillna(""),
+        boardings=entries.wikidata.map(wiki.daily_boardings),
+        boardings_source=entries.wikidata.map(wiki.boardings_original_unit).fillna(""),
     )
     # the entry with the most views supplies the wikidata item
     entries = entries.sort_values(["station", "views"], ascending=[True, False])
@@ -85,8 +85,8 @@ def bus_stations(bus, rail_items, wiki):
     )
     return grouped.assign(
         views=grouped.wikidata.map(wiki.views).fillna(0).astype(int),
-        boardings=grouped.wikidata.map(wiki.boardings),
-        boardings_source=grouped.wikidata.map(wiki.boardings_unit).fillna(""),
+        boardings=grouped.wikidata.map(wiki.daily_boardings),
+        boardings_source=grouped.wikidata.map(wiki.boardings_original_unit).fillna(""),
         lines=0,
     )
 

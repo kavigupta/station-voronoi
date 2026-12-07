@@ -31,7 +31,7 @@ def test_group_joins_same_name_nearby_only():
             "osm_key": ["node/1", "way/2", "node/3", "node/4"],
         }
     )
-    wiki = pd.DataFrame({"views": [50, 7], "boardings": [300.0, None], "boardings_unit": ["daily", None]}, index=["Q1", "Q2"])
+    wiki = pd.DataFrame({"views": [50, 7], "daily_boardings": [300.0, None], "boardings_original_unit": ["daily", None]}, index=["Q1", "Q2"])
     grouped = stations.group(entries, wiki)
     assert sorted(zip(grouped.name, grouped.views, grouped.osm_ids, strict=True)) == [
         ("Davis", 0, "node/3"),
@@ -51,7 +51,7 @@ def test_bus_stations_prefer_osm_and_skip_rail_and_spread_items():
     bus = pd.DataFrame(rows, columns=["source", "osm_type", "osm_id", "name", "lon", "wikidata"]).assign(lat=0.0)
     bus["osm_key"] = bus.osm_type + "/" + bus.osm_id
     wiki = pd.DataFrame(
-        {"views": [50, 876, 3], "boardings": [None, 3128.0, None], "boardings_unit": [None, "daily", None]}, index=["Q1", "Q9", "Q7"]
+        {"views": [50, 876, 3], "daily_boardings": [None, 3128.0, None], "boardings_original_unit": [None, "daily", None]}, index=["Q1", "Q9", "Q7"]
     )
     found = stations.bus_stations(bus, pd.Series(["Q1", ""]), wiki)
     assert found[["name", "lon", "osm_ids", "views", "boardings", "lines"]].values.tolist() == [["Nubian", 1.001, "node/5", 876, 3128.0, 0]]
