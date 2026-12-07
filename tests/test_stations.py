@@ -1,6 +1,4 @@
-import numpy as np
 import pandas as pd
-import pytest
 
 from station_voronoi import stations
 
@@ -40,18 +38,6 @@ def test_group_joins_same_name_nearby_only():
         ("Davis", 50, "node/1 way/2"),
         ("Porter", 7, "node/4"),
     ]
-
-
-def test_missing_boardings_follow_views_monotonically():
-    views = np.array([10, 100, 1000, 50, 5000, 0, 100])
-    boardings = np.array([20.0, 200.0, 2000.0, np.nan, np.nan, np.nan, 1e6])
-    result, estimated = stations.impute_boardings(views, boardings)
-    assert estimated.tolist() == [False, False, False, True, True, True, True]
-    assert result[:3].tolist() == [20, 200, 2000]
-    assert result[6] == pytest.approx(200)
-    assert 20 < result[3] < 200
-    assert result[4] == pytest.approx(2000)
-    assert result[5] == pytest.approx(20)
 
 
 def test_bus_stations_prefer_osm_and_skip_rail_and_spread_items():

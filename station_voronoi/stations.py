@@ -3,17 +3,16 @@ import re
 
 import numpy as np
 import pandas as pd
-from scipy.optimize import isotonic_regression
 from scipy.sparse import coo_matrix
 from scipy.sparse.csgraph import connected_components
 from scipy.spatial import cKDTree
+
+from station_voronoi import impute
 
 EARTH_RADIUS = 6_371_000
 # entries under one name this close are one station, e.g. a station's node, platform way and relation
 SAME_STATION_METERS = 500
 LINE_METERS = 200
-# a stated count this many times what the station's views predict is taken to be a mistake in the infobox
-IMPLAUSIBLE = 100
 STREET = re.compile(r"\b(?:Street|St|Road|Rd|Avenue|Ave|Boulevard|Blvd|Drive|Lane|Way|Place|Parkway|Highway)\b")
 FIELDS = ["station_id", "name", "mode", "lon", "lat", "lines", "views", "boardings", "boardings_source", "wikidata", "osm_ids", "dropped"]
 
@@ -92,26 +91,6 @@ def bus_stations(bus, rail_items, wiki):
     )
 
 
-def views_fit(views, boardings):
-    """Boardings predicted from views by the nondecreasing fit of log boardings on log views."""
-    known = np.isfinite(boardings) & (boardings > 0)
-    x, y = np.log1p(views[known]), np.log(boardings[known])
-    order = np.argsort(x, kind="stable")
-    fit = isotonic_regression(y[order]).x
-    # equal views must get one estimate, so the fit is averaged over ties before interpolating
-    xs, inverse = np.unique(x[order], return_inverse=True)
-    ys = np.bincount(inverse, fit) / np.bincount(inverse)
-    return np.exp(np.interp(np.log1p(views), xs, ys))
-
-
-def impute_boardings(views, boardings):
-    """Boardings, and whether each was estimated from views because it was missing or implausible."""
-    predicted = views_fit(views, boardings)
-    estimated = ~(boardings > 0) | (boardings > IMPLAUSIBLE * predicted)
-    predicted = views_fit(views, np.where(estimated, np.nan, boardings))
-    return np.where(estimated, predicted, boardings), estimated
-
-
 def line_groups(routes):
     """Each stop's line, with routes that share any stop node (interlined routes) as one line."""
     ids, route_index = np.unique(routes.route_id.values, return_inverse=True)
@@ -141,17 +120,7 @@ def build(data_dir):
     bus = bus_stations(all_stops[(all_stops.railway == "") & (all_stops.bus == "yes")], entries.wikidata, wiki)
     stations = pd.concat([stations.assign(mode="rail"), bus.assign(mode="bus")], ignore_index=True)
     stations["dropped"] = np.where(stations.name.str.contains(STREET) & (stations.lines < 2), "street name, not a transfer", "")
-    # bus and rail ridership relate to views differently, so each mode gets its own fit
-    boardings, estimated = np.empty(len(stations)), np.empty(len(stations), bool)
-    for mode in ("rail", "bus"):
-        rows = (stations["mode"] == mode).values
-        boardings[rows], estimated[rows] = impute_boardings(stations.views.values[rows], stations.boardings.values[rows])
-    stations["boardings"] = boardings.round(1)
-    stations["boardings_source"] = np.where(
-        stations.boardings_source == "",
-        "estimated from views",
-        np.where(estimated, "estimated from views, infobox implausible", stations.boardings_source),
-    )
+    stations = impute.fill_boardings(stations)
     dropped = entries[reason != ""].assign(dropped=reason[reason != ""], mode="rail", lines=0, views=0, osm_ids=lambda e: e.osm_key)
     table = pd.concat([stations, dropped], ignore_index=True)
     table = table.sort_values(["dropped", "lat", "lon", "name"]).reset_index(drop=True)
