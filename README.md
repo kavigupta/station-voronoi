@@ -61,8 +61,6 @@ Covers the US and Puerto Rico.
 
 - `source`, `osm_type`, `osm_id`, `wikidata`, `name`, `lon`, `lat`: from `stops.csv`
 - `mode`: `rail`, or `bus` for stops with no `railway`
-- `line_ids`: space-separated lines in `routes.csv` with a stop within 200 m, each named by one of its route relations; routes sharing a stop are one line; blank for bus
-- `lines`: how many `line_ids`
 - `views`: from `wikipedia.csv`, 0 without an article
 - `daily_boardings`: from `wikipedia.csv`, else estimated; blank for dropped stops
   - estimate: isotonic fit of log boardings on views, separately for rail and bus
