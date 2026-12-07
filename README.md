@@ -57,15 +57,17 @@ Covers the US and Puerto Rico.
 
 ### `station-voronoi importance`
 
-`stops_with_importance.csv`: one row per row of `stops.csv`.
+`stops_with_importance.csv`: one row per stop in `stops.csv` that could be a station.
 
-- `source`, `osm_type`, `osm_id`, `wikidata`, `name`, `lon`, `lat`: from `stops.csv`
-- `mode`: `rail`, or `bus` for stops with no `railway`
-- `views`: from `wikipedia.csv`, 0 without an article
-- `daily_boardings`: from `wikipedia.csv`, else estimated; blank for dropped stops
-  - estimate: isotonic fit of log boardings on views, separately for rail and bus
-  - infobox counts over 100× the estimate are replaced by it
-- `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
-- `dropped`: blank for kept stops; otherwise one of
-  - `no name`, `tourist railway`, `disused`, `historic`, `miniature railway`
-  - `bus item is a rail station's`, `no English article`: bus only
+- Left out:
+  - stops with no name
+  - tourist, disused, historic and miniature railways
+  - bus stops whose Wikidata item is a rail station's, or has no English article
+- Columns:
+  - `source`, `osm_type`, `osm_id`, `wikidata`, `name`, `lon`, `lat`: from `stops.csv`
+  - `mode`: `rail`, or `bus` for stops with no `railway`
+  - `views`: from `wikipedia.csv`, 0 without an article
+  - `daily_boardings`: from `wikipedia.csv`, else estimated
+    - estimate: isotonic fit of log boardings on views, separately for rail and bus
+    - infobox counts over 100× the estimate are replaced by it
+  - `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`

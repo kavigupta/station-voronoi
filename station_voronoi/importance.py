@@ -17,34 +17,16 @@ FIELDS = [
     "views",
     "daily_boardings",
     "boardings_source",
-    "dropped",
 ]
 
 
-def why_dropped(stops, wiki):
+def could_be_station(stops, wiki):
+    """Named, not a tourist, disused, historic or miniature railway, and for bus, an item with an English article that
+    isn't a rail station's."""
     rail = stops["mode"] == "rail"
     rail_items = stops.wikidata[rail & (stops.wikidata != "")]
-    return np.select(
-        [
-            stops.name == "",
-            stops.usage == "tourism",
-            stops.disused == "yes",
-            stops.historic == "yes",
-            stops.station == "miniature",
-            ~rail & stops.wikidata.isin(rail_items),
-            ~rail & ~stops.wikidata.isin(wiki.index),
-        ],
-        [
-            "no name",
-            "tourist railway",
-            "disused",
-            "historic",
-            "miniature railway",
-            "bus item is a rail station's",
-            "no English article",
-        ],
-        "",
-    )
+    working = (stops.usage != "tourism") & (stops.disused != "yes") & (stops.historic != "yes") & (stops.station != "miniature")
+    return (stops.name != "") & working & (rail | (~stops.wikidata.isin(rail_items) & stops.wikidata.isin(wiki.index)))
 
 
 def build(data_dir):
@@ -56,9 +38,6 @@ def build(data_dir):
     stops["views"] = stops.wikidata.map(wiki.views).fillna(0).astype(int)
     stops["boardings"] = stops.wikidata.map(wiki.daily_boardings)
     stops["boardings_source"] = stops.wikidata.map(wiki.boardings_original_unit).fillna("")
-    stops["dropped"] = why_dropped(stops, wiki)
-    kept = stops.dropped == ""
-    stops.loc[kept, ["boardings", "boardings_source"]] = impute.fill_boardings(stops[kept])[["boardings", "boardings_source"]]
-    stops.loc[~kept, ["boardings", "boardings_source"]] = [np.nan, ""]
+    stops = impute.fill_boardings(stops[could_be_station(stops, wiki)])
     stops = stops.rename(columns={"boardings": "daily_boardings"})
     stops[FIELDS].to_csv(os.path.join(data_dir, "stops_with_importance.csv"), index=False, lineterminator="\n")
