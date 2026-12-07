@@ -39,7 +39,6 @@ Covers the US and Puerto Rico.
 - `route_id`: OpenStreetMap route relation
 - `route`: `subway`, `light_rail` or `tram`
 - `ref`: route ref, or name
-- `sequence`: the stop's position in the route
 - `node_id`, `lon`, `lat`: the stop
 
 ### `station-voronoi fetch-wikipedia`
@@ -83,9 +82,5 @@ Covers the US and Puerto Rico.
   - `station_id`
   - `name`, `lon`, `lat`
   - `mode`: `rail` or `bus`
-  - `degree`: half the number of directions lines leave the station in; 1 for a through station, 2 for a crossing; 0 for bus
-    - a route in `routes.csv` stops at the station if one of its stops is within 200 m of one of the station's stops
-    - each way out points to where the route is first 1 km from the station; a route ending sooner has no way out there
-    - ways out within 5° of each other, or reaching a common station up to 1 km out, are one direction
   - `views`, `boardings`, `boardings_source`, `wikidata`: of its stop with the most views
   - `osm_ids`: space-separated `type/id`s
