@@ -1,7 +1,7 @@
 station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm_ids,dropped
 0,Terminal de Carros Públicos Carlos Garay,bus,-66.6154887888889,18.014258966666667,0,34,7500.0,guessed daily,Q48816781,way/525940065,
 1,Cupey,rail,-66.0635445,18.3902388,2,58,261.4,estimated from views,Q25421148,node/5358026499,
-2,Las Lomas,rail,-66.0943655,18.3907377,2,41,130.2,estimated from views,Q25421191,node/5358028284,
+2,Las Lomas,rail,-66.0943655,18.3907377,2,41,130.0,estimated from views,Q25421191,node/5358028284,
 3,San Francisco,rail,-66.0829265,18.3907886,2,70,261.4,estimated from views,Q25442982,node/5358028078,
 4,Martínez Nadal,rail,-66.1016683,18.391117,2,77,280.6,estimated from views,Q28519066,node/5358029212,
 5,Centro Médico,rail,-66.0749682,18.3914911,2,92,280.6,estimated from views,Q25442976,node/5358027631,
@@ -219,14 +219,14 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 217,Cesar Chavez/67th Street,rail,-95.3082707,29.7375434,2,50,307.0,daily,Q30598596,node/2669222400,
 218,Ensemble/HCC,rail,-95.3790533,29.7391259,2,54,261.4,estimated from views,Q5379937,node/2124557506,
 219,Leeland/Third Ward,rail,-95.3458169,29.7392596,2,34,114.2,estimated from views,Q24521430,node/2667408405,
-220,Altic/Howard Hughes,rail,-95.3201457,29.741154,2,41,130.2,estimated from views,Q24521435,node/2669101786,
+220,Altic/Howard Hughes,rail,-95.3201457,29.741154,2,41,130.0,estimated from views,Q24521435,node/2669101786,
 221,Lockwood/Eastwood,rail,-95.3297352,29.7436737,2,33,114.2,estimated from views,Q24521439,node/2669011874,
 222,McGowen,rail,-95.3740905,29.7454008,2,86,280.6,estimated from views,Q6801407,node/2124557508,
 223,Schriever,rail,-90.8154701,29.7465909,0,175,1.8,annual,Q7432884,node/1236294606,
 224,Coffee Plant/Second Ward,rail,-95.3401067,29.747542,2,61,261.4,estimated from views,Q24521443,node/2668993550,
 225,Downtown Transit Center,rail,-95.3702665,29.7502275,2,121,280.6,estimated from views,Q5303597,node/2124557504,
 226,EaDo/Stadium,rail,-95.351959,29.7535453,2,61,261.4,estimated from views,Q24521450,node/2667232078,
-227,Bell,rail,-95.3694611,29.7546453,0,41,130.2,estimated from views,Q4883099,node/2124557503,
+227,Bell,rail,-95.3694611,29.7546453,0,41,130.0,estimated from views,Q4883099,node/2124557503,
 228,Convention District (eastbound),rail,-95.3576998,29.754716,2,50,464.0,daily,Q24521448,node/2669319841,
 229,Convention District (westbound),rail,-95.3563374,29.754994,2,50,464.0,daily,Q24521448,node/8522511339,
 230,Main Street Square (northbound),rail,-95.3646432,29.7573228,2,82,280.6,estimated from views,Q6736169,node/8522511336,
@@ -652,7 +652,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 650,B20-B49,rail,-97.0443546,32.9065929,0,0,114.2,estimated from views,,node/2127091516,
 651,A8-A21,rail,-97.0363808,32.9066651,0,0,114.2,estimated from views,,node/2127091512,
 652,DFW Airport Terminal A,rail,-97.0395048,32.9071722,2,0,114.2,estimated from views,,way/1138464737,
-653,Forest/Jupiter,rail,-96.6795275,32.9080601,2,41,130.2,estimated from views,Q8564563,way/421432900,
+653,Forest/Jupiter,rail,-96.6795275,32.9080601,2,41,130.0,estimated from views,Q8564563,way/421432900,
 654,Forest Lane,rail,-96.762432,32.9084163,2,84,280.6,estimated from views,Q5469011,way/421424722,
 655,Downtown Garland,rail,-96.6353136,32.9163019,2,97,280.6,estimated from views,Q5303440,way/421432902,
 656,LBJ/Central,rail,-96.7520908,32.9184199,2,121,1145.0,daily,Q6457294,way/421424723,
@@ -948,7 +948,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 946,Vernon,rail,-118.2433076,34.0033442,2,203,1621.0,daily,Q2919448,node/2199139750,
 947,Leimert Park,rail,-118.332669,34.0046294,2,274,323.0,daily,Q16981163,node/7321294017,
 948,Montebello/Commerce,rail,-118.1261029,34.0069504,0,426,99.0,daily,Q14683390,node/6116782292,
-949,Greyhound Bus Depot,bus,-81.035556,34.008056,0,262,1153.4,estimated from views,Q5608419,,
+949,Greyhound Bus Depot,bus,-81.035556,34.008056,0,262,1150.9,estimated from views,Q5608419,,
 950,Industry,rail,-117.8454453,34.0080692,0,170,197.0,daily,Q6028120,node/6116782286,
 951,Martin Luther King Jr.,rail,-118.3353753,34.0102787,2,352,332.0,daily,Q16974341,node/7321294018,
 952,Downtown Santa Monica,rail,-118.4916499,34.0136604,2,580,4845.0,daily,Q5148685,node/1982618091,
@@ -1388,7 +1388,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 1386,Fruitdale,rail,-121.91826305000001,37.31031195,1,87,280.6,estimated from views,Q5506438,node/6309491958 relation/9365701,
 1387,Gordonville,rail,-89.6863396,37.3112994,0,0,114.2,estimated from views,,node/12249338903,
 1388,Tamien,rail,-121.88465805,37.31214575,1,736,243.0,daily,Q7681228,node/2160213362 node/6644472041,
-1389,Race,rail,-121.91053655,37.3173604,1,41,130.2,estimated from views,Q7278878,node/6309492415 relation/9365700,
+1389,Race,rail,-121.91053655,37.3173604,1,41,130.0,estimated from views,Q7278878,node/6309492415 relation/9365700,
 1390,Virginia,rail,-121.890125,37.3197653,1,71,261.4,estimated from views,Q7934090,node/6309491953,
 1391,Children’s Discovery Museum,rail,-121.8934312,37.3274996,1,82,280.6,estimated from views,Q5166220,node/6309491954,
 1392,Eastridge Transit Center,bus,-121.811221,37.328135,0,251,793.9,estimated from views,Q14681891,node/4883304637,
@@ -1535,7 +1535,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 1533,West Portal,rail,-122.4656336,37.7411405,1,435,658.8,estimated from views,Q7986281,node/6353538601,
 1534,Evans,rail,-122.3879459,37.742715,2,37,114.2,estimated from views,Q5415961,node/5326945388,
 1535,Forest Hill,rail,-122.4591161,37.747987,1,555,1322.1,estimated from views,Q5468939,node/7248421841,
-1536,Marin Street,rail,-122.3874868,37.7490293,2,41,130.2,estimated from views,Q14683269,node/5326945396,
+1536,Marin Street,rail,-122.3874868,37.7490293,2,41,130.0,estimated from views,Q14683269,node/5326945396,
 1537,Oakland-Coliseum/Airport,rail,-122.197955,37.7522639,1,855,2956.3,annual; daily,Q3095511,node/6150808230,
 1538,Dodge City,rail,-100.0162311,37.7523983,0,213,6.4,annual,Q5287840,node/2763448569,
 1539,Coliseum,rail,-122.1972051,37.7539702,1,855,2956.3,annual; daily,Q3095511,node/6131716479,
@@ -1810,7 +1810,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 1808,Saint Louis Gateway Station,rail,-90.2038002,38.6241922,2,1097,542.1,annual,Q5527263,node/6033338992,
 1809,Civic Center,rail,-90.2031008,38.6248041,2,351,2217.0,daily,Q5124278,node/1422456527,
 1810,5th & Missouri,rail,-90.1594531,38.6249949,2,0,114.2,estimated from views,,node/315523919,
-1811,Union Station,rail,-90.2069192,38.6266583,2,4345,15369.9,estimated from views,Q2320348,node/1422456546,
+1811,Union Station,rail,-90.2069192,38.6266583,2,4345,15362.1,estimated from views,Q2320348,node/1422456546,
 1812,8th & Pine,rail,-90.1928041,38.6276226,2,384,1382.0,daily,Q4645285,node/1422456548,
 1813,Brentwood I-64,rail,-90.3380777,38.6284911,2,117,916.0,daily,Q4961783,node/471420184,
 1814,East Riverfront,rail,-90.1749586,38.6284932,2,173,567.0,daily,Q5329285,node/1422456530,
@@ -2158,7 +2158,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 2156,Rogers Avenue,rail,-76.69188105,39.3448213,2,0,114.2,estimated from views,,node/843950496 relation/11381335,
 2157,Reisterstown Plaza,rail,-76.7046507,39.35190885,2,141,1695.0,daily,Q7310492,node/843950380 relation/11381334,
 2158,Milford Mill,rail,-76.7205929,39.35962395,2,140,1454.0,daily,Q6851741,node/843713836 relation/11381333,
-2159,Atlantic City Bus Terminal,bus,-74.4349,39.3599,0,210,700.5,estimated from views,Q4816333,,
+2159,Atlantic City Bus Terminal,bus,-74.4349,39.3599,0,210,699.4,estimated from views,Q4816333,,
 2160,Duffields,rail,-77.8279999,39.3620873,0,327,62.0,daily,Q5312366,node/1134230622,
 2161,Atlantic City,rail,-74.4404394,39.3629978,0,895,446.0,daily,Q4816352,node/7070782097,
 2162,Mount Washington,rail,-76.6521711,39.3684573,1,104,421.0,daily,Q14692257,node/529084461,
@@ -2978,7 +2978,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 2976,Bellerose,rail,-73.7166765,40.7221566,0,326,1278.0,daily,Q4883817,node/7089672830,
 2977,South Salt Lake City,rail,-111.8901138,40.72225225,1,0,114.2,estimated from views,,node/2559535265 node/8487672969,
 2978,300 East,rail,-111.88231045,40.72229575,1,30,114.2,estimated from views,Q16242412,node/2559535272 node/9687215004,
-2979,500 East,rail,-111.87709459999999,40.72229705,1,41,130.2,estimated from views,Q16242435,node/1835653702 node/4087433489,
+2979,500 East,rail,-111.87709459999999,40.72229705,1,41,130.0,estimated from views,Q16242435,node/1835653702 node/4087433489,
 2980,Spring Street,rail,-73.9971855,40.7223025,2,532,9124.1,guessed annual,Q2130771,node/597928343,
 2981,Harsimus Cove,rail,-74.0371987,40.722516,1,98,1757.0,daily,Q5673953,node/2063107809,
 2982,Fairmont,rail,-111.86158595,40.722750500000004,1,0,114.2,estimated from views,,node/2559535271 node/8487672921,
@@ -3047,7 +3047,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 3045,33rd Street,rail,-73.9887001,40.7485384,2,1798,18932.6,guessed annual,Q1031991,node/5365337595,
 3046,Queens Plaza,rail,-73.9372155,40.7491009,1,1716,11144.3,guessed annual,Q2347941,node/5407840365,
 3047,34th Street–Herald Square,rail,-73.98801766666666,40.74949086666667,2,2966,72132.1,guessed annual,Q2982193,node/5551785161 node/7487528086 way/812938420,
-3048,New York Penn Station,rail,-73.9928111,40.7502382,2,31452,130792.8,estimated from views,Q54451,node/895371274,
+3048,New York Penn Station,rail,-73.9928111,40.7502382,2,31452,109342.5,estimated from views,Q54451,node/895371274,
 3049,900 South,rail,-111.896824,40.7504444,2,68,261.4,estimated from views,Q4645582,node/365739926,
 3050,Queensboro Plaza,rail,-73.9402599,40.750607,2,2791,9612.0,guessed annual,Q2177925,node/3576694434,
 3051,Orange Street,rail,-74.184929,40.7506589,2,120,1200.0,daily,Q7099727,node/6633542133,
@@ -3383,9 +3383,9 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 3381,Westbrook,rail,-72.4481264,41.2889505,0,175,62.0,daily,Q7987163,node/1267862347 relation/10530699,
 3382,Harriman,rail,-74.1399076,41.293391,0,295,382.8,estimated from views,Q5664473,node/3350779568,
 3383,Goldens Bridge,rail,-73.67761,41.294051,0,260,1321.0,guessed daily,Q5579053,node/254731645,
-3384,New Haven Union Station,rail,-72.9261259,41.29755645,0,2501,12923.8,estimated from views,Q6119589,node/6097540133 relation/5562290,
+3384,New Haven Union Station,rail,-72.9261259,41.29755645,0,2501,12914.0,estimated from views,Q6119589,node/6097540133 relation/5562290,
 3385,Old Saybrook,rail,-72.37780269999999,41.30034275,0,432,263.4,annual; daily,Q7084910,node/6097707921 relation/10344388,
-3386,Pleasant View,bus,-112.010556,41.3075,0,211,708.7,estimated from views,Q7204105,,
+3386,Pleasant View,bus,-112.010556,41.3075,0,211,707.5,estimated from views,Q7204105,,
 3387,Brecksville,rail,-81.5880668,41.3190232,0,33,114.2,estimated from views,Q48969980,node/10032312437,
 3388,Derby-Shelton,rail,-73.08359920000001,41.32031405,0,238,74.0,daily,Q1587934,node/7005528439 relation/4578807,
 3389,Redding,rail,-73.4351589,41.3248826,0,190,48.0,daily,Q1152747,node/7006505320 relation/4585239,
@@ -4073,7 +4073,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 4071,Brandeis/Roberts,rail,-71.2600499,42.3619676,0,162,386.0,daily,Q4956625,node/7005435284,
 4072,Haymarket,rail,-71.0579265,42.3620942,3,797,10597.0,daily,Q2913373,node/13818867230,
 4073,Kendall/MIT,rail,-71.0857239,42.3624178,2,590,17018.0,daily,Q533238,node/5325254494,
-4074,Watertown Yard,bus,-71.1855,42.3643,0,213,725.3,estimated from views,Q7974519,,
+4074,Watertown Yard,bus,-71.1855,42.3643,0,213,724.0,estimated from views,Q7974519,,
 4075,Central,rail,-71.10356,42.3653187,2,509,15405.0,daily,Q5060239,node/13895170625,
 4076,Watertown Square station,bus,-71.185504,42.365581,0,148,660.3,estimated from views,Q125570345,,
 4077,County Fair,rail,-87.9311456,42.3657502,0,0,114.2,estimated from views,,node/9707733333,
@@ -4124,7 +4124,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 4122,Malden Center,rail,-71.0741754,42.4266339,2,470,11724.0,daily,Q2819672,way/196049432,
 4123,Oak Grove,rail,-71.0707136,42.437228,2,676,6675.0,daily,Q3467065,way/29804423,
 4124,Ithaca Bus Terminal,bus,-76.51104744,42.4396488,0,99,533.5,estimated from views,Q28223138,way/110785344,
-4125,Jason Hargrove Transit Center,bus,-83.116811111,42.443333333,0,214,733.6,estimated from views,Q125958133,,
+4125,Jason Hargrove Transit Center,bus,-83.116811111,42.443333333,0,214,732.4,estimated from views,Q125958133,,
 4126,Wedgemere,rail,-71.1403163,42.4445699,0,150,346.0,daily,Q7979176,node/7005457615,
 4127,Zion,rail,-87.8179787,42.4492086,0,120,110.0,daily,Q8072486,node/7134004724,
 4128,River Works,rail,-70.9697149,42.4499068,0,439,36.0,daily,Q7337968,node/7005410951,
@@ -4200,7 +4200,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 4198,DL&W,rail,-78.8762555,42.8736336,2,1017,2266.6,estimated from views,Q106899305,node/13362479300,
 4199,Canalside,rail,-78.8769581,42.8777792,2,252,693.6,guessed annual,Q5388277,node/111456195,
 4200,Seneca,rail,-78.8758209,42.8812459,2,100,321.1,guessed annual,Q7450267,node/5844253031,
-4201,Metropolitan Transportation Center,bus,-78.87201766818181,42.8834650909091,0,208,684.2,estimated from views,Q4985786,way/49274163,
+4201,Metropolitan Transportation Center,bus,-78.87201766818181,42.8834650909091,0,208,683.5,estimated from views,Q4985786,way/49274163,
 4202,Church,rail,-78.8750013,42.8837992,2,91,1378.9,guessed annual,Q5116538,node/486769916,
 4203,Lafayette Square,rail,-78.8740857,42.8866182,2,98,1289.5,guessed annual,Q6471526,node/111582022,
 4204,Fountain Plaza,rail,-78.8731615,42.8894682,2,199,1229.9,guessed annual,Q5474753,node/111582398,
@@ -4775,7 +4775,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 4773,Fairview & Campus Drive,rail,-122.33230395,47.627637,2,0,114.2,estimated from views,,node/3427881333 node/427638797,
 4774,Overlake Village,rail,-122.1389276,47.6363214,2,0,114.2,estimated from views,,node/7744630738,
 4775,Redmond Technology,rail,-122.133633,47.6447978,2,0,114.2,estimated from views,,node/7744630739,
-4776,Redmond Technology Station,bus,-122.13314214210526,47.64504161052631,0,823,3515.8,estimated from views,Q20712538,way/377367750,
+4776,Redmond Technology Station,bus,-122.13314214210526,47.64504161052631,0,823,3488.9,estimated from views,Q20712538,way/377367750,
 4777,Eastern Washington Gateway Railroad,rail,-118.1516204,47.6466913,0,0,114.2,estimated from views,,node/4509797449,
 4778,University of Washington,rail,-122.303766,47.6498518,2,683,2152.9,estimated from views,Q7896563,node/8511481731,
 4779,Pence-Cole Valley Transit Center,bus,-117.26283919523812,47.6541396047619,0,49,533.5,estimated from views,Q28446668,way/354214009,
@@ -5133,7 +5133,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 5131,38th St/Washington,rail,-111.999896,33.4481098,1,0,114.2,estimated from views,,node/1498706860,"street name, not a transfer"
 5132,44th St/Washington,rail,-111.988009,33.4481731,1,0,114.2,estimated from views,,node/1498706861,"street name, not a transfer"
 5133,24th St/Washington,rail,-112.029288,33.4481929,1,0,114.2,estimated from views,,node/1498706859,"street name, not a transfer"
-5134,12th St/Washington,rail,-112.057185,33.4482454,1,41,130.2,estimated from views,Q4548933,node/1502089336,"street name, not a transfer"
+5134,12th St/Washington,rail,-112.057185,33.4482454,1,41,130.0,estimated from views,Q4548933,node/1502089336,"street name, not a transfer"
 5135,3rd St/Washington,rail,-112.070625,33.4483504,1,186,280.6,estimated from views,Q4636982,node/1502089326,"street name, not a transfer"
 5136,North 83rd Avenue and West Olive Avenue,bus,-112.237806,33.565943,0,2201,21581.9,estimated from views,Q3553869,node/8113637379,"street name, not a transfer"
 5137,Park Place,rail,-84.3882255,33.7551335,1,0,114.2,estimated from views,,node/3582046487,"street name, not a transfer"
@@ -5205,13 +5205,13 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 5203,19th Avenue & Randolph Street,rail,-122.470144,37.71461600000001,1,0,114.2,estimated from views,,node/1718880157 node/5339089422,"street name, not a transfer"
 5204,19th Avenue & North Randolph Street,rail,-122.47170299999999,37.716152300000005,1,0,114.2,estimated from views,,node/5338807825 node/6358813959,"street name, not a transfer"
 5205,San Jose Avenue & Lakeview Avenue,rail,-122.450394,37.7161806,1,0,114.2,estimated from views,,node/1718846177 node/5339088991,"street name, not a transfer"
-5206,19th Avenue & Junipero Serra Boulevard,rail,-122.4722305,37.716896500000004,1,41,130.2,estimated from views,Q141352853,node/1718880027 node/6358813958,"street name, not a transfer"
+5206,19th Avenue & Junipero Serra Boulevard,rail,-122.4722305,37.716896500000004,1,41,130.0,estimated from views,Q141352853,node/1718880027 node/6358813958,"street name, not a transfer"
 5207,San Jose Avenue & Mount Vernon Avenue,rail,-122.44868095,37.71837145,1,0,114.2,estimated from views,,node/1718846107 node/5339088992,"street name, not a transfer"
 5208,San Jose Avenue & Ocean Avenue,rail,-122.44476599999999,37.72296255,1,0,114.2,estimated from views,,node/5352315993 node/5352315994,"street name, not a transfer"
 5209,Ocean Avenue & Lee Avenue,rail,-122.454108,37.7234456,1,70,261.4,estimated from views,Q7076126,node/5338635525,"street name, not a transfer"
 5210,Ocean Avenue & Miramar Avenue,rail,-122.4581895,37.724317400000004,1,0,114.2,estimated from views,,node/1714191993 node/1714192011,"street name, not a transfer"
 5211,Ocean Avenue & Jules Avenue,rail,-122.4612321,37.7249647,1,33,114.2,estimated from views,Q14683542,node/6358812315,"street name, not a transfer"
-5212,Ocean Avenue & Jules Avenue,bus,-122.461386,37.724999,0,33,399.1,estimated from views,Q141373920,node/1711226134,"street name, not a transfer"
+5212,Ocean Avenue & Jules Avenue,bus,-122.461386,37.724999,0,33,397.4,estimated from views,Q141373920,node/1711226134,"street name, not a transfer"
 5213,San Jose Avenue & Santa Ynez Avenue,rail,-122.4423925,37.7257932,1,0,114.2,estimated from views,,node/5352315998 node/5352315999,"street name, not a transfer"
 5214,Ocean Avenue & Fairfield Way,rail,-122.4641197,37.7260088,1,28,114.2,estimated from views,Q141360472,node/1714192001,"street name, not a transfer"
 5215,Ocean Avenue & Victoria Street,rail,-122.4643342,37.7260677,1,0,114.2,estimated from views,,node/6394808896,"street name, not a transfer"
@@ -5438,7 +5438,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 5436,Woodland Avenue & 62nd Street,rail,-75.2307231,39.92811865,1,0,114.2,estimated from views,,node/7735022394 node/7735022395,"street name, not a transfer"
 5437,65th Street & Chester Avenue,rail,-75.23856375,39.9287363,1,0,114.2,estimated from views,,node/7735189603 node/7735189604,"street name, not a transfer"
 5438,Penn Street,rail,-75.2920393,39.928761699999995,1,0,114.2,estimated from views,,node/110016325 node/7191469082,"street name, not a transfer"
-5439,Saxer Avenue,rail,-75.3334332,39.92882075,1,41,130.2,estimated from views,Q5657426,node/3338197295 node/777474129,"street name, not a transfer"
+5439,Saxer Avenue,rail,-75.3334332,39.92882075,1,41,130.0,estimated from views,Q5657426,node/3338197295 node/777474129,"street name, not a transfer"
 5440,Kingsessing Avenue & Cemetery Avenue,rail,-75.2353872,39.92895045,1,0,114.2,estimated from views,,node/7206995476 node/7206995477,"street name, not a transfer"
 5441,65th Street & Belmar Street,rail,-75.2409264,39.9290335,1,0,114.2,estimated from views,,node/7735189601 node/7735189602,"street name, not a transfer"
 5442,Elmwood Avenue & 58th Street,rail,-75.2206029,39.9290501,1,0,114.2,estimated from views,,node/7735022715 node/7735022716,"street name, not a transfer"
@@ -5716,7 +5716,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 5714,Church Avenue,rail,-73.979678,40.644041,1,1139,5784.4,guessed annual,Q1809285,node/1123921281,"street name, not a transfer"
 5715,53rd Street,rail,-74.014034,40.645069,1,515,5998.8,guessed annual,Q2007665,node/537402570,"street name, not a transfer"
 5716,Beverly Road,rail,-73.9489324,40.6451265,1,491,2893.7,guessed annual,Q2275154,node/5106263424,"street name, not a transfer"
-5717,Rockaway Parkway Bus Station,bus,-73.90201219583332,40.64576949791667,0,216,750.6,estimated from views,Q7354955,way/1212106772 way/221742054 way/221742063 way/221742066,"street name, not a transfer"
+5717,Rockaway Parkway Bus Station,bus,-73.90201219583332,40.64576949791667,0,216,749.5,estimated from views,Q7354955,way/1212106772 way/221742054 way/221742063 way/221742066,"street name, not a transfer"
 5718,9th Avenue,rail,-73.9943519,40.6463249,1,1133,3827.9,guessed annual,Q2439660,node/1270745409,"street name, not a transfer"
 5719,Centre Avenue,rail,-73.663821,40.6481684,0,162,1460.0,daily,Q5062228,node/261435822,"street name, not a transfer"
 5720,45th Street,rail,-74.010006,40.648939,1,400,5475.6,guessed annual,Q2614385,node/2013832047,"street name, not a transfer"
@@ -6043,7 +6043,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 6041,91st Street (Beverly Hills),rail,-87.6671729,41.727968,0,91,368.0,daily,Q4645769,node/716918077,"street name, not a transfer"
 6042,91st Street (Chesterfield),rail,-87.6020197,41.7298903,0,100,23.0,daily,Q4645765,node/1325607786,"street name, not a transfer"
 6043,87th Street (South Chicago),rail,-87.5483328,41.7385005,0,119,106.0,daily,Q4645012,node/712911964,"street name, not a transfer"
-6044,Flatbush Avenue Station,bus,-72.71661398333333,41.741905094444434,0,263,1241.8,estimated from views,Q5457869,way/677409208,"street name, not a transfer"
+6044,Flatbush Avenue Station,bus,-72.71661398333333,41.741905094444434,0,263,1239.7,estimated from views,Q5457869,way/677409208,"street name, not a transfer"
 6045,83rd Street (Avalon Park),rail,-87.5986812,41.7444903,0,72,56.0,daily,Q4644740,node/1325604919,"street name, not a transfer"
 6046,83rd Street (South Chicago),rail,-87.5515695,41.7457139,0,62,74.0,daily,Q4644741,node/712911963,"street name, not a transfer"
 6047,Kane Street Station,bus,-72.7096935068182,41.750794927272715,0,37,533.5,estimated from views,Q14714969,way/677420511,"street name, not a transfer"
@@ -6169,7 +6169,7 @@ station_id,name,mode,lon,lat,lines,views,boardings,boardings_source,wikidata,osm
 6167,Buffalo–Exchange Street Station,rail,-78.8740014,42.8785335,0,1171,70.2,annual,Q3096092,way/119487728,"street name, not a transfer"
 6168,Wisconsin Avenue,rail,-87.9071354,43.0383903,1,0,114.2,estimated from views,,node/5731029567 node/5731288368,"street name, not a transfer"
 6169,Shady Lane,rail,-85.5804023,43.2481282,0,0,114.2,estimated from views,,node/4364818913,"street name, not a transfer"
-6170,Kenrick Avenue Park and Ride,bus,-93.2844,44.7067,0,33,399.1,estimated from views,Q6391340,,"street name, not a transfer"
+6170,Kenrick Avenue Park and Ride,bus,-93.2844,44.7067,0,33,397.4,estimated from views,Q6391340,,"street name, not a transfer"
 6171,147th Street,bus,-93.2177,44.7352,0,101,829.0,daily,Q4549843,,"street name, not a transfer"
 6172,140th Street,bus,-93.2175,44.748,0,489,1438.2,estimated from views,Q4549626,,"street name, not a transfer"
 6173,St. Albans,rail,-73.0860986,44.8122728,0,738,5.4,annual,Q7586744,node/7013023823,"street name, not a transfer"

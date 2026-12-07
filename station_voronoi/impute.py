@@ -27,12 +27,12 @@ def estimate(views, boardings):
 
 
 def fit(views, boardings):
-    """Boardings predicted from views by the nondecreasing fit of log boardings on log views."""
+    """Boardings predicted from views by an isotonic fit of log boardings on views."""
     known = np.isfinite(boardings) & (boardings > 0)
-    x, y = np.log1p(views[known]), np.log(boardings[known])
+    x, y = views[known].astype(float), np.log(boardings[known])
     order = np.argsort(x, kind="stable")
     fitted = isotonic_regression(y[order]).x
     # equal views must get one estimate, so the fit is averaged over ties before interpolating
     xs, inverse = np.unique(x[order], return_inverse=True)
     ys = np.bincount(inverse, fitted) / np.bincount(inverse)
-    return np.exp(np.interp(np.log1p(views), xs, ys))
+    return np.exp(np.interp(views, xs, ys))

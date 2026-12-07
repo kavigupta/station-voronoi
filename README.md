@@ -71,7 +71,7 @@ Covers the US and Puerto Rico.
   - `lines`: lines in `routes.csv` with a stop within 200 m; routes sharing a stop are one line; 0 for bus
   - `views`
   - `boardings`: from the infobox, else estimated
-    - estimate: nondecreasing fit of log boardings on log views, fit separately for rail and bus
+    - estimate: isotonic fit of log boardings on views, separately for rail and bus
     - infobox counts over 100× the estimate are replaced by it
   - `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
   - `wikidata`
