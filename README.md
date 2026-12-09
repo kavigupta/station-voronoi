@@ -54,3 +54,20 @@ Covers the US and Puerto Rico.
   - stated: `daily`, `monthly` or `annual`
   - unstated: `guessed annual` at 20,000 or more, else `guessed daily`
   - joined with `; ` when the infobox has counts for several systems, which are summed
+
+### `station-voronoi importance`
+
+`stops_with_importance.csv`: one row per stop in `stops.csv` that could be a station.
+
+- Left out:
+  - stops with no name
+  - tourist, disused, historic and miniature railways
+  - bus stops whose Wikidata item is a rail station's, or has no English article
+- Columns:
+  - `source`, `osm_type`, `osm_id`, `wikidata`, `name`, `lon`, `lat`: from `stops.csv`
+  - `mode`: `rail`, or `bus` for stops with no `railway`
+  - `views`: from `wikipedia.csv`, 0 without an article
+  - `daily_boardings`: from `wikipedia.csv`, else estimated
+    - estimate: isotonic fit of log boardings on views, separately for rail and bus
+    - infobox counts over 100× the estimate are replaced by it
+  - `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
