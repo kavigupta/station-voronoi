@@ -71,6 +71,7 @@ Covers the US and Puerto Rico.
     - estimate: isotonic fit of log boardings on views, separately for rail and bus
     - infobox counts over 100× the estimate are replaced by it
   - `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
+<<<<<<< HEAD
 
 ### `station-voronoi stations`
 
@@ -86,3 +87,5 @@ Covers the US and Puerto Rico.
   - `mode`: `rail` or `bus`
   - `views`, `boardings`, `boardings_source`, `wikidata`: of its stop with the most views
   - `osm_ids`: space-separated `type/id`s
+=======
+>>>>>>> origin/main
