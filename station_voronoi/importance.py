@@ -2,6 +2,7 @@ import os
 
 import numpy as np
 import pandas as pd
+from scipy.spatial.distance import pdist
 
 from station_voronoi import impute
 from station_voronoi.spatial import unit_xyz
@@ -19,7 +20,7 @@ FIELDS = [
     "daily_boardings",
     "boardings_source",
 ]
-SPREAD_METERS = 500
+SPREAD_METERS = 1000
 
 
 def could_be_station(stops, wiki):
@@ -34,14 +35,11 @@ def could_be_station(stops, wiki):
 
 
 def system_items(stops):
-    """Items with a stop over SPREAD_METERS from their center, counting only OpenStreetMap stops when the item has any."""
+    """Items on a pair of stops over SPREAD_METERS apart."""
     stops = stops[stops.wikidata != ""]
-    in_osm = stops.wikidata.isin(stops.wikidata[stops.source == "osm"])
-    stops = stops[(stops.source == "osm") | ~in_osm]
     xyz = unit_xyz(stops.lon.values, stops.lat.values)
-    center = pd.DataFrame(xyz).groupby(stops.wikidata.values).transform("mean").values
-    spread = pd.Series(np.linalg.norm(xyz - center, axis=1)).groupby(stops.wikidata.values).max()
-    return spread.index[spread > SPREAD_METERS]
+    width = {item: pdist(xyz[i]).max(initial=0) for item, i in stops.groupby("wikidata").indices.items()}
+    return sorted(item for item, meters in width.items() if meters > SPREAD_METERS)
 
 
 def build(data_dir):
@@ -50,7 +48,6 @@ def build(data_dir):
     wiki = pd.read_csv(os.path.join(data_dir, "wikipedia.csv")).set_index("wikidata")
 
     stops["mode"] = np.where(stops.railway != "", "rail", "bus")
-    # lines, agencies and streets tagged on many stops
     stops.loc[stops.wikidata.isin(system_items(stops)), "wikidata"] = ""
     stops["views"] = stops.wikidata.map(wiki.views).fillna(0).astype(int)
     stops["boardings"] = stops.wikidata.map(wiki.daily_boardings)

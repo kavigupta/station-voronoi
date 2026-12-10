@@ -20,12 +20,11 @@ def test_bus_stops_of_rail_items_without_articles_or_in_osm_cannot_be_stations()
     assert importance.could_be_station(stops, wiki).tolist() == [True, False, False, True, False, True]
 
 
-def test_system_items_are_spread_over_osm_objects():
+def test_system_items_are_on_stops_far_apart():
     stops = stops_frame(
         {
-            "source": ["wikidata", "osm", "osm", "osm", "osm"],
-            "wikidata": ["Q9", "Q9", "Q7", "Q7", ""],
-            "lon": [1.0, 1.001, 2.0, 2.1, 3.0],
+            "wikidata": ["Q9", "Q9", "Q7", "Q7", "", ""],
+            "lon": [1.0, 1.005, 2.0, 2.1, 3.0, 4.0],
         }
     )
-    assert importance.system_items(stops).tolist() == ["Q7"]
+    assert importance.system_items(stops) == ["Q7"]
