@@ -87,3 +87,17 @@ Covers the US and Puerto Rico.
   - `mode`: `rail` or `bus`
   - `views`, `boardings`, `boardings_source`, `wikidata`: of its stop with the most views
   - `osm_ids`: space-separated `type/id`s
+
+### `station-voronoi dedupe`
+
+`station_tracts.csv`: one row per station.
+
+- Ranking: rail before bus, then more boardings
+- Merging:
+  1. keep the top-ranked station in each tract
+  2. going down the ranking, merge each kept station into the closest station still kept within 600 m, if any
+- Columns:
+  - `station_id`, `name`
+  - `geoid`: 2020 census tract, blank if outside every tract
+  - `merged_into`: winning `station_id`, or -1 if kept
+  - `merge_reason`: `same tract`, `within 600 m`, `in no tract`, or blank
