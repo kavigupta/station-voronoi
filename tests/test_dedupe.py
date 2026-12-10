@@ -9,11 +9,16 @@ def frame(rows, mode="rail"):
     return pd.DataFrame(rows, columns=["station_id", "name", "lon", "lat", "boardings"]).assign(mode=mode)
 
 
-def test_merge_close_takes_closest_pair_first():
-    # B is closer to C than to A, so C absorbs B, and A survives because B is already gone
+def test_merge_close_merges_into_the_closest_better_kept_station():
     # 0.001 degrees of longitude at the equator is about 111 m
     stations = frame([(0, "A", 0.0, 0, 100), (1, "B", 0.004, 0, 50), (2, "C", 0.007, 0, 200)])
     assert dedupe.merge_close(stations).tolist() == [-1, 2, -1]
+
+
+def test_merge_close_does_not_chain():
+    # B loses to A, so C, which is only close to B, stays
+    stations = frame([(0, "A", 0.0, 0, 300), (1, "B", 0.004, 0, 200), (2, "C", 0.008, 0, 100)])
+    assert dedupe.merge_close(stations).tolist() == [-1, 0, -1]
 
 
 def test_dedupe_keeps_best_station_per_tract():

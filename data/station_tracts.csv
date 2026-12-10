@@ -46,15 +46,15 @@ station_id,name,geoid,merged_into,merge_reason
 44,Coconut Grove,12086007005,-1,
 45,Vizcaya,12086006715,-1,
 46,Financial District,12086006716,-1,
-47,Brickell,12086006717,48,within 600 m
+47,Brickell,12086006717,46,within 600 m
 48,Tenth Street Promenade,12086006718,49,within 600 m
 49,Brickell City Centre,12086006720,-1,
 50,Fifth Street,12086006720,49,same tract
 51,Riverwalk,12086003704,52,same tract
 52,Knight Center,12086003704,49,within 600 m
 53,Third Street,12086003705,55,same tract
-54,Bayfront Park,12086003703,52,within 600 m
-55,Miami Avenue,12086003705,52,within 600 m
+54,Bayfront Park,12086003703,-1,
+55,Miami Avenue,12086003705,58,within 600 m
 56,First Street,12086003704,52,same tract
 57,Government Center (Metrorail),12086003606,58,same tract
 58,Government Center,12086003606,-1,
@@ -494,7 +494,7 @@ station_id,name,geoid,merged_into,merge_reason
 492,Congress Street & Stone Avenue,04019000100,486,same tract
 493,Congress Street & 6th Avenue,04019000100,486,same tract
 494,Tucson,04019000402,495,same tract
-495,4th Avenue & 9th Street,04019000402,491,within 600 m
+495,4th Avenue & 9th Street,04019000402,-1,
 496,4th Avenue & 7th Street,04019000402,495,same tract
 497,4th Avenue & 5th Street,04019000401,-1,
 498,University Boulevard & 3rd Avenue,04019000401,497,same tract
@@ -966,7 +966,7 @@ station_id,name,geoid,merged_into,merge_reason
 964,Bankhead,13121008500,-1,
 965,Pacific Avenue,06037575902,958,within 600 m
 966,Kensington,13089023113,-1,
-967,5th Street,06037576200,965,within 600 m
+967,5th Street,06037576200,-1,
 968,Decatur,13089022601,969,same tract
 969,Avondale,13089022601,-1,
 970,Midtown Transit Station,13121001206,-1,
@@ -1338,7 +1338,7 @@ station_id,name,geoid,merged_into,merge_reason
 1336,Mint Street,37119000103,-1,
 1337,Gateway Station,37119000103,1336,same tract
 1338,Charlotte Gateway Station,37119000102,1336,within 600 m
-1339,Johnson & Wales,37119000502,1338,within 600 m
+1339,Johnson & Wales,37119000502,1336,within 600 m
 1340,Irwin Avenue,37119000502,1339,same tract
 1341,Parkwood,37119000700,1344,within 600 m
 1342,Wesley Heights,37119004102,-1,
@@ -1754,8 +1754,8 @@ station_id,name,geoid,merged_into,merge_reason
 1752,23rd Street,06075022600,1754,within 600 m
 1753,Right of Way & 21st Street,06075021100,1746,within 600 m
 1754,22nd Street,06075061402,-1,
-1755,Right of Way & Liberty Street,06075020602,1753,within 600 m
-1756,Right of Way & 20th Street,06075020601,1753,within 600 m
+1755,Right of Way & Liberty Street,06075020602,1756,within 600 m
+1756,Right of Way & 20th Street,06075020601,-1,
 1757,Ashland,51085320601,-1,
 1758,Judah Street & La Playa Street,06075035202,-1,
 1759,Judah Street & 46th Avenue,06075035202,1758,same tract
@@ -1804,7 +1804,7 @@ station_id,name,geoid,merged_into,merge_reason
 1802,Market Street & Guerrero Street,06075020202,1801,same tract
 1803,Market Street & Laguna Street,06075020202,1801,same tract
 1804,Mission Rock,06075060701,1797,same tract
-1805,Market Street & Gough Street,06075020101,1808,within 600 m
+1805,Market Street & Gough Street,06075020101,-1,
 1806,Fruitvale,06001406100,-1,
 1807,Market Street & South Van Ness Avenue,06075020101,1805,same tract
 1808,Van Ness,06075017700,1816,within 600 m
@@ -1835,19 +1835,19 @@ station_id,name,geoid,merged_into,merge_reason
 1833,Market Street & Stockton Street,06075061501,1844,same tract
 1834,Powell Street & O'Farrell Street,06075012301,1830,within 600 m
 1835,White Sulphur Springs,54025950101,-1,
-1836,Union Square/Market Street,06075011700,1834,within 600 m
+1836,Union Square/Market Street,06075011700,1830,within 600 m
 1837,Powell Street & Geary Street,06075012301,1834,same tract
 1838,Market Street & 3rd Street,06075061501,1844,same tract
 1839,Market Street & Kearny Street,06075061501,1844,same tract
 1840,Powell Street & Post Street,06075012302,1830,within 600 m
 1841,Market Street & New Montgomery Street,06075061501,1844,same tract
-1842,Powell Street & Sutter Street,06075012100,1840,within 600 m
+1842,Powell Street & Sutter Street,06075012100,1830,within 600 m
 1843,Salesforce Transit Center,06075061501,1844,same tract
 1844,Montgomery Street,06075061501,1865,within 600 m
 1845,Market Street & 2nd Street,06075011700,1836,same tract
 1846,San Francisco Transbay Terminal,06075061501,1844,same tract
 1847,Folsom,06075061507,1865,same tract
-1848,Powell Street & Bush Street,06075011902,1840,within 600 m
+1848,Powell Street & Bush Street,06075011902,1886,within 600 m
 1849,California Street & Van Ness Avenue,06075011101,-1,
 1850,California Street & Polk Street,06075011101,1849,same tract
 1851,California Street & Larkin Street,06075011101,1849,same tract
@@ -1876,7 +1876,7 @@ station_id,name,geoid,merged_into,merge_reason
 1874,California Street & Drumm Street,06075011700,1836,same tract
 1875,Oakland-Jack London Square,06001403302,1898,same tract
 1876,Powell Street & Clay Street,06075011200,1856,same tract
-1877,Washington Street & Leavenworth Street,06075011001,1856,within 600 m
+1877,Washington Street & Leavenworth Street,06075011001,-1,
 1878,Don Chee Way & Steuart Street,06075061507,1865,same tract
 1879,Washington Street & Jones Street,06075010800,1877,within 600 m
 1880,Washington Street & Taylor Street,06075010800,1879,same tract
@@ -1895,7 +1895,7 @@ station_id,name,geoid,merged_into,merge_reason
 1893,Jackson Street & Mason Street,06075010800,1879,same tract
 1894,Mason Street & Jackson Street,06075010800,1879,same tract
 1895,Mason Street & Pacific Avenue,06075010800,1879,same tract
-1896,Hyde Street & Broadway,06075010901,-1,
+1896,Hyde Street & Broadway,06075010901,1877,within 600 m
 1897,The Embarcadero & Washington Street,06075010500,1873,same tract
 1898,Lake Merritt,06001403302,-1,
 1899,Mason Street & Broadway,06075010800,1879,same tract
@@ -1907,7 +1907,7 @@ station_id,name,geoid,merged_into,merge_reason
 1905,The Embarcadero & Broadway,06075010500,1873,same tract
 1906,Hyde Street & Union Street,06075010901,1896,same tract
 1907,Mason Street & Union Street,06075010300,-1,
-1908,Hyde Street & Filbert Street,06075010201,1896,within 600 m
+1908,Hyde Street & Filbert Street,06075010201,1907,within 600 m
 1909,The Embarcadero & Green Street,06075010500,1873,same tract
 1910,Mason Street & Filbert Street,06075010300,1907,same tract
 1911,Hyde Street & Greenwich Street,06075010201,1908,same tract
@@ -1918,7 +1918,7 @@ station_id,name,geoid,merged_into,merge_reason
 1916,The Embarcadero & Greenwich Street,06075010500,1873,same tract
 1917,Columbus Avenue & Chestnut Street,06075010401,1914,same tract
 1918,Oakland City Center - 12th Street,06001403000,-1,
-1919,Taylor Street & Columbus Avenue,06075010102,1914,within 600 m
+1919,Taylor Street & Columbus Avenue,06075010102,1928,within 600 m
 1920,Taylor Street & Francisco Street,06075010102,1919,same tract
 1921,Hyde Street & Bay Street,06075010202,1928,within 600 m
 1922,West Oakland,06001402200,-1,
@@ -1934,7 +1934,7 @@ station_id,name,geoid,merged_into,merge_reason
 1932,Jefferson Street & Taylor Street,06075010101,1928,same tract
 1933,Pier 39,06075010101,1928,same tract
 1934,Jefferson Street & Powell Street,06075010101,1928,same tract
-1935,Uptown Transit Center,06001402801,1930,within 600 m
+1935,Uptown Transit Center,06001402801,-1,
 1936,Silverton,08111972600,-1,
 1937,Clifton Forge,51005070100,-1,
 1938,MacArthur,06001401100,-1,
@@ -2318,7 +2318,7 @@ station_id,name,geoid,merged_into,merge_reason
 2316,Plaza,29095007301,-1,
 2317,Art Museums,29095006900,2316,within 600 m
 2318,North Bethesda,24031701216,-1,
-2319,Southmoreland,29095016801,2317,within 600 m
+2319,Southmoreland,29095016801,-1,
 2320,Concourse B,21015980100,-1,
 2321,Topeka,20177004000,-1,
 2322,Concourse A,21015980100,2320,same tract
@@ -2676,7 +2676,7 @@ station_id,name,geoid,merged_into,merge_reason
 2674,Elmwood Avenue & 69th Street,42101006200,2662,same tract
 2675,Veterans Square,42045407502,2656,same tract
 2676,Orange Street,42045407502,2656,same tract
-2677,Woodland Avenue & 72nd Street,42101006300,2661,within 600 m
+2677,Woodland Avenue & 72nd Street,42101006300,2654,within 600 m
 2678,Darby Transportation Center,42045402500,2667,same tract
 2679,Elmwood Avenue & 68th Street,42101006200,2662,same tract
 2680,Magnolia Avenue,42045403200,2691,same tract
@@ -2726,7 +2726,7 @@ station_id,name,geoid,merged_into,merge_reason
 2724,Elmwood Avenue & Edgewood Street,42101006700,2694,same tract
 2725,Springfield Road,42045403300,-1,
 2726,Woodland Avenue & 63rd Street,42101006600,2716,same tract
-2727,Kingsessing Avenue & 65th Street,42101006400,2716,within 600 m
+2727,Kingsessing Avenue & 65th Street,42101006400,-1,
 2728,65th Street & Kingsessing Avenue,42101006400,2727,same tract
 2729,Elmwood Avenue & 59th Street,42101006700,2694,same tract
 2730,Woodland Avenue & 62nd Street,42101006600,2716,same tract
@@ -2768,7 +2768,7 @@ station_id,name,geoid,merged_into,merge_reason
 2766,Chester Avenue & 58th Street,42101006500,2735,same tract
 2767,Ellsworth-Federal,42101002300,-1,
 2768,Woodland Avenue & 54th Street,42101007000,2755,same tract
-2769,Chester Avenue & 57th Street,42101007101,2755,within 600 m
+2769,Chester Avenue & 57th Street,42101007101,-1,
 2770,Grays Avenue & 51st Street,42101039100,2741,same tract
 2771,Lansdowne,42045402000,-1,
 2772,Woodland Avenue & 53rd Street,42101007400,-1,
@@ -2904,7 +2904,7 @@ station_id,name,geoid,merged_into,merge_reason
 2902,69th Street Transportation Center,42045400500,-1,
 2903,63rd Street,42101009600,2899,same tract
 2904,Lancaster Avenue & Haverford Avenue,42101010800,2898,same tract
-2905,Lancaster Avenue & 40th Street,42101010600,2898,within 600 m
+2905,Lancaster Avenue & 40th Street,42101010600,-1,
 2906,Lancaster Avenue & Wallace Street,42101010700,2905,within 600 m
 2907,Millbourne,42045410500,-1,
 2908,Frankford Avenue & Delaware Avenue,42101014202,2921,within 600 m
@@ -3443,7 +3443,7 @@ station_id,name,geoid,merged_into,merge_reason
 3441,Midvale Fort Union,49035112404,-1,
 3442,71st Street,36047019000,-1,
 3443,18th Avenue,36047024800,-1,
-3444,Bay Parkway,36047045000,3450,within 600 m
+3444,Bay Parkway,36047045000,-1,
 3445,Clifton,36085000600,-1,
 3446,Cedarhurst,36059411200,-1,
 3447,86th Street,36047013800,-1,
@@ -3468,7 +3468,7 @@ station_id,name,geoid,merged_into,merge_reason
 3466,Oceanside,36059413002,-1,
 3467,Newkirk Plaza,36047052000,-1,
 3468,8th Avenue,36047011800,-1,
-3469,50th Street,36047022000,3479,within 600 m
+3469,50th Street,36047022000,-1,
 3470,Ditmas Avenue,36047048600,-1,
 3471,Hewlett,36059411700,-1,
 3472,Lebanon,34019010802,-1,
@@ -3528,7 +3528,7 @@ station_id,name,geoid,merged_into,merge_reason
 3526,Lefferts Boulevard,36081071600,3482,same tract
 3527,Rockaway Avenue,36047091800,-1,
 3528,Sterling Street,36047032900,-1,
-3529,Junius Street,36047091000,3530,within 600 m
+3529,Junius Street,36047091000,3527,within 600 m
 3530,Livonia Avenue,36047113200,3532,within 600 m
 3531,Merrick,36059415201,-1,
 3532,Pennsylvania Avenue,36047112600,-1,
@@ -3572,7 +3572,7 @@ station_id,name,geoid,merged_into,merge_reason
 3570,Euclid Avenue,36047119600,-1,
 3571,Atlantic Avenue,36047114400,3585,within 600 m
 3572,Seaford,36059416000,-1,
-3573,East New York,36047036502,3571,within 600 m
+3573,East New York,36047036502,3585,within 600 m
 3574,Grant Avenue,36047120200,3570,within 600 m
 3575,Murray North,49035112101,3516,same tract
 3576,Alabama Avenue,36047119800,3564,same tract
@@ -3615,16 +3615,16 @@ station_id,name,geoid,merged_into,merge_reason
 3613,Lakeview,36059405900,-1,
 3614,Ozone Park–Lefferts Boulevard,36081010600,-1,
 3615,Bergen Street,36047006901,-1,
-3616,Lafayette Avenue,36047018100,3618,within 600 m
+3616,Lafayette Avenue,36047018100,3608,within 600 m
 3617,Halsey Street,36047037300,3628,within 600 m
 3618,Fulton Street,36047003300,3608,within 600 m
 3619,Terminal A,34013980200,3677,same tract
 3620,Meadowbrook,49035111601,-1,
 3621,Clinton–Washington Avenues,36047019700,3605,within 600 m
 3622,Lindenhurst,36103124002,-1,
-3623,Hoyt–Schermerhorn Streets,36047004100,3634,within 600 m
+3623,Hoyt–Schermerhorn Streets,36047004100,3638,within 600 m
 3624,Wilson Avenue,36047041100,-1,
-3625,Nevins Street,36047003700,3634,within 600 m
+3625,Nevins Street,36047003700,3608,within 600 m
 3626,Easton Intermodal Transportation Center,42095014400,-1,
 3627,Classon Avenue,36047023100,3629,within 600 m
 3628,Gates Avenue,36047039700,-1,
@@ -3654,7 +3654,7 @@ station_id,name,geoid,merged_into,merge_reason
 3652,P4,34013980200,3677,same tract
 3653,Myrtle Avenue,36047028700,-1,
 3654,111th Street,36081013000,-1,
-3655,Clark Street,36047000501,3659,within 600 m
+3655,Clark Street,36047000501,-1,
 3656,Central Avenue,36047042300,3642,within 600 m
 3657,Knickerbocker Avenue,36047043100,3676,within 600 m
 3658,Richard Street,34017005801,-1,
@@ -3717,8 +3717,8 @@ station_id,name,geoid,merged_into,merge_reason
 3715,Jamaica–179th Street,36081046800,-1,
 3716,Essex Street,34017007400,3729,same tract
 3717,Metropolitan Avenue,36047051300,-1,
-3718,Park Place,36061002100,3710,within 600 m
-3719,City Hall,36061003100,3718,within 600 m
+3718,Park Place,36061002100,3699,within 600 m
+3719,City Hall,36061003100,3699,within 600 m
 3720,Belmont Park,36081056800,-1,
 3721,East Broadway,36061000600,3736,within 600 m
 3722,Lorimer Street,36047051300,3717,same tract
@@ -3824,7 +3824,7 @@ station_id,name,geoid,merged_into,merge_reason
 3822,Vernon Boulevard–Jackson Avenue,36081000701,-1,
 3823,46th Street–Bliss Street,36081025301,-1,
 3824,Bethpage,36059520001,-1,
-3825,23rd Street,36061009100,3835,within 600 m
+3825,23rd Street,36061009100,-1,
 3826,Oakdale,36103147602,-1,
 3827,Harriet Tubman Square,34013022900,3845,same tract
 3828,40th Street–Lowery Street,36081018101,3823,within 600 m
@@ -3854,7 +3854,7 @@ station_id,name,geoid,merged_into,merge_reason
 3852,Queens Plaza,36081003301,-1,
 3853,Junction Boulevard,36081027301,-1,
 3854,Carle Place,36059303800,-1,
-3855,65th Street,36081029300,3840,within 600 m
+3855,65th Street,36081029300,-1,
 3856,34th Street–Herald Square,36061010100,3858,same tract
 3857,103rd Street–Corona Plaza,36081040502,3853,within 600 m
 3858,New York Penn Station,36061010100,-1,
@@ -3865,17 +3865,17 @@ station_id,name,geoid,merged_into,merge_reason
 3863,34th Street–Penn Station,36061010900,3858,within 600 m
 3864,Grand Central–42nd Street,36061009200,3874,same tract
 3865,111th Street,36081040102,-1,
-3866,36th Street,36081005500,3868,within 600 m
+3866,36th Street,36081005500,3884,within 600 m
 3867,Gilman,17075950600,-1,
 3868,39th Avenue,36081003100,3884,within 600 m
-3869,Grand Central,36061009400,3873,within 600 m
+3869,Grand Central,36061009400,3874,within 600 m
 3870,Northern Boulevard,36081025500,-1,
 3871,Westbury,36059304100,-1,
 3872,Mets–Willets Point,36081038302,3723,same tract
 3873,5th Avenue,36061008400,3874,within 600 m
 3874,Grand Central Terminal,36061009200,-1,
 3875,21st Street–Queensbridge,36081002500,-1,
-3876,42nd Street–Bryant Park,36061011300,3873,within 600 m
+3876,42nd Street–Bryant Park,36061011300,-1,
 3877,Wyandanch,36103122501,-1,
 3878,Times Square–42nd Street,36061011300,3876,same tract
 3879,Mountain Station,34013019100,-1,
@@ -3891,7 +3891,7 @@ station_id,name,geoid,merged_into,merge_reason
 3889,42nd Street–Port Authority Bus Terminal,36061011900,3881,same tract
 3890,Steinway Street,36081015700,-1,
 3891,Lexington Avenue–53rd Street,36061010000,3887,same tract
-3892,47th–50th Streets–Rockefeller Center,36061012500,-1,
+3892,47th–50th Streets–Rockefeller Center,36061012500,3876,within 600 m
 3893,Park Avenue,34013000800,-1,
 3894,Flushing–Main Street,36081085300,-1,
 3895,Roosevelt Island,36061023804,-1,
@@ -3899,7 +3899,7 @@ station_id,name,geoid,merged_into,merge_reason
 3897,Stadium,49035101402,-1,
 3898,49th Street,36061012500,3892,same tract
 3899,University South Campus,49035101402,3897,same tract
-3900,5th Avenue–53rd Street,36061010400,3892,within 600 m
+3900,5th Avenue–53rd Street,36061010400,-1,
 3901,Library,49035102300,3896,within 600 m
 3902,900 East,49035101700,-1,
 3903,Trolley,49035101900,3902,within 600 m
@@ -3911,14 +3911,14 @@ station_id,name,geoid,merged_into,merge_reason
 3909,Broadway,36081005900,-1,
 3910,Patchogue,36103159000,-1,
 3911,Salt Lake Central,49035102502,3924,within 600 m
-3912,50th Street,36061013100,3892,within 600 m
+3912,50th Street,36061013100,-1,
 3913,59th Street,36061011402,3915,same tract
 3914,Murray Hill,36081116700,-1,
 3915,Lexington Avenue–59th Street,36061011402,-1,
 3916,7th Avenue,36061013100,3912,same tract
 3917,Bayside,36081112900,-1,
 3918,Gallivan Plaza,49035114000,3896,same tract
-3919,57th Street,36061011201,3922,within 600 m
+3919,57th Street,36061011201,3900,within 600 m
 3920,Fort Douglas,49035101402,3897,same tract
 3921,Lexington Avenue–63rd Street,36061012000,3932,same tract
 3922,57th Street–7th Avenue,36061013700,3933,within 600 m
@@ -4031,7 +4031,7 @@ station_id,name,geoid,merged_into,merge_reason
 4029,Hunts Point Avenue,36005011900,-1,
 4030,Speonk,36103190503,-1,
 4031,137th Street–City College,36061022301,-1,
-4032,Intervale Avenue,36005012901,4034,within 600 m
+4032,Intervale Avenue,36005012901,4027,within 600 m
 4033,Harlem–148th Street,36061023600,-1,
 4034,Simpson Street,36005015900,4029,within 600 m
 4035,145th Street,36061023100,-1,
@@ -4080,7 +4080,7 @@ station_id,name,geoid,merged_into,merge_reason
 4078,175th Street,36061026300,4087,within 600 m
 4079,176th Street,36005022701,-1,
 4080,Mountain Avenue,34013016100,4070,same tract
-4081,George Washington Bridge Bus Station,36061026500,4078,within 600 m
+4081,George Washington Bridge Bus Station,36061026500,4087,within 600 m
 4082,Bronx Park East,36005023000,-1,
 4083,Yaphank-BNL,36103159414,-1,
 4084,Passaic,34031175704,-1,
@@ -4096,7 +4096,7 @@ station_id,name,geoid,merged_into,merge_reason
 4094,Morris Park,36005024800,-1,
 4095,Wesmont,34003060002,-1,
 4096,191st Street,36061027900,-1,
-4097,182nd–183rd Streets,36005038301,4102,within 600 m
+4097,182nd–183rd Streets,36005038301,-1,
 4098,Smithtown,36103134908,-1,
 4099,Pelham Parkway,36005022401,-1,
 4100,Montclair Heights,34013016100,4070,same tract
@@ -5053,12 +5053,12 @@ station_id,name,geoid,merged_into,merge_reason
 5051,Roxbury Crossing,25025081400,-1,
 5052,Brookline Hills,25021400700,-1,
 5053,Michigan,26163520800,5039,same tract
-5054,Riverway,25025081102,5060,within 600 m
+5054,Riverway,25025081102,5040,within 600 m
 5055,Campus Martius,26163520700,5064,same tract
 5056,Rosa Parks Transit Center,26163520700,5064,same tract
 5057,Brookline Village,25021400900,-1,
 5058,Woodland,25017374300,-1,
-5059,Melnea Cass Boulevard station,25025080401,5068,within 600 m
+5059,Melnea Cass Boulevard station,25025080401,-1,
 5060,Mission Park,25025081001,5040,within 600 m
 5061,Grayslake,17097861105,-1,
 5062,Bricktown,26163517200,5049,same tract
@@ -5096,7 +5096,7 @@ station_id,name,geoid,merged_into,merge_reason
 5094,Massachusetts Avenue,25025010405,-1,
 5095,Adelaide Street,26163517300,-1,
 5096,Union Park Street station,25025071201,5085,within 600 m
-5097,Sutherland Road,25025000503,5107,within 600 m
+5097,Sutherland Road,25025000503,-1,
 5098,Longwood,25021400100,5109,within 600 m
 5099,Sproat Street,26163522500,5095,within 600 m
 5100,Coolidge Corner,25021400401,-1,
@@ -5104,7 +5104,7 @@ station_id,name,geoid,merged_into,merge_reason
 5102,Symphony,25025010404,5094,within 600 m
 5103,Saint Paul Street,25021400201,5100,within 600 m
 5104,McHenry,17111870606,-1,
-5105,East Berkeley Street station,25025070402,5096,within 600 m
+5105,East Berkeley Street station,25025070402,-1,
 5106,Kent Street,25021400100,5098,same tract
 5107,Washington Street,25025000505,5123,within 600 m
 5108,Hawes Street,25021400100,5098,same tract
@@ -5126,7 +5126,7 @@ station_id,name,geoid,merged_into,merge_reason
 5124,Griggs Street,25025000704,5132,within 600 m
 5125,Kenmore,25025010104,-1,
 5126,Blandford Street,25025010103,5131,same tract
-5127,Tufts Medical Center,25025070201,5143,within 600 m
+5127,Tufts Medical Center,25025070201,-1,
 5128,BU East,25025010103,5131,same tract
 5129,South Station Bus Terminal,25025070104,5145,same tract
 5130,Copley,25025010702,5117,within 600 m
@@ -5138,7 +5138,7 @@ station_id,name,geoid,merged_into,merge_reason
 5136,Arlington,25025010702,5130,same tract
 5137,Newtonville,25017373300,-1,
 5138,Packards Corner,25025000703,5132,same tract
-5139,Chinatown,25025070202,5143,within 600 m
+5139,Chinatown,25025070202,5127,within 600 m
 5140,Courthouse station,25025060604,-1,
 5141,Canfield Street,26163517500,-1,
 5142,South Station,25025070104,5145,same tract
@@ -5765,7 +5765,7 @@ station_id,name,geoid,merged_into,merge_reason
 5763,Northwest Lovejoy & 21st,41051004800,5762,same tract
 5764,Northwest Lovejoy & 18th,41051004902,5762,within 600 m
 5765,Hawthorn Farm,41067032608,-1,
-5766,Northwest Lovejoy & 13th,41051005001,5764,within 600 m
+5766,Northwest Lovejoy & 13th,41051005001,-1,
 5767,Northwest Lovejoy & 9th,41051005102,5738,same tract
 5768,Convention Center,41051002303,5752,same tract
 5769,Northeast 7th Avenue,41051002303,5752,same tract
@@ -5785,7 +5785,7 @@ station_id,name,geoid,merged_into,merge_reason
 5783,Northwest Northrup & 22nd,41051004901,5762,within 600 m
 5784,Northwest 10th & Northrup,41051005101,5782,same tract
 5785,Northwest Northrup & 21st,41051004901,5783,same tract
-5786,Northwest Northrup & 18th,41051005002,5764,within 600 m
+5786,Northwest Northrup & 18th,41051005002,5766,within 600 m
 5787,Northwest Northrup & 14th,41051005001,5766,same tract
 5788,Northwest Northrup & 12th,41051005101,5782,same tract
 5789,Northeast Grand & Multnomah,41051002303,5752,same tract
@@ -5921,11 +5921,11 @@ station_id,name,geoid,merged_into,merge_reason
 5919,14th & Washington,53033009000,5917,same tract
 5920,Yesler & Broadway,53033009100,5917,within 600 m
 5921,Pioneer Square,53033008102,5924,same tract
-5922,Broadway & Terrace St,53033008500,5920,within 600 m
+5922,Broadway & Terrace St,53033008500,-1,
 5923,Leavenworth,53007960501,-1,
 5924,Symphony,53033008102,5927,within 600 m
 5925,East Main,53033023801,5909,same tract
-5926,Broadway & Marion,53033008401,-1,
+5926,Broadway & Marion,53033008401,5922,within 600 m
 5927,Westlake,53033008200,-1,
 5928,Westlake Center,53033008102,5924,same tract
 5929,Westlake Hub,53033007302,5927,within 600 m

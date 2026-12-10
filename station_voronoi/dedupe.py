@@ -17,20 +17,17 @@ def ranking(stations):
 
 
 def merge_close(stations):
-    """
-    The station each one is merged into, or -1: the closest pair within MERGE_METERS loses its less important station, repeatedly.
-    Removing a station only removes pairs, so taking every close pair in order of distance is the same as rechecking each time.
-    """
+    """The station each one is merged into, or -1: in ranking order, the closest kept station within MERGE_METERS, if any."""
     xyz = unit_xyz(stations.lon.values, stations.lat.values)
-    pairs = cKDTree(xyz).query_pairs(MERGE_METERS, output_type="ndarray")
-    distance = np.linalg.norm(xyz[pairs[:, 0]] - xyz[pairs[:, 1]], axis=1)
-    rank = np.empty(len(stations), int)
-    rank[ranking(stations.reset_index(drop=True)).index] = np.arange(len(stations))
+    tree = cKDTree(xyz)
     merged = np.full(len(stations), -1)
-    for i, j in pairs[np.lexsort((pairs[:, 1], pairs[:, 0], distance))]:
-        if merged[i] < 0 and merged[j] < 0:
-            loser, winner = (i, j) if rank[i] > rank[j] else (j, i)
-            merged[loser] = winner
+    kept = np.zeros(len(stations), bool)
+    for i in ranking(stations.reset_index(drop=True)).index:
+        near = [j for j in tree.query_ball_point(xyz[i], MERGE_METERS) if kept[j]]
+        if near:
+            merged[i] = min(near, key=lambda j: np.linalg.norm(xyz[i] - xyz[j]))
+        else:
+            kept[i] = True
     return merged
 
 

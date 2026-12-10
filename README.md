@@ -95,7 +95,7 @@ Covers the US and Puerto Rico.
 - Ranking: rail before bus, then more boardings
 - Merging:
   1. keep the top-ranked station in each tract
-  2. repeatedly merge the closest pair of kept stations within 600 m into the higher-ranked one
+  2. going down the ranking, merge each kept station into the closest station still kept within 600 m, if any
 - Columns:
   - `station_id`, `name`
   - `geoid`: 2020 census tract, blank if outside every tract
