@@ -75,3 +75,17 @@ Covers the US and Puerto Rico.
     - estimate: isotonic fit of log boardings on views, separately for rail and bus
     - infobox counts over 100× the estimate are replaced by it
   - `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
+
+### `station-voronoi dedupe`
+
+`station_tracts.csv`: one row per station.
+
+- Ranking: rail before bus, then more boardings
+- Merging:
+  1. keep the top-ranked station in each tract
+  2. repeatedly merge the closest pair of kept stations within 600 m into the higher-ranked one
+- Columns:
+  - `station_id`, `name`
+  - `geoid`: 2020 census tract, blank if outside every tract
+  - `merged_into`: winning `station_id`, or -1 if kept
+  - `merge_reason`: `same tract`, `within 600 m`, `in no tract`, or blank
