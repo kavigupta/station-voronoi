@@ -1491,8 +1491,6 @@ osm,node,1957284983,,Northwest Lovejoy & 9th,rail,-122.680515,45.5300778,0,114.2
 osm,node,1957295354,,North Weidler & Ross,rail,-122.6692235,45.5344103,0,114.2,estimated from views
 osm,node,1957320769,,Northeast Weidler & 2nd,rail,-122.6638298,45.534406,0,114.2,estimated from views
 osm,node,1957365042,,Southeast Grand & Stark,rail,-122.660686,45.5196266,0,114.2,estimated from views
-osm,node,1978931364,Q5197282,Student Services,bus,-93.650702,42.025225,391,1652.2,estimated from views
-osm,node,1980572770,Q5197282,North Grand Mall,bus,-93.621875,42.049606,391,1652.2,estimated from views
 osm,node,1982618091,Q5148685,Downtown Santa Monica,rail,-118.4916499,34.0136604,580,4845.0,daily
 osm,node,1987885623,Q2210205,Cortelyou Road,rail,-73.963891,40.640927,551,4003.4,guessed annual
 osm,node,1987885632,Q2116957,Beverley Road,rail,-73.964492,40.644031,551,2634.1,guessed annual
@@ -1896,7 +1894,6 @@ osm,node,2499522191,Q5046510,Carroll Avenue,rail,-86.8675718,41.7132737,212,172.
 osm,node,2499677788,Q5928764,Hudson Lake,rail,-86.5377161,41.709493,248,1.0,daily
 osm,node,2506173946,Q4898094,Bethpage,rail,-73.4838143,40.7432812,299,3631.0,daily
 osm,node,2510986951,,East Penn Railroad,rail,-75.7082235,39.84267,0,114.2,estimated from views
-osm,node,2531586215,Q5197282,Beyer Hall,bus,-93.65324,42.025436,391,1652.2,estimated from views
 osm,node,2535854705,,Julia Street,rail,-90.076824,29.9472396,0,114.2,estimated from views
 osm,node,2535854754,,Tulane,rail,-90.0747492,29.9547806,0,114.2,estimated from views
 osm,node,2535854769,,Poydras Street,rail,-90.0757803,29.9509784,0,114.2,estimated from views
@@ -2167,7 +2164,6 @@ osm,node,3360065425,,Toulouse Street,rail,-90.062887,29.9556364,0,114.2,estimate
 osm,node,3360099319,,Dumaine Street,rail,-90.0608345,29.9579476,0,114.2,estimated from views
 osm,node,3360099326,,Ursulines Avenue,rail,-90.0590041,29.9595525,0,114.2,estimated from views
 osm,node,3360099329,,Ursulines Avenue,rail,-90.0591867,29.9595126,0,114.2,estimated from views
-osm,node,3362487891,Q755309,Hampton Greyhound Station,bus,-76.346055,37.030561,24163,20649.6,estimated from views
 osm,node,3367300710,Q4850517,Baldwin,rail,-73.6070275,40.6567283,195,6928.0,guessed daily
 osm,node,3369116796,Q5177347,Country Life Press,rail,-73.629545,40.7213852,473,717.0,daily
 osm,node,3372828344,Q5347485,Effingham,rail,-88.5472452,39.1167958,183,31.2,annual
@@ -2249,16 +2245,6 @@ osm,node,3582046279,,Peachtree Center,rail,-84.3875547,33.7581217,0,114.2,estima
 osm,node,3582046287,,Luckie at Cone,rail,-84.3903518,33.7580503,0,114.2,estimated from views
 osm,node,3582046404,,Woodruff Park,rail,-84.3881822,33.7560202,0,114.2,estimated from views
 osm,node,3582046487,,Park Place,rail,-84.3882255,33.7551335,0,114.2,estimated from views
-osm,node,3586965683,Q12054349,Skagit Highlands and Glacier,bus,-122.278497,48.423761,193,621.9,estimated from views
-osm,node,3586965686,Q12054349,Skagit Highlands Parkway north of Skagit River Pl.,bus,-122.278677,48.426125,193,621.9,estimated from views
-osm,node,3587011832,Q12054349,Clear Lake Post Office,bus,-122.234211,48.462335,193,621.9,estimated from views
-osm,node,3587011833,Q12054349,Clear Lake,bus,-122.23449,48.461949,193,621.9,estimated from views
-osm,node,3587011835,Q12054349,Fire Station 3 Skagit Highlands,bus,-122.279359,48.420985,193,621.9,estimated from views
-osm,node,3588078552,Q12054349,LaVenture and Division Street,bus,-122.313486,48.421596,193,621.9,estimated from views
-osm,node,3588078553,Q12054349,Division and 15th Street,bus,-122.321883,48.421117,193,621.9,estimated from views
-osm,node,3588078557,Q12054349,18th Street and Broadway,bus,-122.318738,48.416416,193,621.9,estimated from views
-osm,node,3588078558,Q12054349,18th Street and Division,bus,-122.318719,48.419855,193,621.9,estimated from views
-osm,node,3588078559,Q12054349,LaVenture at Bridge Assisted Living Center,bus,-122.313466,48.419438,193,621.9,estimated from views
 osm,node,3625965799,,City Park,rail,-105.103568,40.5852206,0,114.2,estimated from views
 osm,node,3627636598,,The Virginia City Depot,rail,-111.9497984,45.2926808,0,114.2,estimated from views
 osm,node,3635999512,Q2513528,Wakefield–241st Street,rail,-73.8506021,40.9031569,1047,2268.8,guessed annual
@@ -2291,82 +2277,6 @@ osm,node,3709249163,Q20861624,Center/Main St,rail,-111.830629,33.4151101,53,261.
 osm,node,3709249164,Q20861656,Mesa Dr/Main St,rail,-111.822196,33.4150602,62,261.4,estimated from views
 osm,node,3714088675,Q20861621,Campus Martius,rail,-83.0472825,42.3321342,3535,18540.8,estimated from views
 osm,node,3749739020,,Westlake Hub,rail,-122.3373539,47.6131605,0,114.2,estimated from views
-osm,node,3772757963,Q12054349,LaVenture and Section Street,bus,-122.313447,48.414518,193,621.9,estimated from views
-osm,node,3772757966,Q12054349,LaVenture at Courtyard Garden Apartments,bus,-122.313489,48.42346,193,621.9,estimated from views
-osm,node,3772757967,Q12054349,LaVenture and Jamine Place/Cascade Avenue,bus,-122.313522,48.425451,193,621.9,estimated from views
-osm,node,3772757969,Q12054349,LaVenture and Broadway Street,bus,-122.313461,48.41683,193,621.9,estimated from views
-osm,node,3772809811,Q12054349,Broad Street and 11th Street,bus,-122.327158,48.415578,193,621.9,estimated from views
-osm,node,3772809812,Q12054349,Broad Street and 11th Street,bus,-122.328084,48.415736,193,621.9,estimated from views
-osm,node,3772809844,Q12054349,Skagit Valley Hospital,bus,-122.324902,48.417556,193,621.9,estimated from views
-osm,node,3772810175,Q12054349,18th Street at Bethany Covenant Church,bus,-122.31873,48.412534,193,621.9,estimated from views
-osm,node,3772810188,Q12054349,13th Street and Broad Street,bus,-122.325376,48.416083,193,621.9,estimated from views
-osm,node,3773456483,Q12054349,Alger Park & Ride,bus,-122.353118,48.619982,193,621.9,estimated from views
-osm,node,3774194473,Q12054349,Country Meadows,bus,-122.279962,48.495548,193,621.9,estimated from views
-osm,node,3774194480,Q12054349,SR 20 at District Line Rd.,bus,-122.291988,48.488408,193,621.9,estimated from views
-osm,node,3774194481,Q12054349,SR 20 at Peacock Lane,bus,-122.31345,48.48082,193,621.9,estimated from views
-osm,node,3774194482,Q12054349,SR 20 at Section St.,bus,-122.314156,48.4804,193,621.9,estimated from views
-osm,node,3774194483,Q12054349,SR 20 at Skagit St.,bus,-122.318743,48.478887,193,621.9,estimated from views
-osm,node,3774194485,Q12054349,SR 20 near Peter Anderson Rd.,bus,-122.303501,48.484123,193,621.9,estimated from views
-osm,node,3774194486,Q12054349,SR 20 near Peter Anderson Rd.,bus,-122.302452,48.484322,193,621.9,estimated from views
-osm,node,3774194487,Q12054349,SR 20 west of Gardner,bus,-122.30906,48.482047,193,621.9,estimated from views
-osm,node,3774194488,Q12054349,Skagit St. and Hazel Ave. just north of Home Place,bus,-122.319084,48.476996,193,621.9,estimated from views
-osm,node,3774194489,Q12054349,State Rt 20 at LaFayette,bus,-122.290905,48.488538,193,621.9,estimated from views
-osm,node,3774194490,Q12054349,State Rt 20 at Rhodes Rd.,bus,-122.257678,48.500978,193,621.9,estimated from views
-osm,node,3774194491,Q12054349,State Rt 20 at Trail and W. State St.,bus,-122.25195,48.503092,193,621.9,estimated from views
-osm,node,3774194492,Q12054349,The Pavilion east of U.G.H.,bus,-122.274385,48.495923,193,621.9,estimated from views
-osm,node,3774194493,Q12054349,United General Hospital,bus,-122.277429,48.495533,193,621.9,estimated from views
-osm,node,3774194498,Q12054349,Burlington Community Center,bus,-122.32133,48.473257,193,621.9,estimated from views
-osm,node,3774194499,Q12054349,Highway 20 at Gardner Road westbound,bus,-122.307688,48.482727,193,621.9,estimated from views
-osm,node,3774194500,Q12054349,Maiben City Park,bus,-122.319334,48.474265,193,621.9,estimated from views
-osm,node,3774194501,Q12054349,Skagit Street & Victoria Avenue,bus,-122.319274,48.476603,193,621.9,estimated from views
-osm,node,3774194503,Q12054349,Burlington Public Library,bus,-122.323754,48.474657,193,621.9,estimated from views
-osm,node,3774194504,Q12054349,Fairhaven & Regent,bus,-122.322305,48.475387,193,621.9,estimated from views
-osm,node,3774194505,Q12054349,Fairhaven Avenue and Holly Street,bus,-122.322839,48.475608,193,621.9,estimated from views
-osm,node,3774213010,Q12054349,Fruitdale Rd. and Portobello Ave.,bus,-122.21081,48.523972,193,621.9,estimated from views
-osm,node,3774213011,Q12054349,Fruitdale Rd. near Job Corps,bus,-122.210713,48.526811,193,621.9,estimated from views
-osm,node,3774213012,Q12054349,Fruitdale Rd. near Wildflower,bus,-122.210859,48.526418,193,621.9,estimated from views
-osm,node,3774213025,Q12054349,Reed St. across from Valley View Mobile Home Park,bus,-122.233901,48.517453,193,621.9,estimated from views
-osm,node,3774213026,Q12054349,SR 9 south Cultus Mountain Dr.,bus,-122.225802,48.517028,193,621.9,estimated from views
-osm,node,3774213028,Q12054349,Wicker Road and Fruitdale Road westbound,bus,-122.211585,48.506933,193,621.9,estimated from views
-osm,node,3774213029,Q12054349,Reed St and Hyatt Place,bus,-122.233845,48.512207,193,621.9,estimated from views
-osm,node,3774213030,Q12054349,Fruitdale Road and Highway 20,bus,-122.210638,48.516864,193,621.9,estimated from views
-osm,node,3774213031,Q12054349,Sapp Road and Brickyard Blvd,bus,-122.230131,48.520909,193,621.9,estimated from views
-osm,node,3774213032,Q12054349,Fruitdale Road and McGarigle Road,bus,-122.210656,48.52079,193,621.9,estimated from views
-osm,node,3774213033,Q12054349,Fruitdale Road and Fair Lane,bus,-122.210357,48.511749,193,621.9,estimated from views
-osm,node,3774258828,Q12054349,Cape Horn Dr & Center St.,bus,-121.840357,48.535719,193,621.9,estimated from views
-osm,node,3774258829,Q12054349,South Shore Dr. & Fir St,bus,-121.835388,48.532478,193,621.9,estimated from views
-osm,node,3774258830,Q12054349,Cape Horn Dr & Maple Ct,bus,-121.836262,48.535857,193,621.9,estimated from views
-osm,node,3774258831,Q12054349,South Shore Dr & Mountain View Ln,bus,-121.839634,48.533727,193,621.9,estimated from views
-osm,node,3774258832,Q12054349,Cape Horn Drive & S. Skagit Hwy (Cape Horn),bus,-121.826236,48.528329,193,621.9,estimated from views
-osm,node,3774258833,Q12054349,Cedar St & Reitze,bus,-121.760907,48.53463,193,621.9,estimated from views
-osm,node,3774258834,Q12054349,Cedar St & Park St.,bus,-121.761135,48.534719,193,621.9,estimated from views
-osm,node,3774258838,Q12054349,Concrete Sauk Valley Rd & Gordon Rd,bus,-121.766181,48.528314,193,621.9,estimated from views
-osm,node,3774258840,Q12054349,Pettit St. & Division St (Food Bank),bus,-121.990057,48.527931,193,621.9,estimated from views
-osm,node,3774258848,Q12054349,Main St & Nellie Ln,bus,-121.756881,48.538398,193,621.9,estimated from views
-osm,node,3774258851,Q12054349,SR 20 & Baker Lake Rd,bus,-121.887184,48.531975,193,621.9,estimated from views
-osm,node,3774258852,Q12054349,SR 20 & Cabin Creek Rd,bus,-122.006816,48.53056,193,621.9,estimated from views
-osm,node,3774258854,Q12054349,SR 20 near Challenger Rd,bus,-121.845258,48.540911,193,621.9,estimated from views
-osm,node,3774258855,Q12054349,Sr 20 & Wyatt Ln (Birdsview Brewery),bus,-121.912645,48.528441,193,621.9,estimated from views
-osm,node,3774258856,Q12054349,SR 20 & Rd NE Cape Horn Rd,bus,-121.854008,48.539209,193,621.9,estimated from views
-osm,node,3774261257,Q12054349,SR 20 & Superior Ave (Drive in & gas),bus,-121.760601,48.536184,193,621.9,estimated from views
-osm,node,3774261258,Q12054349,SR 20 & Grassmere Rd,bus,-121.78001,48.539455,193,621.9,estimated from views
-osm,node,3774261259,Q12054349,SR 20 & Grassmere Rd,bus,-121.780717,48.539831,193,621.9,estimated from views
-osm,node,3774261261,Q12054349,SR 20 & Healy Road,bus,-122.027306,48.530115,193,621.9,estimated from views
-osm,node,3774261262,Q12054349,SR 20 & Healy Rd,bus,-122.028447,48.53025,193,621.9,estimated from views
-osm,node,3774261263,Q12054349,Hwy 20 & O'Hara Rd- West,bus,-121.968848,48.526287,193,621.9,estimated from views
-osm,node,3774261264,Q12054349,SR 20 & Ohara Rd,bus,-121.968858,48.526097,193,621.9,estimated from views
-osm,node,3774261265,Q12054349,SR 20 & Pinelli Rd,bus,-121.930469,48.526468,193,621.9,estimated from views
-osm,node,3774261266,Q12054349,SR 20 & Wilde Rd,bus,-121.864599,48.53705,193,621.9,estimated from views
-osm,node,3774261267,Q12054349,SR 20 & Wilde Road,bus,-121.864554,48.536937,193,621.9,estimated from views
-osm,node,3774261268,Q12054349,SR 20 & Wyatt Rd,bus,-121.912871,48.528546,193,621.9,estimated from views
-osm,node,3774261274,Q12054349,South Shore Dr. between Cedar and Pine St.,bus,-121.829154,48.531334,193,621.9,estimated from views
-osm,node,3774261308,Q12054349,SR 20 & Birdsview Meadow Ln (Baker Lake Grocery),bus,-121.899403,48.530019,193,621.9,estimated from views
-osm,node,3774261310,Q12054349,SR 20 by Baker Lake Food Mart,bus,-121.899532,48.530143,193,621.9,estimated from views
-osm,node,3774261311,Q12054349,Red Apple Market,bus,-121.776574,48.538515,193,621.9,estimated from views
-osm,node,3774261312,Q12054349,SR 20 near 1st st (strip mall. Grocery),bus,-121.776632,48.538374,193,621.9,estimated from views
-osm,node,3774261313,Q12054349,46360 Baker Loop Rd.,bus,-121.74412,48.522506,193,621.9,estimated from views
-osm,node,3774261314,Q12054349,Baker Loop and Baker Drive,bus,-121.749132,48.524043,193,621.9,estimated from views
-osm,node,3774261316,Q12054349,Cedar Grove and Baker Drive,bus,-121.738907,48.523864,193,621.9,estimated from views
 osm,node,3779576273,Q5604485,Greensburg,rail,-79.5470027,40.3045407,398,17.5,annual
 osm,node,3781003103,,Mountain & Shields,rail,-105.093297,40.5870943,0,114.2,estimated from views
 osm,node,3791274805,Q4855576,Bangor Transportation Center,bus,-68.809388,44.816179,39,506.0,estimated from views
@@ -4138,9 +4048,6 @@ osm,node,6853938407,Q5443657,Fenway,rail,-71.1045987,42.3451868,275,3488.0,daily
 osm,node,6862277347,,Oscar Event Center,rail,-84.5246494,39.3350524,0,114.2,estimated from views
 osm,node,6863544212,Q4804699,Ashby,rail,-84.4173474,33.7564795,297,1791.0,daily
 osm,node,6863551312,Q5289997,SEC District,rail,-84.3975955,33.7561897,941,2107.0,daily
-osm,node,6876282573,Q12054349,SR 20 & Superior Ave,bus,-121.759125,48.535677,193,621.9,estimated from views
-osm,node,6879972785,Q12054349,S. Skagit Hwy & Concrete Sauk Valley Rd.,bus,-121.773257,48.524756,193,621.9,estimated from views
-osm,node,6879972786,Q12054349,S. Skagit Hwy & Concrete Sauk Valley Rd.,bus,-121.772866,48.52382,193,621.9,estimated from views
 osm,node,6917392388,Q5222298,Darby Transportation Center,rail,-75.262412,39.919062,69,261.4,estimated from views
 osm,node,6932182725,Q5460538,Florence,rail,-74.8050602,40.0999865,77,286.4,estimated from views
 osm,node,6932200257,Q7965918,Walter Rand Transportation Center,rail,-75.1203267,39.9431709,837,2343.3,estimated from views
@@ -4654,7 +4561,6 @@ osm,node,7022584316,Q7886093,Pittsburgh Union Station,rail,-79.9916388,40.444577
 osm,node,7022584321,Q6477760,Sandusky,rail,-82.7186731,41.4406292,395,14.3,annual
 osm,node,7022584324,Q7566299,South Bend,rail,-86.2874217,41.6782549,604,25.6,annual
 osm,node,7022604483,Q5041329,Carlinville,rail,-89.8894754,39.2791421,201,12.8,annual
-osm,node,7022681109,Q6824746,Kalamazoo Transportation Center,bus,-85.584114,42.29529,104,577.9,estimated from views
 osm,node,7022681110,,Kalamazoo,rail,-85.5841237,42.295451,0,114.2,estimated from views
 osm,node,7022681114,Q5645882,Hammond-Whiting,rail,-87.5066064,41.6910899,492,6.4,annual
 osm,node,7022681118,Q7201400,Plano,rail,-88.5380923,41.6621539,182,7.8,annual
@@ -5874,7 +5780,6 @@ osm,node,9514484304,,Vineyard,rail,-111.750245,40.3127504,0,114.2,estimated from
 osm,node,9524734127,,Old City Hall,rail,-122.440374,47.2577331,0,114.2,estimated from views
 osm,node,9537802182,,"Sky Tower, North Tram",rail,-119.8173175,39.5314871,0,114.2,estimated from views
 osm,node,9537802183,,"Casino Tower, North Tram",rail,-119.8160965,39.531954,0,114.2,estimated from views
-osm,node,9561074849,Q6824746,Park at Balch (SE Corner),bus,-85.587194,42.275406,104,577.9,estimated from views
 osm,node,9590850618,Q7886040,Union Square,rail,-71.0939352,42.3769871,606,1511.4,estimated from views
 osm,node,9654908708,,Woonsocket Depot. Polar Express Train Station,rail,-71.5131319,42.0037048,0,114.2,estimated from views
 osm,node,9678526198,,"Sky Tower, South Tram",rail,-119.8171787,39.5310351,0,114.2,estimated from views
@@ -5902,32 +5807,6 @@ osm,node,10032250380,Q55614431,Indigo Lake,rail,-81.5792598,41.1940485,17,114.2,
 osm,node,10032250395,,Akron Northside,rail,-81.5149699,41.0894879,0,114.2,estimated from views
 osm,node,10032312419,Q48970019,Canal Exploration Center,rail,-81.6162005,41.3732098,16,114.2,estimated from views
 osm,node,10032312437,Q48969980,Brecksville,rail,-81.5880668,41.3190232,33,114.2,estimated from views
-osm,node,10043123720,Q6460022,Government-Park (Eastbound),bus,-91.168899,30.443744,99,506.0,estimated from views
-osm,node,10043123721,Q6460022,Government-Drehr,bus,-91.163907,30.443873,99,506.0,estimated from views
-osm,node,10043123722,Q6460022,Government-Eugene,bus,-91.160144,30.443941,99,506.0,estimated from views
-osm,node,10043123728,Q6460022,S. Eugene-McGrath,bus,-91.160002,30.441068,99,506.0,estimated from views
-osm,node,10043123729,Q6460022,S. Eugene-Broussard,bus,-91.159759,30.436036,99,506.0,estimated from views
-osm,node,10043123730,Q6460022,Broussard-Drehr,bus,-91.163396,30.435895,99,506.0,estimated from views
-osm,node,10043123731,Q6460022,Broussard-Perkins,bus,-91.16733,30.435777,99,506.0,estimated from views
-osm,node,10043123732,Q6460022,Magnolia-Dalrymple,bus,-91.168907,30.435594,99,506.0,estimated from views
-osm,node,10043123733,Q6460022,Dalrymple-April (Inbound),bus,-91.168696,30.424621,99,506.0,estimated from views
-osm,node,10043123734,Q6460022,State-Ivanhoe (Westbound),bus,-91.174201,30.418967,99,506.0,estimated from views
-osm,node,10043123735,Q6460022,Highland-Aster (Westbound),bus,-91.178206,30.419889,99,506.0,estimated from views
-osm,node,10043123736,Q6460022,Band Practice (Westbound),bus,-91.179919,30.419854,99,506.0,estimated from views
-osm,node,10043123737,Q6460022,West Campus Apartments (Westbound),bus,-91.183909,30.419735,99,506.0,estimated from views
-osm,node,10043123738,Q6460022,University Edge,bus,-91.184543,30.423737,99,506.0,estimated from views
-osm,node,10043123739,Q6460022,Dairy Science (Outbound),bus,-91.177995,30.409267,99,506.0,estimated from views
-osm,node,10043123740,Q6460022,LSU Ave-Highland (Outbound),bus,-91.170582,30.402397,99,506.0,estimated from views
-osm,node,10043123741,Q6460022,LSU Ave-Harvard,bus,-91.168409,30.404657,99,506.0,estimated from views
-osm,node,10043123742,Q6460022,Perkins,bus,-91.154385,30.42197,99,506.0,estimated from views
-osm,node,10043123743,Q6460022,Perkins-Cedardale (Outbound),bus,-91.156393,30.423306,99,506.0,estimated from views
-osm,node,10043123744,Q6460022,Perkins-Christian (Outbound),bus,-91.158993,30.425588,99,506.0,estimated from views
-osm,node,10043123745,Q6460022,Perkins-Edward (Outbound),bus,-91.160448,30.429323,99,506.0,estimated from views
-osm,node,10043123746,Q6460022,Perkins-Zeeland (Outbound),bus,-91.161417,30.43107,99,506.0,estimated from views
-osm,node,10043123747,Q6460022,Perkins-Drehr (Outbound),bus,-91.164305,30.433872,99,506.0,estimated from views
-osm,node,10043123748,Q6460022,Perkins-Magnolia,bus,-91.167314,30.435623,99,506.0,estimated from views
-osm,node,10043123749,Q6460022,Park-Perkins,bus,-91.168727,30.438026,99,506.0,estimated from views
-osm,node,10043123750,Q6460022,Park-Cherokee,bus,-91.168921,30.441086,99,506.0,estimated from views
 osm,node,10049487453,Q7975574,Wawa,rail,-75.4595746,39.9010997,1018,2372.6,estimated from views
 osm,node,10088767531,Q28197629,LAX/Metro Transit Center,rail,-118.3786687,33.9499022,4862,3188.0,daily
 osm,node,10088767532,Q16974070,Aviation/Century,rail,-118.378717,33.9459385,552,2066.0,daily
@@ -6038,75 +5917,8 @@ osm,node,12171020673,,Midwest Central Railroad South Station,rail,-91.547678,40.
 osm,node,12171020674,,Midwest Central North Depot,rail,-91.5466335,40.9597723,0,114.2,estimated from views
 osm,node,12175798450,,Train Depot,rail,-82.2725507,31.0569641,0,114.2,estimated from views
 osm,node,12175798455,,Pioneer Island,rail,-82.272992,31.0587489,0,114.2,estimated from views
-osm,node,12182741578,Q12054349,Hwy 20 across from Mill Ave,bus,-121.746955,48.5376,193,621.9,estimated from views
-osm,node,12182741579,Q12054349,Voss Way & Hwy 20,bus,-121.749924,48.538425,193,621.9,estimated from views
-osm,node,12182753564,Q12054349,Concrete Sauk Valley Rd @ Sobek Ln,bus,-121.747772,48.518228,193,621.9,estimated from views
-osm,node,12182834034,Q12054349,S Superior Ave @ Hwy 20,bus,-121.758951,48.535615,193,621.9,estimated from views
-osm,node,12183222123,Q12054349,Concrete High School,bus,-121.758373,48.531226,193,621.9,estimated from views
-osm,node,12183224809,Q12054349,Concrete Sauk Valley Rd & Gordon Rd,bus,-121.766183,48.529083,193,621.9,estimated from views
-osm,node,12185025629,Q12054349,Cape Horn and Pine Street,bus,-121.827323,48.530353,193,621.9,estimated from views
-osm,node,12185025630,Q12054349,Cape Horn Dr & S. Skagit Hwy,bus,-121.826417,48.52831,193,621.9,estimated from views
-osm,node,12185026095,Q12054349,Highway 20 & Russel Rd (Birdsview drive in),bus,-121.877138,48.534173,193,621.9,estimated from views
-osm,node,12185049077,Q12054349,SR 20 & Baker Lake Rd,bus,-121.887361,48.532085,193,621.9,estimated from views
-osm,node,12185053287,Q12054349,Dalles Rd & Leonard Rd,bus,-121.784557,48.537001,193,621.9,estimated from views
-osm,node,12185061695,Q12054349,S. Skagit Hwy & Logsdon Ln (Skagit View Village),bus,-121.793499,48.531793,193,621.9,estimated from views
-osm,node,12185061696,Q12054349,S. Skagit Hwy & Logsdon Ln (Skagit View Village),bus,-121.793637,48.531887,193,621.9,estimated from views
-osm,node,12185068415,Q12054349,Hwy 20 @ Challenger Rd,bus,-121.838315,48.541059,193,621.9,estimated from views
-osm,node,12185068954,Q12054349,SR 20 and Cape Horn Blvd NE,bus,-121.854322,48.539304,193,621.9,estimated from views
-osm,node,12187191260,Q12054349,SR 20 & Pinelli Road,bus,-121.926865,48.526752,193,621.9,estimated from views
-osm,node,12187191261,Q12054349,SR 20 & Lusk Rd,bus,-121.919215,48.527663,193,621.9,estimated from views
-osm,node,12187191262,Q12054349,Hwy 20 at Lusk Rd,bus,-121.920267,48.52768,193,621.9,estimated from views
 osm,node,12188482059,,Electric City Trolley Station,rail,-75.6710423,41.408765,0,114.2,estimated from views
 osm,node,12188482060,,PNC Field,rail,-75.6852467,41.3617111,0,114.2,estimated from views
-osm,node,12188880959,Q12054349,McGarigle at Evergreen Elementary School,bus,-122.222089,48.514277,193,621.9,estimated from views
-osm,node,12188880961,Q12054349,McGarigle at Parkland Loop,bus,-122.217937,48.51701,193,621.9,estimated from views
-osm,node,12188911410,Q12054349,E. Main St & Pipeline Road,bus,-122.05931,48.526662,193,621.9,estimated from views
-osm,node,12188911411,Q12054349,McGarigle near Calkins Place,bus,-122.212611,48.520681,193,621.9,estimated from views
-osm,node,12189305102,Q12054349,Helping Hands Food Bank,bus,-122.210297,48.508058,193,621.9,estimated from views
-osm,node,12195595289,Q12054349,Minkler Rd & Jenny Lane,bus,-122.20669,48.506218,193,621.9,estimated from views
-osm,node,12195641326,Q12054349,Sedro Woolley Park and Ride,bus,-122.245825,48.50713,193,621.9,estimated from views
-osm,node,12198045453,Q12054349,Trail Rd & Cook Rd,bus,-122.252753,48.506901,193,621.9,estimated from views
-osm,node,12198045454,Q12054349,Trail & Hodgin,bus,-122.252788,48.50539,193,621.9,estimated from views
-osm,node,12198045705,Q12054349,Kilnger @ Rohrer Loop,bus,-122.254369,48.508702,193,621.9,estimated from views
-osm,node,12198045706,Q12054349,Klinger at Thurmond,bus,-122.25438,48.510553,193,621.9,estimated from views
-osm,node,12198045707,Q12054349,Klinger at F&S Grade Rd,bus,-122.254783,48.514427,193,621.9,estimated from views
-osm,node,12200325605,Q12054349,Hamilton Post Office,bus,-121.989942,48.521964,193,621.9,estimated from views
-osm,node,12200332625,Q12054349,SR 20 at Home Town Pharmacy,bus,-122.250162,48.503986,193,621.9,estimated from views
-osm,node,12200366987,Q12054349,Skagit & Shuler,bus,-122.319284,48.469296,193,621.9,estimated from views
-osm,node,12200396444,Q12054349,Rio Vista west of Gardner,bus,-122.311158,48.471573,193,621.9,estimated from views
-osm,node,12200396445,Q12054349,Gardner @ Sunset,bus,-122.308407,48.472951,193,621.9,estimated from views
-osm,node,12200396446,Q12054349,Fairhaven @ Betty Court,bus,-122.31096,48.475504,193,621.9,estimated from views
-osm,node,12200396447,Q12054349,Gardner @ Sanchez,bus,-122.308418,48.474994,193,621.9,estimated from views
-osm,node,12200396448,Q12054349,Front & Beaver Lake,bus,-122.234671,48.456488,193,621.9,estimated from views
-osm,node,12200417871,Q12054349,Fairhaven west of Skagit,bus,-122.317585,48.475537,193,621.9,estimated from views
-osm,node,12200417872,Q12054349,Rio Vista & Wade Pl,bus,-122.315697,48.471536,193,621.9,estimated from views
-osm,node,12200454144,Q12054349,Anacortes @ Annett,bus,-122.324673,48.462375,193,621.9,estimated from views
-osm,node,12200454147,Q12054349,Skagit River Park,bus,-122.319731,48.464299,193,621.9,estimated from views
-osm,node,12200454152,Q12054349,Skagit & Shuler,bus,-122.319283,48.467006,193,621.9,estimated from views
-osm,node,12202882955,Q12054349,Mud Lake Rd NB,bus,-122.25135,48.461218,193,621.9,estimated from views
-osm,node,12202882956,Q12054349,Mud Lake Rd SB,bus,-122.252586,48.460869,193,621.9,estimated from views
-osm,node,12202882962,Q12054349,1041 Hodgin St,bus,-122.258122,48.502394,193,621.9,estimated from views
-osm,node,12202882963,Q12054349,Janicki Playfields,bus,-122.25651,48.503748,193,621.9,estimated from views
-osm,node,12202882971,Q12054349,F&S Grade Rd,bus,-122.249428,48.511867,193,621.9,estimated from views
-osm,node,12207157305,Q12054349,Division Street at Belmont Terrace,bus,-122.3202,48.420982,193,621.9,estimated from views
-osm,node,12207157306,Q12054349,Mountain Glen,bus,-122.318064,48.420941,193,621.9,estimated from views
-osm,node,12207157307,Q12054349,Division and Stanford Drive,bus,-122.317025,48.421099,193,621.9,estimated from views
-osm,node,12207157308,Q12054349,MV Haggen,bus,-122.309721,48.42107,193,621.9,estimated from views
-osm,node,12207157309,Q12054349,Division & Trumpeter Trail,bus,-122.3061,48.421058,193,621.9,estimated from views
-osm,node,12207157310,Q12054349,Division & 30th Place,bus,-122.300567,48.421052,193,621.9,estimated from views
-osm,node,12207157311,Q12054349,Division & Sioux,bus,-122.295031,48.421032,193,621.9,estimated from views
-osm,node,12207157312,Q12054349,Division & 39th Place,bus,-122.289065,48.421009,193,621.9,estimated from views
-osm,node,12207157313,Q12054349,Division and Waugh,bus,-122.283702,48.420984,193,621.9,estimated from views
-osm,node,12207157314,Q12054349,Wa 538 and Skagit Highlands Pkwy,bus,-122.268821,48.429933,193,621.9,estimated from views
-osm,node,12207765633,Q12054349,LaVenture Rd at LaVenture Village,bus,-122.31328,48.424175,193,621.9,estimated from views
-osm,node,12207792871,Q12054349,15th Street and Broad Street,bus,-122.32306,48.415954,193,621.9,estimated from views
-osm,node,12207792872,Q12054349,Hospital,bus,-122.323065,48.419149,193,621.9,estimated from views
-osm,node,12207792873,Q12054349,15th Street and Division,bus,-122.322878,48.419279,193,621.9,estimated from views
-osm,node,12207792874,Q12054349,18th Street at Jefferson School,bus,-122.318404,48.406513,193,621.9,estimated from views
-osm,node,12207792875,Q12054349,Mount Baker Middle School,bus,-122.313547,48.4121,193,621.9,estimated from views
-osm,node,12207792878,Q12054349,College Way at 7Th Day Adventist Church,bus,-122.280097,48.434758,193,621.9,estimated from views
-osm,node,12207794494,Q12054349,15th Street and Broadway,bus,-122.322859,48.416878,193,621.9,estimated from views
-osm,node,12228196758,Q12054349,Baker Loop and Cedar Grove,bus,-121.741701,48.52596,193,621.9,estimated from views
 osm,node,12245208150,,Safari Express Main Station,rail,-97.4096968,37.7163582,0,114.2,estimated from views
 osm,node,12245208151,,Safari Express Gorilla Station,rail,-97.4136754,37.7134345,0,114.2,estimated from views
 osm,node,12249312596,,Jackson,rail,-89.6663113,37.3776627,0,114.2,estimated from views
@@ -6127,8 +5939,6 @@ osm,node,12269935042,,Fraser Siding,rail,-93.9743829,42.1222538,0,114.2,estimate
 osm,node,12272122953,,Bellagio Tram Station,rail,-115.1774272,36.110155,0,114.2,estimated from views
 osm,node,12272124502,,Park MGM Tram Station,rail,-115.176221,36.1060314,0,114.2,estimated from views
 osm,node,12272124503,,The Crystals Tram Station,rail,-115.175209,36.1080026,0,114.2,estimated from views
-osm,node,12288998004,Q12054349,W.B.Hwy 20 @ Russell Rd,bus,-121.876504,48.534461,193,621.9,estimated from views
-osm,node,12290792881,Q12054349,1041 Hodgin St,bus,-122.258496,48.501482,193,621.9,estimated from views
 osm,node,12305677479,Q7164216,Pennsylvania Trolley Museum,rail,-80.2448572,40.2111054,354,549.4,estimated from views
 osm,node,12305677480,,Washington County Fairgrounds,rail,-80.2563245,40.2091609,0,114.2,estimated from views
 osm,node,12311585826,,Susquehanna Station,rail,-83.2236506,42.3036186,0,114.2,estimated from views
@@ -6175,71 +5985,7 @@ osm,node,12677524995,,25th & O 1/2 (Northbound),rail,-94.7918421,29.2923641,0,11
 osm,node,12677524996,,25th & O 1/2 (Southbound),rail,-94.7919451,29.2923408,0,114.2,estimated from views
 osm,node,12682429102,Q25197251,Windsor,rail,-122.8182495,38.5488598,312,386.9,estimated from views
 osm,node,12699251352,,South Jordan Downtown,rail,-112.0198859,40.5500183,0,114.2,estimated from views
-osm,node,12735232771,Q6824746,Crossroads Mall,bus,-85.594571,42.222643,104,577.9,estimated from views
 osm,node,12735424121,,Winston Train Depot,rail,-94.1411125,39.869027,0,114.2,estimated from views
-osm,node,12747271298,Q6824746,Westnedge at Howard (NW Corner),bus,-85.589706,42.274679,104,577.9,estimated from views
-osm,node,12747271300,Q6824746,Westnedge at Wheaton,bus,-85.589682,42.280971,104,577.9,estimated from views
-osm,node,12747272301,Q6824746,Park at W. Vine (SE Corner),bus,-85.587159,42.283506,104,577.9,estimated from views
-osm,node,12747272302,Q6824746,Westnedge at Vine (NW Corner),bus,-85.589662,42.284486,104,577.9,estimated from views
-osm,node,12747272303,Q6824746,Westnedge at Walnut (NW corner),bus,-85.589653,42.286108,104,577.9,estimated from views
-osm,node,12747272304,Q6824746,Westnedge at Lovell (SW side),bus,-85.589646,42.287882,104,577.9,estimated from views
-osm,node,12747272306,Q6824746,Park at South (NE Corner),bus,-85.587145,42.290012,104,577.9,estimated from views
-osm,node,12747272307,Q6824746,Rose at Michigan (SW side),bus,-85.584876,42.290893,104,577.9,estimated from views
-osm,node,12747272308,Q6824746,Lovell at St. Johns (NE Corner),bus,-85.585651,42.289665,104,577.9,estimated from views
-osm,node,12747272309,Q6824746,Westnedge at Montrose,bus,-85.589514,42.264437,104,577.9,estimated from views
-osm,node,12747272310,Q6824746,Westnedge at Whites (NW Corner),bus,-85.58981,42.260605,104,577.9,estimated from views
-osm,node,12747272311,Q6824746,Westnedge at Hutchinson (NE Corner),bus,-85.589507,42.256879,104,577.9,estimated from views
-osm,node,12747272312,Q6824746,Westnedge at Hutchinson (W Side),bus,-85.589758,42.256629,104,577.9,estimated from views
-osm,node,12747272313,Q6824746,Westnedge at Pierce (NW Corner),bus,-85.58976,42.254819,104,577.9,estimated from views
-osm,node,12747272314,Q6824746,Westnedge at Pierce (SE Side),bus,-85.589502,42.254583,104,577.9,estimated from views
-osm,node,12747272316,Q6824746,Westnedge at Denway (NW Corner),bus,-85.589812,42.252045,104,577.9,estimated from views
-osm,node,12747272317,Q6824746,Westnedge at Buchanan (SE Corner),bus,-85.589524,42.252787,104,577.9,estimated from views
-osm,node,12747272318,Q6824746,Westnedge at Oakhurst (SE Corner),bus,-85.589543,42.25013,104,577.9,estimated from views
-osm,node,12747272319,Q6824746,Westnedge at Pleasant(NW Corner),bus,-85.589823,42.249726,104,577.9,estimated from views
-osm,node,12747272320,Q6824746,Westnedge at Pratt,bus,-85.589789,42.247605,104,577.9,estimated from views
-osm,node,12747272321,Q6824746,Westnedge at Kilgore/Pratt,bus,-85.589486,42.246325,104,577.9,estimated from views
-osm,node,12747272322,Q6824746,Westnedge at New Hampshire (SW Corner),bus,-85.589698,42.234953,104,577.9,estimated from views
-osm,node,12747272323,Q6824746,Westnedge at Dawnlee (SE Corner),bus,-85.589313,42.23451,104,577.9,estimated from views
-osm,node,12747272324,Q6824746,Westnedge at Van Hosen (W Side),bus,-85.589742,42.231805,104,577.9,estimated from views
-osm,node,12747272325,Q6824746,Westnedge at Milham/Colonial,bus,-85.589368,42.23093,104,577.9,estimated from views
-osm,node,12747272326,Q6824746,Westnedge at Southland Drive,bus,-85.589682,42.227267,104,577.9,estimated from views
-osm,node,12747272327,Q6824746,Westnedge at Plaza Drive,bus,-85.58937,42.226137,104,577.9,estimated from views
-osm,node,12747272328,Q6824746,Westnedge at Mall Drive (NW Corner),bus,-85.589668,42.224938,104,577.9,estimated from views
-osm,node,12749307540,Q6824746,Portage at South (NW Corner),bus,-85.580517,42.29064,104,577.9,estimated from views
-osm,node,12749307541,Q6824746,Portage at Walnut (SE Corner),bus,-85.575645,42.286458,104,577.9,estimated from views
-osm,node,12749307543,Q6824746,Portage Street & Crosstown Parkway,bus,-85.574856,42.285176,104,577.9,estimated from views
-osm,node,12749307544,Q6824746,Portage at Vine,bus,-85.574418,42.285025,104,577.9,estimated from views
-osm,node,12749307545,Q6824746,Portage at Jackson (SE Corner),bus,-85.572763,42.2828,104,577.9,estimated from views
-osm,node,12749307546,Q6824746,Portage at Jackson,bus,-85.572828,42.282496,104,577.9,estimated from views
-osm,node,12749307547,Q6824746,Portage at Lake (NW Corner),bus,-85.571932,42.281127,104,577.9,estimated from views
-osm,node,12749307548,Q6824746,Portage at Lake (SE Corner),bus,-85.571461,42.280824,104,577.9,estimated from views
-osm,node,12749307550,Q6824746,Portage at Washington (NW Corner),bus,-85.570194,42.279044,104,577.9,estimated from views
-osm,node,12749307551,Q6824746,Portage at Washington (NE Corner),bus,-85.569822,42.278922,104,577.9,estimated from views
-osm,node,12749307552,Q6824746,Portage at Stockbridge,bus,-85.569914,42.277289,104,577.9,estimated from views
-osm,node,12749307553,Q6824746,Portage at Clinton (NW Corner),bus,-85.570679,42.275573,104,577.9,estimated from views
-osm,node,12749307554,Q6824746,Portage at Lay,bus,-85.571335,42.273488,104,577.9,estimated from views
-osm,node,12749307555,Q6824746,Portage at Lay,bus,-85.571615,42.273372,104,577.9,estimated from views
-osm,node,12749307556,Q6824746,Portage at Alcott (NW Corner),bus,-85.572893,42.270814,104,577.9,estimated from views
-osm,node,12749307557,Q6824746,Portage & Alcott SE,bus,-85.572374,42.270473,104,577.9,estimated from views
-osm,node,12749307558,Q6824746,Portage at Franklin (NW Corner),bus,-85.570782,42.268369,104,577.9,estimated from views
-osm,node,12749307561,Q6824746,Portage at Cambridge,bus,-85.568684,42.263089,104,577.9,estimated from views
-osm,node,12749307562,Q6824746,Portage at Sheridan (SE Corner),bus,-85.567682,42.261561,104,577.9,estimated from views
-osm,node,12749307563,Q6824746,Portage at Cork (NW Corner),bus,-85.566489,42.259779,104,577.9,estimated from views
-osm,node,12749307564,Q6824746,Portage at Cork (SE Corner),bus,-85.565832,42.259315,104,577.9,estimated from views
-osm,node,12749307565,Q6824746,Portage at Miles (NW Corner),bus,-85.563126,42.255606,104,577.9,estimated from views
-osm,node,12749307566,Q6824746,Portage at Royce (SE Corner),bus,-85.562537,42.255188,104,577.9,estimated from views
-osm,node,12749307567,Q6824746,Portage at Lakeway,bus,-85.56114,42.253167,104,577.9,estimated from views
-osm,node,12749307568,Q6824746,Portage at Lakeway,bus,-85.560623,42.252812,104,577.9,estimated from views
-osm,node,12749307570,Q6824746,Portage at Banbury,bus,-85.560401,42.251116,104,577.9,estimated from views
-osm,node,12749307572,Q6824746,Portage at Dorchester (SE Corner),bus,-85.560037,42.249082,104,577.9,estimated from views
-osm,node,12749307573,Q6824746,Portage at Dorchester (NW Corner),bus,-85.560376,42.248596,104,577.9,estimated from views
-osm,node,12749307574,Q6824746,Portage and kilgore service rd,bus,-85.559538,42.243706,104,577.9,estimated from views
-osm,node,12749307575,Q6824746,Kilgore Service Rd at Portage,bus,-85.559162,42.243703,104,577.9,estimated from views
-osm,node,12749307576,Q6824746,Kilgore Service Rd at,bus,-85.556721,42.244927,104,577.9,estimated from views
-osm,node,12749307577,Q6824746,Kilgore at Great Lakes Aviatio,bus,-85.548008,42.244926,104,577.9,estimated from views
-osm,node,12749307578,Q6824746,Kilgore at Zoetis,bus,-85.546792,42.245101,104,577.9,estimated from views
-osm,node,12749307579,Q6824746,Kilgore at Manchester (NE Corner),bus,-85.542432,42.245111,104,577.9,estimated from views
-osm,node,12751938292,Q6824746,Michigan & Harrison S.W.side,bus,-85.574386,42.294578,104,577.9,estimated from views
 osm,node,12829695655,,Marymoor Village,rail,-122.1095737,47.6672852,0,114.2,estimated from views
 osm,node,12893776147,,Church Street & Market Street,rail,-122.4289168,37.7667409,0,114.2,estimated from views
 osm,node,12894346277,,Rental Car Center,rail,-118.3747289,33.9496886,0,114.2,estimated from views
@@ -6560,8 +6306,6 @@ osm,relation,20325815,Q5691944,JFK/UMass,rail,-71.0521063,42.3205509,867,9107.0,
 osm,relation,20348880,,Ashmont/Peabody Square,rail,-71.0638063,42.284499,0,114.2,estimated from views
 osm,relation,20572581,Q104903070,Westgate Transit Center,bus,-97.79043495294115,30.23100884117647,54,506.0,estimated from views
 osm,relation,21011165,,Stadium,rail,-117.1196214,32.7810215,0,114.2,estimated from views
-osm,way,5670924,Q191013,East 14th Street,bus,-73.99315080000001,40.73580453333333,2742,20649.6,estimated from views
-osm,way,5672434,Q191013,West 14th Street,bus,-73.99513075,40.7366423,2742,20649.6,estimated from views
 osm,way,5698666,Q124857,Third Avenue,bus,-73.8905722,40.860682975,1550,20649.6,estimated from views
 osm,way,11836206,Q7334026,Rikers Island Bridge,bus,-73.88853055,40.781695400000004,983,20649.6,estimated from views
 osm,way,25529340,Q7354944,Rockaway Beach Boulevard,bus,-73.8757878698113,40.566502562264155,76,506.0,estimated from views
@@ -6576,14 +6320,12 @@ osm,way,29743602,Q3736876,Roxbury Crossing,rail,-71.0957651,42.3310017,316,4501.
 osm,way,29803203,Q3736904,Ruggles,rail,-71.0894406,42.3365409,1086,12365.0,daily
 osm,way,29804423,Q3467065,Oak Grove,rail,-71.0707136,42.437228,676,6675.0,daily
 osm,way,29834437,Q4163495,Orient Heights,rail,-71.0046402,42.3869249,234,4300.0,daily
-osm,way,37126546,Q755309,Chicago Greyhound Terminal,bus,-87.643225275,41.8747759375,24163,20649.6,estimated from views
 osm,way,43081627,,Monongahela Lower Station,rail,-80.0048799,40.4324934,0,114.2,estimated from views
 osm,way,43081628,,Monongahela Upper Station,rail,-80.0059596,40.4313413,0,114.2,estimated from views
 osm,way,43082419,,Duquesne Lower Station,rail,-80.0175901,40.4398671,0,114.2,estimated from views
 osm,way,46121859,Q5508461,Fulton Mall,bus,-73.9848017,40.6904396,2002,20649.6,estimated from views
 osm,way,46121861,Q5508461,Fulton Mall,bus,-73.98322904,40.6898126,2002,20649.6,estimated from views
 osm,way,46121867,Q5508461,Fulton Mall,bus,-73.9881017375,40.6917581,2002,20649.6,estimated from views
-osm,way,46869261,Q6127266,Jamaica Avenue,bus,-73.793618075,40.705969499999995,1567,20649.6,estimated from views
 osm,way,49274163,Q4985786,Metropolitan Transportation Center,bus,-78.87201766818181,42.8834650909091,208,647.2,estimated from views
 osm,way,54139654,Q7439822,SeaTac/Airport,rail,-122.2969786,47.4452089,824,2343.3,estimated from views
 osm,way,68280977,Q4420070,Boca Raton,rail,-80.09933,26.3923841,302,382.8,estimated from views
@@ -6613,15 +6355,10 @@ osm,way,180288619,,The Skyway Sleigh,rail,-71.4978395,44.425889,0,114.2,estimate
 osm,way,184934480,Q18751464,Rapid Central Station,bus,-85.67305854193549,42.958149796774194,164,621.9,estimated from views
 osm,way,186836729,,Guajome AGSEM Ticket Office,rail,-117.2547385,33.2293517,0,114.2,estimated from views
 osm,way,189749448,Q48817978,Cleveland Greyhound Station,bus,-81.682222212,41.503374152000006,368,1652.2,estimated from views
-osm,way,194923791,Q191013,West 14th Street,bus,-74.00527156666666,40.740909300000006,2742,20649.6,estimated from views
-osm,way,195743164,Q191013,East 14th Street,bus,-73.98902884,40.73407036,2742,20649.6,estimated from views
 osm,way,196049432,Q2819672,Malden Center,rail,-71.0741754,42.4266339,470,11724.0,daily
-osm,way,196117073,Q191013,West 14th Street,bus,-73.99826048,40.73796506,2742,20649.6,estimated from views
-osm,way,196117074,Q191013,West 14th Street,bus,-74.00080412857142,40.73903071428572,2742,20649.6,estimated from views
 osm,way,196487767,Q4852974,Greyhound Intermodal Terminal,bus,-76.62711082000001,39.27125616,135,621.9,estimated from views
 osm,way,197474995,Q7781359,Thendara Station,rail,-75.0053406,43.698849,91,286.4,estimated from views
 osm,way,198192970,Q7101131,Oregon City Transit Center,bus,-122.60460365555554,45.36007822222222,84,506.0,estimated from views
-osm,way,198924577,Q6127266,Jamaica Avenue,bus,-73.80395603333334,40.702267166666665,1567,20649.6,estimated from views
 osm,way,199987294,,Old Chicago Train Station,rail,-90.6755587,38.5160277,0,114.2,estimated from views
 osm,way,200076672,Q5124880,Clackamas Town Center Transit Center,bus,-122.5685455,45.43561006,174,621.9,estimated from views
 osm,way,202214544,Q5000173,Burnsville Transit Station,bus,-93.27617191666667,44.778893054166666,82,506.0,estimated from views
@@ -6634,7 +6371,6 @@ osm,way,213079156,Q5432600,Falmouth Bus Depot,bus,-70.62333743333333,41.55692386
 osm,way,218553171,Q3096898,Lodi,rail,-121.2717734,38.1328568,209,3.8,annual
 osm,way,219038283,Q7973902,Waterbury-Stowe,rail,-72.7517631,44.33506,228,8.6,annual
 osm,way,219475795,Q24963286,Rosa Parks Transit Center,bus,-83.05284345,42.33251756666667,367,1652.2,estimated from views
-osm,way,220592044,Q6127266,Jamaica Avenue,bus,-73.79736491428571,40.704476928571424,1567,20649.6,estimated from views
 osm,way,221604537,Q5508461,Fulton Mall,bus,-73.98585358,40.69086136,2002,20649.6,estimated from views
 osm,way,221742054,Q7354955,Rockaway Parkway Bus Station,bus,-73.90160478333333,40.64581441666667,216,719.8,estimated from views
 osm,way,221742063,Q7354955,Rockaway Parkway Bus Station,bus,-73.902078475,40.645852149999996,216,719.8,estimated from views
@@ -6669,7 +6405,6 @@ osm,way,327364980,Q7229382,Poplar Bluff Depot,rail,-90.3933857,36.7539004,228,7.
 osm,way,327673958,,Lansdowne,rail,-71.0997025,42.3475124,0,114.2,estimated from views
 osm,way,327779451,Q5214951,Danbury,rail,-73.4487613,41.3961326,433,185.0,daily
 osm,way,327779498,Q1393552,Bethel,rail,-73.4176875,41.3760987,175,228.0,daily
-osm,way,329065321,Q755309,Greyhound,bus,-106.64795570588234,35.08187973529411,24163,20649.6,estimated from views
 osm,way,332981805,Q7108560,Othello,rail,-122.2815884,47.5380019,392,549.4,estimated from views
 osm,way,332981806,Q5149643,Columbia City,rail,-122.2927076,47.5597415,209,286.4,estimated from views
 osm,way,332995150,Q6919565,Mount Baker,rail,-122.2976527,47.5766122,286,382.8,estimated from views
@@ -6701,7 +6436,6 @@ osm,way,403223040,Q7958648,Wabash Station,bus,-92.32607574666667,38.95339066,59,
 osm,way,403413322,Q7101490,Hood River,rail,-121.5117149,45.7098734,121,286.4,estimated from views
 osm,way,419359099,Q6074905,Irvington Bus Terminal,bus,-74.2272181,40.72634617777778,140,621.9,estimated from views
 osm,way,419812008,Q7138625,Parkrose/Sumner Transit Center,bus,-122.5644723875,45.5585466,124,621.9,estimated from views
-osm,way,420522695,Q191013,East 14th Street,bus,-73.99037298,40.73463226,2742,20649.6,estimated from views
 osm,way,420874483,Q130388,Amsterdam Avenue,bus,-73.92980419999999,40.84962373333333,1635,20649.6,estimated from views
 osm,way,421424709,Q7985053,West End,rail,-96.8056505,32.780877,188,6182.0,daily
 osm,way,421424710,Q4700293,Akard,rail,-96.8006975,32.7819069,167,3892.0,daily
@@ -6757,7 +6491,6 @@ osm,way,421836092,Q6807278,MedPark,rail,-97.0905945,33.1824029,94,286.4,estimate
 osm,way,421836093,Q5759249,Highland Village/Lewisville Lake,rail,-97.0259873,33.0833971,96,286.4,estimated from views
 osm,way,421836434,Q7085253,Old Town,rail,-96.9863364,33.0473505,85,286.4,estimated from views
 osm,way,421866534,Q5303566,Downtown Rowlett,rail,-96.5635217,32.9041239,113,1106.0,daily
-osm,way,423680532,Q3660813,Queens Boulevard,bus,-73.91972982777776,40.743126777777775,1624,20649.6,estimated from views
 osm,way,431594712,,Keystone,rail,-103.4259795,43.8932556,0,114.2,estimated from views
 osm,way,439899103,Q4781414,Appleton Transit Center,bus,-88.4057172333333,44.26340923939396,76,506.0,estimated from views
 osm,way,442511853,Q536131,Seattle King Street,rail,-122.3297498,47.5977704,3172,18351.1,estimated from views
@@ -6767,7 +6500,6 @@ osm,way,450741490,Q7085258,Old Town,rail,-74.0873801,40.5966353,234,286.4,estima
 osm,way,450783997,Q5295817,Dongan Hills,rail,-74.0961087,40.5888481,229,286.4,estimated from views
 osm,way,450842677,Q5329559,CBD East Transfer Center,bus,-96.79339758064516,32.78421712258065,67,506.0,estimated from views
 osm,way,453203253,Q7055887,Dallas College North Lake Campus,rail,-96.9671805,32.8751777,94,405.0,daily
-osm,way,458106348,Q191013,West 14th Street,bus,-74.00377404285715,40.740274785714284,2742,20649.6,estimated from views
 osm,way,469530462,Q20709192,Camp Wisdom,rail,-96.7881119,32.66658,60,472.0,daily
 osm,way,469530467,Q20715117,UNT Dallas,rail,-96.8010281,32.6540976,97,771.0,daily
 osm,way,471936409,,Zoo Train,rail,-122.7159228,45.5092043,0,114.2,estimated from views
@@ -6782,8 +6514,6 @@ osm,way,488578473,Q7438736,Lackawanna Transit Center & Martz Trailways Bus Termi
 osm,way,491854451,,Arcade and Attica Railroad Depot,rail,-78.4238452,42.5337922,0,114.2,estimated from views
 osm,way,498093709,Q7106364,Osceola Amtrak,rail,-93.7650275,41.0371667,244,18.6,annual
 osm,way,508837289,,Ontario Train Depot,rail,-116.962233,44.0236848,0,114.2,estimated from views
-osm,way,517361855,Q6127266,Jamaica Avenue,bus,-73.80003886666667,40.7034077,1567,20649.6,estimated from views
-osm,way,517361856,Q6127266,Jamaica Avenue,bus,-73.80139100000001,40.70298069999999,1567,20649.6,estimated from views
 osm,way,520706640,Q4893995,Bernardsville,rail,-74.5711251,40.7169179,183,104.0,daily
 osm,way,525940065,Q48816781,Terminal de Carros Públicos Carlos Garay,bus,-66.6154887888889,18.014258966666667,34,7500.0,guessed daily
 osm,way,526684579,Q19877184,North Williams Avenue,bus,-122.6659467,45.5294022,88,506.0,estimated from views
@@ -6806,8 +6536,6 @@ osm,way,578049038,,Alliance,rail,-81.092496,40.9211736,0,114.2,estimated from vi
 osm,way,584208612,Q4419956,Delray Beach,rail,-80.0909707,26.4540322,394,18.9,annual
 osm,way,586133490,Q7995221,White Plains Road,bus,-73.86632739999999,40.877410499999996,503,1652.2,estimated from views
 osm,way,586133493,Q7995221,White Plains Road,bus,-73.8660227,40.87786345,503,1652.2,estimated from views
-osm,way,587038032,Q3660813,Queens Boulevard,bus,-73.84127295833333,40.72047641666667,1624,20649.6,estimated from views
-osm,way,587038166,Q6127266,Jamaica Avenue,bus,-73.79457288,40.70559574,1567,20649.6,estimated from views
 osm,way,587067521,Q5508461,Fulton Mall,bus,-73.982662225,40.68958515,2002,20649.6,estimated from views
 osm,way,590259142,,Hanover Junction,rail,-76.7770876,39.8439427,0,114.2,estimated from views
 osm,way,591933178,,Marengo Junction,rail,-76.9126714,43.0220503,0,114.2,estimated from views
@@ -6816,15 +6544,12 @@ osm,way,606159137,Q7016872,Newbern-Dyersburg Depot,rail,-89.262415,36.112512,213
 osm,way,616804749,,Train Depot,rail,-116.7042875,47.9088936,0,114.2,estimated from views
 osm,way,617909892,,Depot,rail,-93.4556413,45.3324952,0,114.2,estimated from views
 osm,way,624827946,,Flemington Station,rail,-74.8625672,40.5031875,0,114.2,estimated from views
-osm,way,630828594,Q191013,East 14th Street,bus,-73.9880017125,40.73364061250001,2742,20649.6,estimated from views
 osm,way,634012795,Q6128305,Hoboken Terminal,rail,-74.0297968,40.733911,5516,23975.0,estimated from views
 osm,way,639585875,Q5084094,Charleston Station,rail,-81.6382771,38.3462866,415,11260.8,annual; guessed daily
-osm,way,642650359,Q7030309,Nicollet Mall,bus,-93.27765914999999,44.97048213333333,1390,20649.6,estimated from views
 osm,way,647515150,,Wellsboro,rail,-77.2926394,41.7508165,0,114.2,estimated from views
 osm,way,660235537,,Grapevine Vintage Railroad Historic Train Depot,rail,-97.0779827,32.9337868,0,114.2,estimated from views
 osm,way,663137597,Q5328914,East Main Street (Southbound),bus,-72.76642808181818,41.671695445454546,36,506.0,estimated from views
 osm,way,663137625,Q5329433,East Street Station,bus,-72.75873129230771,41.68786176153846,27,142.7,estimated from views
-osm,way,666752576,Q191013,East 14th Street,bus,-73.99117150000001,40.73497068,2742,20649.6,estimated from views
 osm,way,667520553,Q5654686,Harbor Transitway,bus,-118.28080197499999,33.929889625,559,1652.2,estimated from views
 osm,way,667520554,Q5654686,Harbor Transitway,bus,-118.2804536,33.930072575,559,1652.2,estimated from views
 osm,way,669035922,Q4929227,Blue Hill Avenue,rail,-71.0958107,42.2714774,206,419.0,daily
@@ -6857,7 +6582,6 @@ osm,way,736870070,Q7973193,Watchung Avenue,rail,-74.2069767,40.8294875,176,610.0
 osm,way,737686165,Q4241644,Maverick,rail,-71.0395448,42.3691197,393,11193.0,daily
 osm,way,753224838,Q14713814,Mercer Island,rail,-122.23325,47.5881831,452,667.3,estimated from views
 osm,way,753224844,Q7284900,Judkins Park,rail,-122.3038146,47.5903018,364,549.4,estimated from views
-osm,way,754391003,Q6127266,Jamaica Avenue,bus,-73.7955552,40.70520447500001,1567,20649.6,estimated from views
 osm,way,759060959,Q5315690,Dunsmuir,rail,-122.2705686,41.2112429,281,5.2,annual
 osm,way,759335687,,Garibaldi,rail,-123.911473,45.5586545,0,114.2,estimated from views
 osm,way,773575017,Q122879260,7th Street at Turtle Place,bus,-122.67209017999998,45.62661242,453,1652.2,estimated from views
@@ -6867,11 +6591,9 @@ osm,way,784708486,,Wilshire/Fairfax,rail,-118.3617165,34.0633783,0,114.2,estimat
 osm,way,784708487,,Wilshire/Fairfax,rail,-118.3620574,34.0634355,0,114.2,estimated from views
 osm,way,784708488,,Wilshire/La Cienega,rail,-118.3758887,34.065509,0,114.2,estimated from views
 osm,way,784708489,,Wilshire/La Cienega,rail,-118.3744296,34.0652071,0,114.2,estimated from views
-osm,way,805502115,Q7030309,Nicollet Mall,bus,-93.27413436760568,44.974694228169014,1390,20649.6,estimated from views
 osm,way,812714851,,Pennsylvania Station,rail,-73.9950614,40.7513886,0,114.2,estimated from views
 osm,way,812917195,,Fulton Street,rail,-74.008133,40.7098561,0,114.2,estimated from views
 osm,way,812938420,,34th Street–Herald Square,rail,-73.98828,40.7491866,0,114.2,estimated from views
-osm,way,820423579,Q6127266,Jamaica Avenue,bus,-73.79945481666667,40.70364513333334,1567,20649.6,estimated from views
 osm,way,823032664,,Sullivans Railroad,rail,-76.8190295,42.1710798,0,114.2,estimated from views
 osm,way,824710534,Q279025,Hollywood,rail,-80.1676638,26.0125751,538,33.8,annual
 osm,way,824710535,Q4419943,Sheridan Street,rail,-80.168103,26.0319622,129,286.4,estimated from views
@@ -6895,7 +6617,6 @@ osm,way,854149742,Q12060125,Hillsboro Central/Southeast 3rd Avenue Transit Cente
 osm,way,866503562,,North Train Station,rail,-93.4565621,44.8000731,0,114.2,estimated from views
 osm,way,870604391,,Timbertown Station,rail,-86.2765871,43.3427632,0,114.2,estimated from views
 osm,way,870623293,,Grand Rapids Junction,rail,-86.2761996,43.3448417,0,114.2,estimated from views
-osm,way,900801056,Q6127266,Jamaica Avenue,bus,-73.79255015,40.706368,1567,20649.6,estimated from views
 osm,way,904566509,,North Freedom,rail,-89.8741426,43.4607902,0,114.2,estimated from views
 osm,way,916376226,Q48529190,Herron Station,bus,-79.96675131428572,40.45926694285714,70,178.0,daily
 osm,way,921504876,,Cedar Rock Railroad,rail,-97.7631756,30.5565445,0,114.2,estimated from views
@@ -6912,34 +6633,17 @@ osm,way,956428582,Q7009910,New London,rail,-72.0930777,41.35423,1058,312.4,annua
 osm,way,957352521,,Blue Ridge Scenic Railway Station - McCaysville,rail,-84.3686896,34.987588,0,114.2,estimated from views
 osm,way,965782784,,Bowne Station,rail,-74.9134908,40.4184545,0,114.2,estimated from views
 osm,way,995988113,,Dewville Station,rail,-95.9607776,29.8854151,0,114.2,estimated from views
-osm,way,996107549,Q6127266,Jamaica Avenue,bus,-73.80734948,40.701770239999995,1567,20649.6,estimated from views
-osm,way,996107550,Q6127266,Jamaica Avenue,bus,-73.8066208,40.701782449999996,1567,20649.6,estimated from views
-osm,way,996107552,Q6127266,Jamaica Avenue,bus,-73.80589018333333,40.7018352,1567,20649.6,estimated from views
-osm,way,996107553,Q6127266,Jamaica Avenue,bus,-73.80496793333334,40.70200511666667,1567,20649.6,estimated from views
-osm,way,996107554,Q6127266,Jamaica Avenue,bus,-73.79829351999999,40.704112620000004,1567,20649.6,estimated from views
-osm,way,996107555,Q6127266,Jamaica Avenue,bus,-73.79782835,40.7042953,1567,20649.6,estimated from views
-osm,way,996107556,Q6127266,Jamaica Avenue,bus,-73.7969087,40.70466135,1567,20649.6,estimated from views
 osm,way,1001135065,,Dollywood Express Train Station,rail,-83.5343058,35.7920066,0,114.2,estimated from views
 osm,way,1023963605,,Hollister Depot,rail,-93.2168705,36.6236047,0,114.2,estimated from views
 osm,way,1035193299,,Heber Valley Railroad Depot,rail,-111.4245531,40.5022039,0,114.2,estimated from views
 osm,way,1039820180,,Sugar Cane Train Kaanapali Station,rail,-156.6896511,20.9269238,0,114.2,estimated from views
 osm,way,1040069422,,Former BR&P Railroad Station,rail,-78.7393921,41.4210543,0,114.2,estimated from views
-osm,way,1042541943,Q7030309,Nicollet Mall,bus,-93.26857450666668,44.981275360000005,1390,20649.6,estimated from views
 osm,way,1043755995,,Columbia Sussex,rail,-84.5513873,39.0239928,0,114.2,estimated from views
-osm,way,1080982433,Q191013,East 14th Street,bus,-73.99195244,40.735299940000004,2742,20649.6,estimated from views
-osm,way,1080982434,Q191013,West 14th Street,bus,-73.99391877500001,40.736128725,2742,20649.6,estimated from views
-osm,way,1080982435,Q191013,West 14th Street,bus,-73.99651792499999,40.73722755,2742,20649.6,estimated from views
-osm,way,1080982436,Q191013,West 14th Street,bus,-73.99717005000001,40.737497725,2742,20649.6,estimated from views
-osm,way,1080982437,Q191013,West 14th Street,bus,-73.99942114999999,40.73845537500001,2742,20649.6,estimated from views
-osm,way,1080982438,Q191013,West 14th Street,bus,-73.99993309999999,40.7386594,2742,20649.6,estimated from views
-osm,way,1080982439,Q191013,West 14th Street,bus,-74.00226082500001,40.73964665,2742,20649.6,estimated from views
-osm,way,1080982440,Q191013,East 14th Street,bus,-73.98970495,40.734353625,2742,20649.6,estimated from views
 osm,way,1082220763,Q124857,Third Avenue,bus,-73.89068528,40.860672980000004,1550,20649.6,estimated from views
 osm,way,1082220764,Q124857,Third Avenue,bus,-73.8905766,40.8607812,1550,20649.6,estimated from views
 osm,way,1082220765,Q124857,Third Avenue,bus,-73.8903554,40.86094335,1550,20649.6,estimated from views
 osm,way,1082220766,Q124857,Third Avenue,bus,-73.89077505,40.8604506,1550,20649.6,estimated from views
 osm,way,1083697408,,Big Creek & Memphis Railway,rail,-81.7571296,41.4405622,0,114.2,estimated from views
-osm,way,1083983452,Q7030309,Nicollet Mall,bus,-93.26985678181818,44.9797517,1390,20649.6,estimated from views
 osm,way,1087339024,,Hyde Park Station,rail,-89.7904519,43.6418544,0,114.2,estimated from views
 osm,way,1095475736,Q55605816,Botzum,rail,-81.575241,41.1595102,46,261.4,estimated from views
 osm,way,1106154458,Q4681298,Addison,rail,-96.8282584,32.9589586,149,286.4,estimated from views
@@ -6976,8 +6680,6 @@ osm,way,1189773804,Q7619349,Brooklyn Village,rail,-80.8471493,35.2212593,292,382
 osm,way,1190712987,,North Elizabeth,rail,-74.205623,40.6807065,0,114.2,estimated from views
 osm,way,1196984228,,Sugar Cane Train Lahaina Station Turntable,rail,-156.6793703,20.8801285,0,114.2,estimated from views
 osm,way,1199331703,,Andrews Depot,rail,-83.8253548,35.2021101,0,114.2,estimated from views
-osm,way,1202341329,Q6127266,Jamaica Avenue,bus,-73.79400855,40.70581435,1567,20649.6,estimated from views
-osm,way,1203850717,Q6127266,Jamaica Avenue,bus,-73.80261095,40.702651425,1567,20649.6,estimated from views
 osm,way,1210441221,,St. Louis Train Station,rail,-90.6755527,38.5148707,0,114.2,estimated from views
 osm,way,1212106772,Q7354955,Rockaway Parkway Bus Station,bus,-73.9019316,40.64592825,216,719.8,estimated from views
 osm,way,1218406800,,Bronte Depot,rail,-100.2950813,31.8870808,0,114.2,estimated from views
@@ -7005,8 +6707,6 @@ osm,way,1285683638,Q5204937,DFW Airport North,rail,-97.0540544,32.9337891,466,39
 osm,way,1288478580,,Star Lake,rail,-122.2973123,47.3594604,0,114.2,estimated from views
 osm,way,1289010177,Q15260125,Moylan-Rose Valley,rail,-75.3881763,39.9057413,76,261.4,estimated from views
 osm,way,1296339789,,Glouster,rail,-82.0841056,39.5016025,0,114.2,estimated from views
-osm,way,1300090669,Q6127266,Jamaica Avenue,bus,-73.798854075,40.7038941,1567,20649.6,estimated from views
-osm,way,1300090677,Q6127266,Jamaica Avenue,bus,-73.79277375000001,40.70628545,1567,20649.6,estimated from views
 osm,way,1300397728,,Lions Station,rail,-92.4666898,39.4216536,0,114.2,estimated from views
 osm,way,1303276894,,Wanamakers,rail,-75.8453402,40.6605039,0,114.2,estimated from views
 osm,way,1311612655,,Carillon Park Railroad,rail,-84.1994332,39.7286284,0,114.2,estimated from views

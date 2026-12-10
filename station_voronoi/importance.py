@@ -4,6 +4,7 @@ import numpy as np
 import pandas as pd
 
 from station_voronoi import impute
+from station_voronoi.spatial import unit_xyz
 
 FIELDS = [
     "source",
@@ -18,15 +19,28 @@ FIELDS = [
     "daily_boardings",
     "boardings_source",
 ]
+SPREAD_METERS = 500
 
 
 def could_be_station(stops, wiki):
     """Named, not a tourist, disused, historic or miniature railway, and for bus, an item with an English article that
-    isn't a rail station's."""
+    isn't a rail station's or spread out."""
     rail = stops["mode"] == "rail"
     rail_items = stops.wikidata[rail & (stops.wikidata != "")]
     working = (stops.usage != "tourism") & (stops.disused != "yes") & (stops.historic != "yes") & (stops.station != "miniature")
-    return (stops.name != "") & working & (rail | (~stops.wikidata.isin(rail_items) & stops.wikidata.isin(wiki.index)))
+    possible = (stops.name != "") & working & (rail | (~stops.wikidata.isin(rail_items) & stops.wikidata.isin(wiki.index)))
+    return possible & (rail | ~stops.wikidata.isin(spread_items(stops[possible & ~rail])))
+
+
+def spread_items(stops):
+    """Items with a stop over SPREAD_METERS from their center, counting only OpenStreetMap stops when the item has any."""
+    in_osm = stops.wikidata.isin(stops.wikidata[stops.source == "osm"])
+    stops = stops[(stops.source == "osm") | ~in_osm]
+    xyz = unit_xyz(stops.lon.values, stops.lat.values)
+    center = pd.DataFrame(xyz).groupby(stops.wikidata.values).transform("mean").values
+    spread = pd.Series(np.linalg.norm(xyz - center, axis=1)).groupby(stops.wikidata.values).max()
+    # items tagged on objects far apart are agencies or streets, not stops
+    return spread.index[spread > SPREAD_METERS]
 
 
 def build(data_dir):

@@ -63,6 +63,7 @@ Covers the US and Puerto Rico.
   - stops with no name
   - tourist, disused, historic and miniature railways
   - bus stops whose Wikidata item is a rail station's, or has no English article
+  - bus stops whose Wikidata item is on OpenStreetMap objects over 500 m apart (agencies, streets)
 - Columns:
   - `source`, `osm_type`, `osm_id`, `wikidata`, `name`, `lon`, `lat`: from `stops.csv`
   - `mode`: `rail`, or `bus` for stops with no `railway`
@@ -71,21 +72,16 @@ Covers the US and Puerto Rico.
     - estimate: isotonic fit of log boardings on views, separately for rail and bus
     - infobox counts over 100× the estimate are replaced by it
   - `boardings_source`: the infobox unit, `estimated from views`, or `estimated from views, infobox implausible`
-<<<<<<< HEAD
 
 ### `station-voronoi stations`
 
 `stations.csv`: one row per station.
 
 - Rail: stops in `stops_with_importance.csv` with the same name within 500 m
-- Bus: one per Wikidata item
-  - placed at its OpenStreetMap objects when it has any
-  - skipped if they are over 500 m apart (agencies, streets)
+- Bus: one per Wikidata item, placed at its OpenStreetMap objects when it has any
 - Columns:
   - `station_id`
   - `name`, `lon`, `lat`
   - `mode`: `rail` or `bus`
   - `views`, `boardings`, `boardings_source`, `wikidata`: of its stop with the most views
   - `osm_ids`: space-separated `type/id`s
-=======
->>>>>>> origin/main

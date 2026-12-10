@@ -38,11 +38,6 @@ def bus_stations(stops):
     """One row per Wikidata item, placed at its OpenStreetMap objects when it has any."""
     in_osm = stops.wikidata.isin(stops.wikidata[stops.source == "osm"])
     stops = stops[(stops.source == "osm") | ~in_osm].sort_values(["wikidata", "osm_type", "osm_id"])
-    xyz = unit_xyz(stops.lon.values, stops.lat.values)
-    center = pd.DataFrame(xyz).groupby(stops.wikidata.values).transform("mean").values
-    # items tagged on objects far apart are agencies or streets, not stops
-    spread = pd.Series(np.linalg.norm(xyz - center, axis=1)).groupby(stops.wikidata.values).max()
-    stops = stops[stops.wikidata.map(spread).values <= SAME_STATION_METERS]
     return stops.groupby("wikidata", as_index=False).agg(**SCORES)
 
 

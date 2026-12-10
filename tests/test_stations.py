@@ -28,13 +28,11 @@ def test_rail_stops_join_by_name_nearby_only():
     ]
 
 
-def test_bus_stations_prefer_osm_and_skip_spread_items():
+def test_bus_stations_prefer_osm():
     stops = stops_frame(
         [
             ("wikidata", "", "", "Nubian station", 1.0, "Q9", 876, 3128.0),
             ("osm", "node", "5", "Nubian", 1.001, "Q9", 876, 3128.0),
-            ("osm", "node", "6", "Stop A", 2.0, "Q7", 3, 5.0),
-            ("osm", "node", "7", "Stop B", 2.1, "Q7", 3, 5.0),
         ]
     )
     found = stations.bus_stations(stops)
