@@ -78,8 +78,7 @@ Covers the US and Puerto Rico.
 
 `stations.csv`: one row per station.
 
-- Rail: stops in `stops_with_importance.csv` with the same name within 500 m
-- Bus: one per Wikidata item, placed at its OpenStreetMap objects when it has any
+- Stops in `stops_with_importance.csv` of one mode with the same name within 500 m
 - Columns:
   - `station_id`
   - `name`, `lon`, `lat`
