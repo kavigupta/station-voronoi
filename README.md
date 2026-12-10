@@ -65,6 +65,8 @@ Covers the US and Puerto Rico.
   - stops with no name
   - tourist, disused, historic and miniature railways
   - bus stops whose Wikidata item is a rail station's, or has no English article
+  - Wikidata bus stops whose item has OpenStreetMap objects
+- Wikidata items that are referenced by any pair of stops that are 1 km apart from each other are removed from all stops they correspond to. We assume these are lines, agencies, streets, etc.
 - Columns:
   - `source`, `osm_type`, `osm_id`, `wikidata`, `name`, `lon`, `lat`: from `stops.csv`
   - `mode`: `rail`, or `bus` for stops with no `railway`
