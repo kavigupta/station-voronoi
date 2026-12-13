@@ -93,9 +93,9 @@ Covers the US and Puerto Rico.
 `station_tracts.csv`: one row per station.
 
 - Ranking: rail before bus, then more boardings
-- Merging:
-  1. keep the top-ranked station in each tract
-  2. going down the ranking, merge each kept station into the closest station still kept within 600 m, if any
+- Merging: going down the ranking, keep each station unless a kept station is
+  - in its tract: merge into that station
+  - otherwise within 600 m: merge into the closest such station
 - Columns:
   - `station_id`, `name`
   - `geoid`: 2020 census tract, blank if outside every tract

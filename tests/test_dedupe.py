@@ -9,26 +9,34 @@ def frame(rows, mode="rail"):
     return pd.DataFrame(rows, columns=["station_id", "name", "lon", "lat", "boardings"]).assign(mode=mode)
 
 
-def test_merge_close_merges_into_the_closest_better_kept_station():
+def strips(*edges):
+    """A tract between each pair of consecutive longitudes."""
+    boxes = [shapely.box(west, -1, east, 1) for west, east in zip(edges, edges[1:], strict=False)]
+    return gpd.GeoDataFrame({"geoid": [str(i) for i in range(len(boxes))]}, geometry=boxes, crs="EPSG:4326")
+
+
+def merges(stations, tracts):
+    table = dedupe.dedupe(stations, tracts).set_index("station_id")
+    return list(zip(table.merged_into, table.merge_reason, strict=True))
+
+
+def test_merges_into_the_closest_better_kept_station():
     # 0.001 degrees of longitude at the equator is about 111 m
     stations = frame([(0, "A", 0.0, 0, 100), (1, "B", 0.004, 0, 50), (2, "C", 0.007, 0, 200)])
-    assert dedupe.merge_close(stations).tolist() == [-1, 2, -1]
+    assert merges(stations, strips(-0.001, 0.002, 0.0055, 0.01)) == [(-1, ""), (2, "within 600 m"), (-1, "")]
 
 
-def test_merge_close_does_not_chain():
+def test_merges_do_not_chain():
     # B loses to A, so C, which is only close to B, stays
     stations = frame([(0, "A", 0.0, 0, 300), (1, "B", 0.004, 0, 200), (2, "C", 0.008, 0, 100)])
-    assert dedupe.merge_close(stations).tolist() == [-1, 0, -1]
+    assert merges(stations, strips(-0.002, 0.002, 0.006, 0.01)) == [(-1, ""), (0, "within 600 m"), (-1, "")]
 
 
-def test_dedupe_keeps_best_station_per_tract():
-    tracts = gpd.GeoDataFrame({"geoid": ["1", "2"]}, geometry=[shapely.box(0, 0, 0.1, 0.1), shapely.box(0.1, 0, 0.2, 0.1)], crs="EPSG:4326")
+def test_keeps_best_station_per_tract():
     stations = frame([(0, "A", 0.02, 0.05, 10), (1, "B", 0.08, 0.05, 20), (2, "C", 0.15, 0.05, 1), (3, "D", 5, 5, 1)])
-    table = dedupe.dedupe(stations, tracts).set_index("station_id")
-    assert table.merged_into.tolist() == [1, -1, -1, -1]
-    assert table.merge_reason.tolist() == ["same tract", "", "", "in no tract"]
+    assert merges(stations, strips(0, 0.1, 0.2)) == [(1, "same tract"), (-1, ""), (-1, ""), (-1, "in no tract")]
 
 
 def test_rail_beats_busier_bus():
     stations = pd.concat([frame([(0, "A", 0.0, 0, 10)]), frame([(1, "B", 0.001, 0, 5000)], "bus")], ignore_index=True)
-    assert dedupe.merge_close(stations).tolist() == [-1, 0]
+    assert merges(stations, strips(-0.01, 0.01)) == [(-1, ""), (0, "same tract")]
