@@ -34,7 +34,7 @@ def merged_into(stations):
     return np.where(into >= 0, stations.station_id.values[into], -1), reason
 
 
-def dedupe(stations, tracts):
+def neighborhood_stations(stations, tracts):
     """Each station's tract, and the station it was merged into and why."""
     points = gpd.GeoDataFrame(stations, geometry=gpd.points_from_xy(stations.lon, stations.lat), crs="EPSG:4326")
     inside = gpd.sjoin(points, tracts[["geoid", "geometry"]], predicate="within").drop_duplicates("station_id").reset_index(drop=True)
@@ -48,4 +48,4 @@ def dedupe(stations, tracts):
 
 def build(data_dir, tracts):
     stations = pd.read_csv(os.path.join(data_dir, "stations.csv"), dtype={"wikidata": str})
-    dedupe(stations, tracts).to_csv(os.path.join(data_dir, "station_tracts.csv"), index=False, lineterminator="\n")
+    neighborhood_stations(stations, tracts).to_csv(os.path.join(data_dir, "neighborhood_stations.csv"), index=False, lineterminator="\n")

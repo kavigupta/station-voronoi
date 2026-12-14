@@ -2,7 +2,7 @@ import geopandas as gpd
 import pandas as pd
 import shapely
 
-from station_voronoi import dedupe
+from station_voronoi import neighborhood_stations
 
 
 def frame(rows, mode="rail"):
@@ -16,7 +16,7 @@ def strips(*edges):
 
 
 def merges(stations, tracts):
-    table = dedupe.dedupe(stations, tracts).set_index("station_id")
+    table = neighborhood_stations.neighborhood_stations(stations, tracts).set_index("station_id")
     return list(zip(table.merged_into, table.merge_reason, strict=True))
 
 
