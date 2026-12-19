@@ -114,4 +114,4 @@ Covers the US and Puerto Rico.
   - distance is to the tract's closest point
   - ties go to the higher-ranked station in `neighborhood-stations`
 - A tract that would be cut off from its station's shape goes to its next choice
-- Columns: `geoid`, `station_id`, `name`
+- Columns: `geoid`, `station_id`, `name` (the station's neighborhood name)

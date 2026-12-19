@@ -105,7 +105,7 @@ def build(data_dir, tracts, edges):
         {
             "geoid": tracts.geoid.values,
             "station_id": kept.station_id.values[np.maximum(shape, 0)],
-            "name": kept.name.values[np.maximum(shape, 0)],
+            "name": kept.neighborhood.values[np.maximum(shape, 0)],
         }
     )
     out[shape >= 0].to_csv(os.path.join(data_dir, "tract_stations.csv"), index=False, lineterminator="\n")
