@@ -1,0 +1,51 @@
+import os
+
+import geopandas as gpd
+import numpy as np
+import pandas as pd
+from scipy.spatial import cKDTree
+
+from station_voronoi.spatial import unit_xyz
+
+MERGE_METERS = 600
+FIELDS = ["station_id", "name", "geoid", "merged_into", "merge_reason"]
+
+
+def ranking(stations):
+    """Stations sorted most important first: rail before bus, then more boardings."""
+    return stations.assign(rail=stations["mode"] == "rail").sort_values(["rail", "boardings", "station_id"], ascending=[False, False, True])
+
+
+def merged_into(stations):
+    """The station each one is merged into and why: going down the ranking, a station is kept unless one already kept is in its
+    tract or, failing that, within MERGE_METERS, in which case it's merged into the closest."""
+    xyz = unit_xyz(stations.lon.values, stations.lat.values)
+    tree = cKDTree(xyz)
+    into, reason = np.full(len(stations), -1), np.full(len(stations), "", dtype=object)
+    kept, kept_in = np.zeros(len(stations), bool), {}
+    for i in ranking(stations.reset_index(drop=True)).index:
+        near = [j for j in tree.query_ball_point(xyz[i], MERGE_METERS) if kept[j]]
+        if stations.geoid.iat[i] in kept_in:
+            into[i], reason[i] = kept_in[stations.geoid.iat[i]], "same tract"
+        elif near:
+            into[i], reason[i] = min(near, key=lambda j: np.linalg.norm(xyz[i] - xyz[j])), f"within {MERGE_METERS} m"
+        else:
+            kept[i], kept_in[stations.geoid.iat[i]] = True, i
+    return np.where(into >= 0, stations.station_id.values[into], -1), reason
+
+
+def neighborhood_stations(stations, tracts):
+    """Each station's tract, and the station it was merged into and why."""
+    points = gpd.GeoDataFrame(stations, geometry=gpd.points_from_xy(stations.lon, stations.lat), crs="EPSG:4326")
+    inside = gpd.sjoin(points, tracts[["geoid", "geometry"]], predicate="within").drop_duplicates("station_id").reset_index(drop=True)
+    into, reason = merged_into(inside)
+    table = inside[["station_id", "name", "geoid"]].assign(merged_into=into, merge_reason=reason)
+    outside = stations[~stations.station_id.isin(inside.station_id)][["station_id", "name"]].assign(
+        geoid="", merged_into=-1, merge_reason="in no tract"
+    )
+    return pd.concat([table, outside]).sort_values("station_id")[FIELDS]
+
+
+def build(data_dir, tracts):
+    stations = pd.read_csv(os.path.join(data_dir, "stations.csv"), dtype={"wikidata": str})
+    neighborhood_stations(stations, tracts).to_csv(os.path.join(data_dir, "neighborhood_stations.csv"), index=False, lineterminator="\n")

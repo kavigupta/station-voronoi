@@ -1,6 +1,6 @@
 import argparse
 
-from station_voronoi import importance, osm, routes, stations, wikipedia
+from station_voronoi import importance, neighborhood_stations, osm, routes, stations, tracts, wikipedia
 
 
 def main():
@@ -13,6 +13,7 @@ def main():
     commands.add_parser("fetch-wikipedia", help="fetch English Wikipedia views and infobox boardings of stations with a Wikidata item")
     commands.add_parser("importance", help="count the lines at each stop and estimate missing boardings")
     commands.add_parser("stations", help="group stops of one station into one row")
+    commands.add_parser("neighborhood-stations", help="pick the stations that get their own neighborhood")
     args = parser.parse_args()
     if args.command == "fetch-stops":
         osm.fetch(args.data, args.cache)
@@ -24,6 +25,8 @@ def main():
         importance.build(args.data)
     elif args.command == "stations":
         stations.build(args.data)
+    elif args.command == "neighborhood-stations":
+        neighborhood_stations.build(args.data, tracts.load(args.cache)[0])
 
 
 if __name__ == "__main__":
