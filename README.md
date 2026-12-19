@@ -92,13 +92,15 @@ Covers the US and Puerto Rico.
 
 `neighborhood_stations.csv`: one row per station, saying whether it gets its own neighborhood.
 
-- Left out: stations named after a street, e.g. `Buckeye/Central Ave`, `Canal Street`
+- Neighborhood name: the station's name without the parts between dashes that are streets, e.g. `Union Square` for `14th Street–Union Square`
+- Left out: stations whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`
 - Ranking: rail before bus, then more boardings
 - Merging: going down the ranking, keep each other station unless a kept station is
   - in its tract: merge into that station
   - otherwise within 600 m: merge into the closest such station
 - Columns:
   - `station_id`, `name`
+  - `neighborhood`: neighborhood name, blank for `street name` and `in no tract`
   - `geoid`: 2020 census tract, blank if outside every tract
   - `merged_into`: winning `station_id`, or -1
   - `merge_reason`: `same tract`, `within 600 m`, `street name`, `in no tract`, or blank if kept
