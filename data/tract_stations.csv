@@ -18,7 +18,7 @@ geoid,station_id,name
 02090000500,6021,Fairbanks
 02122000300,6000,Grandview
 02122001300,5999,Seward
-02130000300,5994,Creek Street
+02130000300,5995,Cape Fox Hill
 02170000101,6014,Canyon
 02170000102,6009,Talkeetna
 02170000900,6008,Wasilla
@@ -29,80 +29,22 @@ geoid,station_id,name
 04005001201,1314,Flagstaff
 04005001700,1349,Williams
 04005002301,1427,Grand Canyon
-04013092709,868,North 83rd Avenue and West Olive Avenue
-04013104205,872,Metro Parkway
-04013104402,870,25th Ave/Dunlap
-04013105501,870,25th Ave/Dunlap
-04013105502,869,19th Ave/Dunlap
-04013105503,866,Northern/19th Ave
-04013106002,866,Northern/19th Ave
-04013106003,864,Glendale/19th Avenue
-04013106100,866,Northern/19th Ave
-04013106701,864,Glendale/19th Avenue
-04013106703,863,Montebello/19th Ave
-04013106802,864,Glendale/19th Avenue
-04013107300,863,Montebello/19th Ave
-04013107402,860,19th Ave/Camelback
-04013107403,860,19th Ave/Camelback
-04013107404,863,Montebello/19th Ave
-04013107500,858,Central Ave/Camelback
-04013108802,858,Central Ave/Camelback
-04013108902,860,19th Ave/Camelback
-04013109002,860,19th Ave/Camelback
-04013110501,854,Osborn/Central Avenue
-04013110502,854,Osborn/Central Avenue
-04013111203,834,50th St/Washington
-04013111800,852,Encanto/Central Ave
-04013113000,850,McDowell/Central Ave
-04013113100,835,Downtown Phoenix Hub/Jefferson Street
-04013113201,843,12th St/Washington
-04013113202,843,12th St/Washington
-04013113800,834,50th St/Washington
-04013114000,843,12th St/Washington
-04013114100,835,Downtown Phoenix Hub/Jefferson Street
-04013114200,827,Buckeye/Central Ave
-04013114900,827,Buckeye/Central Ave
-04013115400,806,Pioneer/Central Ave
-04013115801,788,Roeser/Central Ave
-04013115802,789,Broadway/Central Ave
-04013116500,786,Baseline/Central Avenue
-04013116736,786,Baseline/Central Avenue
-04013117100,855,Indian School/Central Ave
+04013113800,823,East Economy Parking
 04013117200,821,Rental Car Center
-04013318700,814,Veterans Way/College Ave
-04013319001,809,University Dr/Rural Rd
-04013319002,790,College Ave / Apache Blvd
-04013319101,794,Rural Rd / Apache Blvd
-04013319103,795,Dorsey/Apache Blvd
-04013319104,794,Rural Rd / Apache Blvd
-04013319201,796,Smith-Martin/Apache Blvd
-04013319202,792,McClintock/Apache Blvd
-04013319300,797,Price-101 Fwy/Apache Blvd
+04013318700,818,Marina Heights / Rio Salado Pkwy
+04013319101,791,Dorsey / Apache Bvd
+04013319103,791,Dorsey / Apache Bvd
+04013319104,791,Dorsey / Apache Bvd
 04013320100,828,Center Pkwy/Washington
-04013421302,799,Alma School/Main St
-04013421303,798,Sycamore/Main St
-04013421304,798,Sycamore/Main St
-04013421400,801,Center/Main St
-04013421501,800,Mesa Dr/Main St
-04013421502,800,Mesa Dr/Main St
-04013421601,803,Stapley Dr/Main St
-04013421602,804,Gilbert Road/Main Street
-04013421701,804,Gilbert Road/Main Street
-04013421702,804,Gilbert Road/Main Street
 04013610302,998,Daisy Mountian Railroad
 04013614300,891,Waylost
 04013810600,784,Desert Breeze Rail Station
 04015953602,1312,Kingman
 04017960400,1268,Winslow
 04017963300,1221,Novo Biopower
-04019000100,486,Broadway Boulevard & Stone Avenue
-04019000200,482,Cushing Street & Frontage Road
-04019000300,497,4th Avenue & 5th Street
-04019000401,497,4th Avenue & 5th Street
-04019000402,495,4th Avenue & 9th Street
-04019000501,499,University Boulevard & Tyndall Avenue
-04019000502,501,2nd Street & Highland Avenue
-04019005400,482,Cushing Street & Frontage Road
+04019000100,494,Tucson
+04019000402,494,Tucson
+04019000501,494,Tucson
 04021001707,760,Maricopa
 04027000100,556,Yuma
 05019953800,1154,Arkadelphia
@@ -114,9 +56,7 @@ geoid,station_id,name
 05091020400,808,Texarkana
 05093010100,1420,Blytheville Greyhound Bus Station
 05093010801,1421,Leachville Station
-05119002500,1247,120 Main Street
-05119004400,1236,3rd Street & River Market Avenue
-05119980400,1234,World Avenue & 3rd Street
+05119004400,1246,Little Rock
 05131001101,1365,Creekmore Express
 06001400200,1940,Rockridge
 06001400300,1940,Rockridge
@@ -132,13 +72,13 @@ geoid,station_id,name
 06001401800,1922,West Oakland
 06001402200,1922,West Oakland
 06001402500,1922,West Oakland
-06001402600,1918,Oakland City Center - 12th Street
+06001402600,1935,Uptown Transit Center
 06001402700,1935,Uptown Transit Center
 06001402801,1935,Uptown Transit Center
-06001402802,1918,Oakland City Center - 12th Street
+06001402802,1935,Uptown Transit Center
 06001402900,1935,Uptown Transit Center
-06001403000,1918,Oakland City Center - 12th Street
-06001403100,1918,Oakland City Center - 12th Street
+06001403000,1898,Lake Merritt
+06001403100,1935,Uptown Transit Center
 06001403301,1898,Lake Merritt
 06001403302,1898,Lake Merritt
 06001403401,1898,Lake Merritt
@@ -218,7 +158,6 @@ geoid,station_id,name
 06001450607,1647,Pleasanton
 06001450609,1660,West Dublin/Pleasanton
 06001450743,1661,Dublin/Pleasanton
-06001451104,1659,Vasco Road
 06001451601,1655,Livermore
 06001983200,1898,Lake Merritt
 06007001000,2533,Chico
@@ -246,8 +185,6 @@ geoid,station_id,name
 06013355201,1971,Pittsburg/Bay Point
 06013355202,1966,North Concord/Martinez
 06013359203,1968,Hercules Transit Center
-06013364002,1962,Richmond Parkway Transit Center
-06013365003,1962,Richmond Parkway Transit Center
 06013374000,1953,Richmond
 06013375000,1953,Richmond
 06013376000,1953,Richmond
@@ -326,14 +263,10 @@ geoid,station_id,name
 06037132900,1176,Reseda
 06037133101,1180,Tampa
 06037133102,1176,Reseda
-06037134001,1189,Sherman Way
-06037134002,1189,Sherman Way
 06037134201,1193,Roscoe
 06037134305,1193,Roscoe
 06037134306,1193,Roscoe
-06037134520,1189,Sherman Way
-06037134521,1189,Sherman Way
-06037134522,1189,Sherman Way
+06037134520,1185,Canoga station
 06037134901,1180,Tampa
 06037134904,1184,De Soto
 06037134905,1184,De Soto
@@ -446,7 +379,7 @@ geoid,station_id,name
 06037207101,1103,Civic Center/Grand Park
 06037207102,1121,Chinatown
 06037207103,1121,Chinatown
-06037207303,1097,7th Street/Metro Center
+06037207303,1099,Pershing Square
 06037207304,1099,Pershing Square
 06037207305,1099,Pershing Square
 06037207306,1099,Pershing Square
@@ -455,8 +388,8 @@ geoid,station_id,name
 06037207400,1103,Civic Center/Grand Park
 06037207501,1103,Civic Center/Grand Park
 06037207502,1099,Pershing Square
-06037207711,1097,7th Street/Metro Center
-06037207712,1097,7th Street/Metro Center
+06037207711,1093,Pico
+06037207712,1099,Pershing Square
 06037207901,1093,Pico
 06037207902,1093,Pico
 06037208001,1103,Civic Center/Grand Park
@@ -471,13 +404,13 @@ geoid,station_id,name
 06037208902,1109,Westlake/MacArthur Park
 06037208903,1109,Westlake/MacArthur Park
 06037208904,1109,Westlake/MacArthur Park
-06037209103,1097,7th Street/Metro Center
+06037209103,1109,Westlake/MacArthur Park
 06037209104,1109,Westlake/MacArthur Park
 06037209105,1109,Westlake/MacArthur Park
 06037209106,1109,Westlake/MacArthur Park
-06037209201,1097,7th Street/Metro Center
-06037209202,1097,7th Street/Metro Center
-06037209300,1097,7th Street/Metro Center
+06037209201,1099,Pershing Square
+06037209202,1099,Pershing Square
+06037209300,1109,Westlake/MacArthur Park
 06037209401,1109,Westlake/MacArthur Park
 06037209402,1109,Westlake/MacArthur Park
 06037209403,1109,Westlake/MacArthur Park
@@ -566,11 +499,10 @@ geoid,station_id,name
 06037224600,1073,Jefferson/USC
 06037224701,1073,Jefferson/USC
 06037224702,1073,Jefferson/USC
-06037226001,1078,San Pedro Street
-06037226002,1078,San Pedro Street
-06037226410,1078,San Pedro Street
-06037226420,1078,San Pedro Street
-06037226702,1078,San Pedro Street
+06037226001,1071,Washington
+06037226410,1084,Grand/LATTC
+06037227010,1071,Washington
+06037227020,1071,Washington
 06037228100,1060,Vernon
 06037228220,1060,Vernon
 06037228710,1060,Vernon
@@ -626,14 +558,8 @@ geoid,station_id,name
 06037241202,1027,Harbor Freeway
 06037241300,1027,Harbor Freeway
 06037241400,1027,Harbor Freeway
-06037242000,1032,103rd Street/Watts Towers
-06037242100,1032,103rd Street/Watts Towers
-06037242201,1032,103rd Street/Watts Towers
-06037242202,1032,103rd Street/Watts Towers
-06037242300,1032,103rd Street/Watts Towers
-06037242700,1032,103rd Street/Watts Towers
-06037243001,1032,103rd Street/Watts Towers
-06037243002,1032,103rd Street/Watts Towers
+06037242201,1045,Firestone
+06037242700,1025,Willowbrook/Rosa Parks
 06037243100,1025,Willowbrook/Rosa Parks
 06037262302,1129,Upper Tram Station
 06037267201,1089,Expo/Sepulveda
@@ -772,36 +698,16 @@ geoid,station_id,name
 06037543305,994,Del Amo
 06037544001,994,Del Amo
 06037550301,1017,Norwalk
-06037551203,1015,Lakewood Boulevard
-06037551700,1015,Lakewood Boulevard
-06037551801,1015,Lakewood Boulevard
 06037551900,1017,Norwalk
 06037552001,1017,Norwalk
 06037552301,1019,Norwalk/Santa Fe Springs
 06037552302,1019,Norwalk/Santa Fe Springs
-06037553300,1015,Lakewood Boulevard
-06037553400,1015,Lakewood Boulevard
 06037571701,994,Del Amo
 06037572201,989,Wardlow
-06037572202,978,Willow Street
-06037573002,975,Pacific Coast Highway
-06037573004,975,Pacific Coast Highway
-06037573101,978,Willow Street
-06037573201,978,Willow Street
-06037573202,975,Pacific Coast Highway
-06037575300,975,Pacific Coast Highway
-06037575401,975,Pacific Coast Highway
-06037575402,975,Pacific Coast Highway
-06037575802,971,Anaheim Street
-06037575803,971,Anaheim Street
 06037575901,958,Downtown Long Beach
 06037575902,958,Downtown Long Beach
 06037576001,958,Downtown Long Beach
-06037576200,967,5th Street
-06037576301,971,Anaheim Street
-06037576302,971,Anaheim Street
-06037576401,971,Anaheim Street
-06037576501,967,5th Street
+06037576200,958,Downtown Long Beach
 06037577900,989,Wardlow
 06037600303,1026,Vermont/Athens
 06037600304,1026,Vermont/Athens
@@ -835,13 +741,6 @@ geoid,station_id,name
 06037650300,999,Redondo Beach Transit Center
 06037700802,1122,Wilshire/La Cienega
 06037700901,1122,Wilshire/La Cienega
-06037701501,1074,17th Street/SMC
-06037701502,1074,17th Street/SMC
-06037701602,1080,26th Street/Bergamot
-06037701701,1080,26th Street/Bergamot
-06037701702,1074,17th Street/SMC
-06037701801,1080,26th Street/Bergamot
-06037701802,1074,17th Street/SMC
 06037701902,1066,Downtown Santa Monica
 06037702002,1066,Downtown Santa Monica
 06037702400,1079,Culver City
@@ -938,19 +837,11 @@ geoid,station_id,name
 06067000600,2081,Alkali Flat/La Valentina
 06067000700,2080,Sacramento Valley Station
 06067000800,2066,Archives Plaza
-06067001102,2064,16th Street
+06067001102,2081,Alkali Flat/La Valentina
 06067001103,2066,Archives Plaza
-06067001201,2064,16th Street
-06067001202,2064,16th Street
-06067001300,2061,29th Street
-06067001400,2061,29th Street
-06067001500,2057,39th Street
-06067001601,2049,University/65th Street
-06067001602,2054,48th Street
-06067001701,2049,University/65th Street
-06067001702,2054,48th Street
-06067001800,2057,39th Street
-06067001900,2061,29th Street
+06067001201,2066,Archives Plaza
+06067001202,2066,Archives Plaza
+06067001900,2056,Broadway
 06067002000,2056,Broadway
 06067002300,2056,Broadway
 06067002400,2042,City College
@@ -966,7 +857,6 @@ geoid,station_id,name
 06067004906,2026,Meadowview
 06067004907,2026,Meadowview
 06067004908,2026,Meadowview
-06067005201,2049,University/65th Street
 06067005204,2045,College Greens
 06067005205,2046,Power Inn
 06067005301,2080,Sacramento Valley Station
@@ -978,8 +868,6 @@ geoid,station_id,name
 06067007413,2128,Watt/I-80
 06067008404,2153,Historic Folsom
 06067008504,2126,Iron Point
-06067008505,2150,Oak Avenue Whistlestop
-06067008506,2150,Oak Avenue Whistlestop
 06067008507,2127,Hampton
 06067008513,2127,Hampton
 06067008706,2092,Sunrise
@@ -998,10 +886,7 @@ geoid,station_id,name
 06067009110,2050,Watt/Manlove
 06067009601,2023,Morrison Creek
 06067009608,2017,Cosumnes River College
-06067009610,2019,Center Parkway
 06067009618,2021,Franklin
-06067009633,2019,Center Parkway
-06067009641,2019,Center Parkway
 06071000201,1139,Montclair
 06071000821,1139,Montclair
 06071000903,1140,Upland
@@ -1029,10 +914,8 @@ geoid,station_id,name
 06071010700,1255,"Needles, CA (NDL)"
 06071012700,1091,East Ontario
 06073000700,563,Balboa Park Miniature Railroad Station
-06073001700,576,Boulevard Transit Plaza
-06073001801,576,Boulevard Transit Plaza
-06073002100,576,Boulevard Transit Plaza
-06073002201,576,Boulevard Transit Plaza
+06073002100,572,City Heights Transit Plaza
+06073002201,572,City Heights Transit Plaza
 06073002202,572,City Heights Transit Plaza
 06073002401,572,City Heights Transit Plaza
 06073002402,572,City Heights Transit Plaza
@@ -1041,11 +924,6 @@ geoid,station_id,name
 06073002804,594,SDSU Transit Center
 06073002904,599,UC San Diego Health East
 06073002905,599,UC San Diego Health East
-06073003004,543,Encanto/62nd Street
-06073003112,543,Encanto/62nd Street
-06073003301,540,47th Street
-06073003304,540,47th Street
-06073003404,542,Euclid Avenue
 06073003501,537,32nd/Commercial
 06073003601,530,Pacific Fleet
 06073003800,530,Pacific Fleet
@@ -1080,62 +958,33 @@ geoid,station_id,name
 06073006100,562,Middletown
 06073006500,575,Old Town Transit Center
 06073006600,575,Old Town Transit Center
-06073007800,662,Balboa Avenue Transit Center
 06073008305,701,VA Medical Center
 06073008339,722,Sorrento Valley
 06073008343,695,UTC Transit Center
-06073008361,692,Nobel Drive
-06073008362,692,Nobel Drive
+06073008361,701,VA Medical Center
 06073008363,695,UTC Transit Center
-06073008364,692,Nobel Drive
 06073008376,695,UTC Transit Center
-06073008377,692,Nobel Drive
+06073008377,701,VA Medical Center
 06073008378,695,UTC Transit Center
 06073008379,695,UTC Transit Center
 06073008901,586,Fashion Valley
 06073008902,586,Fashion Valley
-06073009101,662,Balboa Avenue Transit Center
-06073009103,630,Clairemont Drive
 06073009107,584,Morena/Linda Vista
-06073009108,590,Tecolote Road
-06073009307,600,Fenton Parkway
+06073009108,584,Morena/Linda Vista
+06073009307,605,Stadium
 06073009308,591,Hazard Center
 06073009603,604,Mission San Diego
 06073009604,602,Union Grantville
-06073010005,516,Beyer Boulevard
-06073010010,518,Iris Avenue
-06073010012,516,Beyer Boulevard
-06073010013,516,Beyer Boulevard
 06073010015,513,San Ysidro Transit Center
-06073010106,518,Iris Avenue
-06073010107,519,Palm Avenue
-06073010111,518,Iris Avenue
-06073011801,527,8th Street
-06073012402,522,E Street
-06073012501,521,H Street
-06073012502,522,E Street
-06073012700,521,H Street
-06073013103,520,Palomar Street
-06073013205,520,Palomar Street
 06073014001,568,Lemon Grove Depot
-06073014101,558,Massachusetts Avenue
-06073014102,558,Massachusetts Avenue
-06073014200,558,Massachusetts Avenue
 06073014300,568,Lemon Grove Depot
 06073014400,568,Lemon Grove Depot
-06073014601,585,La Mesa Boulevard
-06073014602,578,Spring Street
-06073014701,593,70th Street
-06073014805,593,70th Street
-06073014806,593,70th Street
-06073014901,578,Spring Street
-06073014902,585,La Mesa Boulevard
 06073015001,608,Grossmont
 06073015002,608,Grossmont
 06073015901,635,El Cajon
 06073015902,635,El Cajon
 06073016000,635,El Cajon
-06073016202,653,Arnele Avenue
+06073016202,677,Gillespie Field
 06073016614,679,Santee Town Center
 06073016615,679,Santee Town Center
 06073016617,679,Santee Town Center
@@ -1146,25 +995,17 @@ geoid,station_id,name
 06073017813,763,Carlsbad Poinsettia
 06073017901,769,Carlsbad Village
 06073018000,769,Carlsbad Village
-06073018101,771,Coast Highway
-06073018201,771,Coast Highway
+06073018201,774,Oceanside
 06073018202,774,Oceanside
 06073018302,774,Oceanside
 06073018400,774,Oceanside
-06073018504,776,Crouch Street
-06073018509,776,Crouch Street
+06073018504,777,El Camino Real
 06073018515,778,Rancho Del Oro
-06073018516,780,College Boulevard
 06073019303,783,Guajome AGSEM Ticket Office
-06073019305,782,Melrose Drive
-06073019403,782,Melrose Drive
-06073019404,782,Melrose Drive
 06073019501,779,Vista Transit Center
 06073019502,779,Vista Transit Center
 06073019503,779,Vista Transit Center
 06073019702,773,Civic Center–Vista
-06073019902,770,Buena Creek Road
-06073019903,770,Buena Creek Road
 06073020021,768,Palomar College
 06073020023,767,San Marcos Civic Center
 06073020025,765,Nordahl
@@ -1173,121 +1014,89 @@ geoid,station_id,name
 06073020311,765,Nordahl
 06073020313,764,Escondido Transit Center
 06073020500,764,Escondido Transit Center
-06073021900,527,8th Street
-06075010101,1928,Jones Street & Beach Street
-06075010102,1928,Jones Street & Beach Street
-06075010201,1913,Hyde Street & Lombard Street
-06075010202,1913,Hyde Street & Lombard Street
-06075010300,1904,Mason Street & Green Street
-06075010401,1904,Mason Street & Green Street
+06075010101,1933,Pier 39
+06075010102,1933,Pier 39
+06075010202,1933,Pier 39
+06075010300,1886,Chinatown-Rose Pak
+06075010401,1933,Pier 39
 06075010402,1905,The Embarcadero & Broadway
 06075010500,1905,The Embarcadero & Broadway
-06075010600,1904,Mason Street & Green Street
-06075010701,1904,Mason Street & Green Street
-06075010702,1904,Mason Street & Green Street
-06075010800,1904,Mason Street & Green Street
-06075010901,1896,Hyde Street & Broadway
-06075010902,1896,Hyde Street & Broadway
-06075011001,1849,California Street & Van Ness Avenue
-06075011002,1896,Hyde Street & Broadway
-06075011101,1849,California Street & Van Ness Avenue
-06075011102,1849,California Street & Van Ness Avenue
-06075011200,1857,California Street & Jones Street
+06075010600,1886,Chinatown-Rose Pak
+06075010701,1886,Chinatown-Rose Pak
+06075010702,1886,Chinatown-Rose Pak
+06075010800,1886,Chinatown-Rose Pak
+06075010901,1886,Chinatown-Rose Pak
+06075011001,1886,Chinatown-Rose Pak
+06075011002,1886,Chinatown-Rose Pak
+06075011101,1886,Chinatown-Rose Pak
+06075011102,1886,Chinatown-Rose Pak
+06075011200,1886,Chinatown-Rose Pak
 06075011300,1886,Chinatown-Rose Pak
 06075011700,1865,Embarcadero
 06075011800,1886,Chinatown-Rose Pak
-06075011901,1857,California Street & Jones Street
-06075011902,1857,California Street & Jones Street
-06075012001,1849,California Street & Van Ness Avenue
-06075012002,1849,California Street & Van Ness Avenue
-06075012100,1857,California Street & Jones Street
-06075012202,1849,California Street & Van Ness Avenue
-06075012203,1849,California Street & Van Ness Avenue
-06075012204,1849,California Street & Van Ness Avenue
-06075012301,1830,Powell Street
-06075012302,1830,Powell Street
-06075012403,1816,Market Street & 8th Street
-06075012404,1816,Market Street & 8th Street
-06075012405,1816,Market Street & 8th Street
-06075012406,1816,Market Street & 8th Street
-06075012502,1830,Powell Street
-06075012503,1830,Powell Street
-06075012504,1816,Market Street & 8th Street
-06075012901,1913,Hyde Street & Lombard Street
-06075012902,1913,Hyde Street & Lombard Street
-06075013001,1896,Hyde Street & Broadway
-06075013101,1849,California Street & Van Ness Avenue
-06075013102,1849,California Street & Van Ness Avenue
-06075013500,1849,California Street & Van Ness Avenue
-06075015100,1849,California Street & Van Ness Avenue
-06075015201,1849,California Street & Van Ness Avenue
-06075015202,1849,California Street & Van Ness Avenue
-06075015900,1849,California Street & Van Ness Avenue
-06075016000,1816,Market Street & 8th Street
-06075016101,1805,Market Street & Gough Street
-06075016102,1805,Market Street & Gough Street
-06075016200,1805,Market Street & Gough Street
-06075016300,1805,Market Street & Gough Street
+06075011901,1886,Chinatown-Rose Pak
+06075011902,1886,Chinatown-Rose Pak
+06075012001,1886,Chinatown-Rose Pak
+06075012002,1820,Civic Center
+06075012100,1886,Chinatown-Rose Pak
+06075012202,1820,Civic Center
+06075012203,1820,Civic Center
+06075012204,1820,Civic Center
+06075012301,1820,Civic Center
+06075012302,1820,Civic Center
+06075012403,1820,Civic Center
+06075012404,1820,Civic Center
+06075012405,1820,Civic Center
+06075012406,1820,Civic Center
+06075012502,1820,Civic Center
+06075012503,1820,Civic Center
+06075012504,1820,Civic Center
+06075016000,1808,Van Ness
+06075016102,1808,Van Ness
+06075016200,1808,Van Ness
+06075016300,1808,Van Ness
 06075016400,1795,Church
-06075016601,1792,Carl Street & Cole Street
-06075016602,1792,Carl Street & Cole Street
+06075016602,1786,UCSF Parnassus
 06075016700,1795,Church
 06075016801,1795,Church
-06075016802,1805,Market Street & Gough Street
+06075016802,1808,Van Ness
 06075016900,1795,Church
 06075017000,1778,Castro
-06075017101,1792,Carl Street & Cole Street
-06075017102,1792,Carl Street & Cole Street
-06075017602,1830,Powell Street
-06075017603,1816,Market Street & 8th Street
-06075017604,1816,Market Street & 8th Street
-06075017700,1790,16th Street Mission
-06075017801,1830,Powell Street
-06075017803,1816,Market Street & 8th Street
-06075017804,1816,Market Street & 8th Street
-06075018000,1813,San Francisco 4th & King Street
-06075020101,1805,Market Street & Gough Street
-06075020102,1790,16th Street Mission
-06075020201,1790,16th Street Mission
-06075020202,1805,Market Street & Gough Street
+06075017101,1778,Castro
+06075017102,1786,UCSF Parnassus
+06075017602,1824,Yerba Buena/Moscone
+06075017603,1808,Van Ness
+06075017604,1820,Civic Center
+06075017700,1808,Van Ness
+06075017801,1824,Yerba Buena/Moscone
+06075017803,1808,Van Ness
+06075017804,1824,Yerba Buena/Moscone
+06075018000,1810,Caltrain
+06075020101,1808,Van Ness
+06075020102,1795,Church
+06075020201,1795,Church
+06075020202,1795,Church
 06075020300,1795,Church
 06075020401,1778,Castro
 06075020500,1778,Castro
-06075020601,1756,Right of Way & 20th Street
-06075020602,1756,Right of Way & 20th Street
-06075020701,1756,Right of Way & 20th Street
-06075020702,1756,Right of Way & 20th Street
-06075020801,1747,24th Street Mission
-06075020802,1790,16th Street Mission
-06075020900,1747,24th Street Mission
-06075021000,1747,24th Street Mission
-06075021100,1746,Church Street & 24th Street
-06075021200,1746,Church Street & 24th Street
-06075021300,1746,Church Street & 24th Street
-06075021400,1746,Church Street & 24th Street
-06075021500,1730,Church Street & 30th Street
-06075021600,1730,Church Street & 30th Street
+06075020601,1778,Castro
+06075020602,1778,Castro
+06075020702,1795,Church
+06075020802,1795,Church
+06075021100,1778,Castro
+06075021200,1778,Castro
 06075021700,1708,Glen Park
-06075021800,1730,Church Street & 30th Street
-06075022600,1754,22nd Street
-06075022702,1754,22nd Street
-06075022704,1754,22nd Street
-06075022801,1790,16th Street Mission
-06075022803,1747,24th Street Mission
-06075022901,1747,24th Street Mission
-06075022902,1747,24th Street Mission
-06075022903,1747,24th Street Mission
+06075021800,1708,Glen Park
+06075022600,1797,UCSF/Chase Center
+06075022702,1797,UCSF/Chase Center
 06075023001,1702,Williams
 06075023003,1702,Williams
 06075023102,1719,Hudson/Innes
 06075023200,1702,Williams
 06075023300,1702,Williams
 06075023400,1686,Gilman/Paul
-06075025200,1747,24th Street Mission
-06075025300,1730,Church Street & 30th Street
-06075025401,1730,Church Street & 30th Street
 06075025403,1708,Glen Park
-06075025501,1696,San Jose Avenue & Santa Ynez Avenue
+06075025501,1683,Balboa Park
 06075025502,1708,Glen Park
 06075025600,1708,Glen Park
 06075025702,1702,Williams
@@ -1304,62 +1113,41 @@ geoid,station_id,name
 06075026404,1664,Sunnydale
 06075030101,1786,UCSF Parnassus
 06075030102,1786,UCSF Parnassus
-06075030201,1772,Judah Street & 16th Avenue
-06075030202,1779,9th Avenue & Irving Street
-06075030301,1772,Judah Street & 16th Avenue
+06075030202,1786,UCSF Parnassus
 06075030400,1743,Forest Hill
 06075030500,1743,Forest Hill
 06075030600,1743,Forest Hill
 06075030800,1720,West Portal
-06075030900,1697,Ocean Avenue & Fairfield Way
-06075031000,1689,Ocean Avenue & Lee Avenue
+06075030900,1685,S.F. State
 06075031100,1708,Glen Park
-06075031201,1689,Ocean Avenue & Lee Avenue
-06075031202,1677,San Jose Avenue & Lakeview Avenue
-06075031301,1679,19th Avenue & Junipero Serra Boulevard
-06075031302,1679,19th Avenue & Junipero Serra Boulevard
-06075031401,1667,Broad Street & Orizaba Avenue
-06075031402,1677,San Jose Avenue & Lakeview Avenue
-06075032601,1766,Judah Street & 28th Avenue
-06075032602,1766,Judah Street & 28th Avenue
-06075032700,1766,Judah Street & 28th Avenue
-06075032801,1737,Taraval Street & 22nd Avenue
-06075032802,1737,Taraval Street & 22nd Avenue
-06075032901,1731,Taraval Street & 32nd Avenue
-06075032902,1766,Judah Street & 28th Avenue
-06075033001,1731,Taraval Street & 32nd Avenue
-06075033002,1737,Taraval Street & 22nd Avenue
-06075033203,1679,19th Avenue & Junipero Serra Boulevard
-06075033204,1679,19th Avenue & Junipero Serra Boulevard
-06075035101,1762,Judah Street & 40th Avenue
-06075035102,1762,Judah Street & 40th Avenue
-06075035201,1758,Judah Street & La Playa Street
-06075035202,1758,Judah Street & La Playa Street
-06075035300,1726,Taraval Street & 42nd Avenue
-06075035400,1712,Wawona Street & 46th Avenue
+06075031201,1683,Balboa Park
+06075031202,1683,Balboa Park
+06075031301,1685,S.F. State
+06075031302,1662,Daly City
+06075031402,1683,Balboa Park
+06075033201,1685,S.F. State
+06075033203,1685,S.F. State
+06075033204,1685,S.F. State
 06075060701,1797,UCSF/Chase Center
 06075060702,1797,UCSF/Chase Center
-06075060703,1813,San Francisco 4th & King Street
+06075060703,1810,Caltrain
 06075061000,1664,Sunnydale
 06075061101,1886,Chinatown-Rose Pak
 06075061102,1886,Chinatown-Rose Pak
 06075061200,1719,Hudson/Innes
-06075061401,1754,22nd Street
-06075061402,1754,22nd Street
-06075061501,1841,Market Street & New Montgomery Street
+06075061501,1865,Embarcadero
 06075061502,1826,Brannan
-06075061503,1841,Market Street & New Montgomery Street
+06075061503,1824,Yerba Buena/Moscone
 06075061504,1826,Brannan
 06075061505,1826,Brannan
 06075061506,1826,Brannan
 06075061507,1865,Embarcadero
 06075061508,1826,Brannan
-06075980900,1745,Marin Street
-06077000101,1954,Stockton–San Joaquin Street
+06075980900,1719,Hudson/Innes
+06077000101,1956,Stockton–Downtown
 06077000102,1956,Stockton–Downtown
 06077000500,1956,Stockton–Downtown
 06077000600,1956,Stockton–Downtown
-06077000700,1954,Stockton–San Joaquin Street
 06077004204,1985,Lodi
 06077004403,1985,Lodi
 06077004502,1985,Lodi
@@ -1503,7 +1291,7 @@ geoid,station_id,name
 06085504807,1583,Fair Oaks
 06085504808,1598,Lockheed Martin
 06085504903,1581,River Oaks
-06085505006,1601,Cisco Way
+06085505006,1602,Alder
 06085505010,1587,Great America
 06085505012,1581,River Oaks
 06085505013,1581,River Oaks
@@ -1530,11 +1318,8 @@ geoid,station_id,name
 06085509600,1576,Mountain View
 06085509700,1576,Mountain View
 06085510802,1592,San Antonio
-06085510900,1604,California Avenue
 06085511301,1605,Stanford
 06085511302,1606,Palo Alto
-06085511400,1604,California Avenue
-06085511501,1604,California Avenue
 06085511609,1606,Palo Alto
 06085511915,1527,Almaden
 06085512005,1532,Branham
@@ -1639,19 +1424,16 @@ geoid,station_id,name
 08005006854,2504,Dayton
 08005006860,2498,Arapahoe at Village Center
 08005007301,2549,Colfax
-08005007600,2539,13th Avenue
-08005007702,2531,2nd Avenue & Abilene
 08005080400,2510,Nine Mile
 08005080500,2513,Iliff
 08005080600,2513,Iliff
 08005080700,2520,Florida
-08005081001,2531,2nd Avenue & Abilene
+08005081001,2529,Aurora Metro Center
 08005081002,2529,Aurora Metro Center
 08005081101,2529,Aurora Metro Center
 08005081102,2529,Aurora Metro Center
 08005081200,2520,Florida
 08005081400,2513,Iliff
-08005081800,2539,13th Avenue
 08005980000,2510,Nine Mile
 08013012208,3070,Boulder Railroad Depot
 08019014900,2523,Silver Plume Depot
@@ -1717,7 +1499,7 @@ geoid,station_id,name
 08049000207,3135,Granby
 08059009856,2535,Jeffco Government Center
 08059010001,2535,Jeffco Government Center
-08059010308,2579,Wheat Ridge / Ward Road
+08059010308,2580,Arvada Ridge
 08059010405,2581,Olde Town Arvada
 08059010902,2546,Oak
 08059011101,2542,Garrison
@@ -1793,35 +1575,28 @@ geoid,station_id,name
 09001240100,4336,Redding
 09001245300,4319,Branchville
 09003400102,4488,Berlin
-09003415300,4511,East Main Street Station (Southbound)
+09003415300,4506,Downtown New Britain Station
 09003415900,4506,Downtown New Britain Station
 09003416100,4506,Downtown New Britain Station
-09003416200,4511,East Main Street Station (Southbound)
-09003416300,4511,East Main Street Station (Southbound)
 09003417100,4506,Downtown New Britain Station
-09003417200,4526,East Street Station
-09003417300,4526,East Street Station
 09003473400,4650,Windsor
 09003476100,4765,Windsor Locks
 09003484100,4763,Isle of Safety
 09003494600,4546,Newington Junction Station
-09003496100,4563,Flatbush Avenue Station
-09003496800,4563,Flatbush Avenue Station
+09003496100,4556,Elmwood station
 09003501700,4586,Hartford
 09003501800,4586,Hartford
 09003502100,4586,Hartford
-09003502900,4581,Sigourney Street Station
-09003503000,4581,Sigourney Street Station
-09003503101,4581,Sigourney Street Station
-09003503102,4581,Sigourney Street Station
-09003503300,4581,Sigourney Street Station
-09003504100,4581,Sigourney Street Station
-09003504200,4581,Sigourney Street Station
-09003504300,4571,Kane Street Station
-09003504900,4571,Kane Street Station
-09003524501,4571,Kane Street Station
+09003502900,4575,Parkville Station
+09003503000,4586,Hartford
+09003503101,4575,Parkville Station
+09003503300,4586,Hartford
+09003504100,4575,Parkville Station
+09003504200,4575,Parkville Station
+09003504300,4575,Parkville Station
+09003504900,4575,Parkville Station
+09003524501,4575,Parkville Station
 09003524600,4586,Hartford
-09003524700,4563,Flatbush Avenue Station
 09007610100,4323,Clinton
 09007620100,4353,Deep River Landing
 09007670200,4330,Old Saybrook
@@ -1830,13 +1605,10 @@ geoid,station_id,name
 09009125200,4339,Ansonia
 09009125300,4339,Ansonia
 09009130101,4355,Seymour
-09009140101,4332,State Street
-09009140102,4332,State Street
+09009140101,4329,New Haven Union Station
+09009140102,4329,New Haven Union Station
 09009140200,4329,New Haven Union Station
 09009140300,4329,New Haven Union Station
-09009142000,4332,State Street
-09009142100,4332,State Street
-09009142200,4332,State Street
 09009150100,4309,Milford
 09009154600,4320,West Haven
 09009154900,4320,West Haven
@@ -1855,8 +1627,6 @@ geoid,station_id,name
 09009341100,4370,Beacon Falls
 09009345300,4424,Naugatuck
 09009350101,4454,Waterbury
-09009361401,4332,State Street
-09009361402,4332,State Street
 09011690500,4342,New London
 09011705300,4341,Mystic
 10001041300,2382,Dover Transit Center
@@ -1888,11 +1658,6 @@ geoid,station_id,name
 11001001702,2295,Takoma
 11001002102,2281,Fort Totten
 11001002202,2281,Fort Totten
-11001002301,2274,Georgia Avenue–Petworth
-11001002400,2274,Georgia Avenue–Petworth
-11001002501,2274,Georgia Avenue–Petworth
-11001002503,2274,Georgia Avenue–Petworth
-11001002504,2274,Georgia Avenue–Petworth
 11001002702,2268,Columbia Heights
 11001002703,2268,Columbia Heights
 11001002704,2268,Columbia Heights
@@ -1900,14 +1665,14 @@ geoid,station_id,name
 11001002802,2268,Columbia Heights
 11001002900,2268,Columbia Heights
 11001003000,2268,Columbia Heights
-11001003100,2274,Georgia Avenue–Petworth
-11001003200,2274,Georgia Avenue–Petworth
+11001003100,2268,Columbia Heights
+11001003200,2268,Columbia Heights
 11001003301,2258,Shaw–Howard University
 11001003302,2253,NoMa–Gallaudet U
 11001003400,2258,Shaw–Howard University
-11001003500,2260,U Street
+11001003500,2258,Shaw–Howard University
 11001003600,2268,Columbia Heights
-11001003701,2260,U Street
+11001003701,2268,Columbia Heights
 11001003702,2268,Columbia Heights
 11001003801,2268,Columbia Heights
 11001003802,2268,Columbia Heights
@@ -1918,9 +1683,9 @@ geoid,station_id,name
 11001004100,2255,Dupont Circle
 11001004201,2255,Dupont Circle
 11001004202,2255,Dupont Circle
-11001004300,2260,U Street
-11001004401,2260,U Street
-11001004402,2260,U Street
+11001004300,2255,Dupont Circle
+11001004401,2258,Shaw–Howard University
+11001004402,2258,Shaw–Howard University
 11001004600,2258,Shaw–Howard University
 11001004702,2238,Union Station
 11001004703,2252,Mount Vernon Square
@@ -1929,11 +1694,11 @@ geoid,station_id,name
 11001004802,2252,Mount Vernon Square
 11001004901,2258,Shaw–Howard University
 11001004902,2252,Mount Vernon Square
-11001005001,2260,U Street
+11001005001,2258,Shaw–Howard University
 11001005003,2252,Mount Vernon Square
 11001005004,2252,Mount Vernon Square
-11001005202,2260,U Street
-11001005203,2252,Mount Vernon Square
+11001005202,2255,Dupont Circle
+11001005203,2255,Dupont Circle
 11001005302,2255,Dupont Circle
 11001005303,2255,Dupont Circle
 11001005501,2247,Foggy Bottom–GWU
@@ -1949,30 +1714,26 @@ geoid,station_id,name
 11001006600,2212,Eastern Market
 11001006700,2212,Eastern Market
 11001006801,2223,Stadium–Armory
-11001006802,2208,Potomac Avenue
+11001006802,2223,Stadium–Armory
 11001006804,2223,Stadium–Armory
-11001006900,2208,Potomac Avenue
+11001006900,2212,Eastern Market
 11001007000,2212,Eastern Market
-11001007100,2208,Potomac Avenue
+11001007100,2212,Eastern Market
 11001007201,2206,Navy Yard–Ballpark
 11001007202,2206,Navy Yard–Ballpark
 11001007203,2206,Navy Yard–Ballpark
-11001007304,2194,Southern Avenue
+11001007304,2196,Congress Heights
 11001007401,2201,Anacostia
-11001007403,2194,Southern Avenue
 11001007404,2196,Congress Heights
 11001007406,2201,Anacostia
 11001007407,2201,Anacostia
-11001007409,2194,Southern Avenue
+11001007409,2196,Congress Heights
 11001007503,2201,Anacostia
-11001007703,2227,Benning Road
-11001007803,2227,Benning Road
-11001007804,2227,Benning Road
 11001007806,2254,Deanwood
 11001007808,2225,Capitol Heights
 11001007809,2254,Deanwood
 11001007901,2223,Stadium–Armory
-11001007903,2237,Benning Road & Oklahoma Avenue Northeast
+11001007903,2223,Stadium–Armory
 11001008002,2223,Stadium–Armory
 11001008100,2212,Eastern Market
 11001008200,2230,Dirksen
@@ -1980,16 +1741,12 @@ geoid,station_id,name
 11001008302,2230,Dirksen
 11001008410,2253,NoMa–Gallaudet U
 11001008701,2253,NoMa–Gallaudet U
-11001008702,2262,Rhode Island Avenue–Brentwood
+11001008702,2253,NoMa–Gallaudet U
 11001008803,2253,NoMa–Gallaudet U
-11001008903,2237,Benning Road & Oklahoma Avenue Northeast
-11001008904,2237,Benning Road & Oklahoma Avenue Northeast
-11001009102,2262,Rhode Island Avenue–Brentwood
 11001009201,2270,Brookland–CUA
-11001009203,2262,Rhode Island Avenue–Brentwood
-11001009204,2262,Rhode Island Avenue–Brentwood
+11001009204,2270,Brookland–CUA
 11001009301,2270,Brookland–CUA
-11001009302,2262,Rhode Island Avenue–Brentwood
+11001009302,2270,Brookland–CUA
 11001009504,2270,Brookland–CUA
 11001009505,2281,Fort Totten
 11001009507,2281,Fort Totten
@@ -1998,13 +1755,9 @@ geoid,station_id,name
 11001009510,2281,Fort Totten
 11001009511,2270,Brookland–CUA
 11001009601,2254,Deanwood
-11001009602,2242,Minnesota Avenue
-11001009603,2227,Benning Road
+11001009804,2196,Congress Heights
 11001009903,2225,Capitol Heights
-11001009904,2227,Benning Road
 11001009905,2225,Capitol Heights
-11001009906,2227,Benning Road
-11001009907,2227,Benning Road
 11001010100,2239,Metro Center
 11001010201,2205,Waterfront
 11001010202,2215,L'Enfant Plaza
@@ -2035,7 +1788,6 @@ geoid,station_id,name
 12011050208,105,Cypress Creek
 12011080200,101,Fort Lauderdale Airport
 12011090401,99,Hollywood
-12011090802,100,Sheridan Street
 12011091802,99,Hollywood
 12031010202,420,Main Camp Train Station
 12031011600,414,Jacksonville
@@ -2123,11 +1875,8 @@ geoid,station_id,name
 12086006901,44,Coconut Grove
 12086007003,44,Coconut Grove
 12086007005,44,Coconut Grove
-12086007006,41,Douglas Road
-12086007007,41,Douglas Road
-12086007101,41,Douglas Road
+12086007006,44,Coconut Grove
 12086007104,44,Coconut Grove
-12086007200,41,Douglas Road
 12086007503,40,University
 12086007603,39,South Miami
 12086007608,39,South Miami
@@ -2142,7 +1891,6 @@ geoid,station_id,name
 12093910201,117,Okeechobee
 12095010201,178,Lynx Central
 12095012800,181,AdventHealth
-12095014202,173,Sand Lake Road
 12095014812,174,Hogsmeade
 12095015501,183,Maitland
 12095015601,183,Maitland
@@ -2217,16 +1965,16 @@ geoid,station_id,name
 13121001001,970,Midtown Transit Station
 13121001101,974,Arts Center
 13121001102,970,Midtown Transit Station
-13121001203,962,North Avenue
+13121001203,970,Midtown Transit Station
 13121001204,970,Midtown Transit Station
-13121001205,962,North Avenue
+13121001205,970,Midtown Transit Station
 13121001206,970,Midtown Transit Station
 13121001600,947,Inman Park/Reynoldstown
-13121001801,962,North Avenue
-13121001802,962,North Avenue
-13121001901,962,North Avenue
-13121001902,962,North Avenue
-13121002100,962,North Avenue
+13121001801,957,Civic Center
+13121001802,957,Civic Center
+13121001901,957,Civic Center
+13121001902,957,Civic Center
+13121002100,957,Civic Center
 13121002300,964,Bankhead
 13121002400,945,Ashby
 13121002500,945,Ashby
@@ -2283,9 +2031,6 @@ geoid,station_id,name
 13261950600,480,Americus Train Depot
 13299950900,436,Train Depot
 13305970300,444,Jesup
-15003005900,22,Kahauiki / Middle Street–Kalihi Transit Center
-15003006000,22,Kahauiki / Middle Street–Kalihi Transit Center
-15003006900,23,Āhua / Lagoon Drive
 15003007001,27,Makalapa / Joint Base Pearl Harbor–Hickam
 15003007002,24,Lelepaua / Daniel K. Inouye International Airport
 15003007400,27,Makalapa / Joint Base Pearl Harbor–Hickam
@@ -2308,8 +2053,6 @@ geoid,station_id,name
 15003008937,31,Hō‘ae‘ae / West Loch
 15003008938,31,Hō‘ae‘ae / West Loch
 15003980200,24,Lelepaua / Daniel K. Inouye International Airport
-15003981300,22,Kahauiki / Middle Street–Kalihi Transit Center
-15003981400,23,Āhua / Lagoon Drive
 15007040402,36,Kauaʻi Plantation Railway
 15009031404,17,Sugar Cane Train Lahaina Station Turntable
 15009031405,17,Sugar Cane Train Lahaina Station Turntable
@@ -2542,10 +2285,8 @@ geoid,station_id,name
 17031242000,4738,Chicago
 17031242200,4745,Damen
 17031242300,4745,Damen
-17031242400,4730,Western Avenue
-17031242500,4730,Western Avenue
-17031242800,4730,Western Avenue
-17031242900,4730,Western Avenue
+17031242800,4705,California
+17031242900,4709,Damen
 17031243000,4709,Damen
 17031243100,4709,Damen
 17031243200,4709,Damen
@@ -2577,7 +2318,7 @@ geoid,station_id,name
 17031260800,4676,Pulaski
 17031260900,4676,Pulaski
 17031261000,4676,Pulaski
-17031270500,4708,Conservatory-Central Park Drive
+17031270500,4677,Kedzie-Homan
 17031271200,4677,Kedzie-Homan
 17031271300,4677,Kedzie-Homan
 17031271400,4677,Kedzie-Homan
@@ -2613,19 +2354,16 @@ geoid,station_id,name
 17031310900,4659,Damen
 17031320101,4706,Millennium Station
 17031320102,4706,Millennium Station
-17031320400,4691,Van Buren Street
+17031320400,4706,Millennium Station
 17031320600,4665,Roosevelt
-17031330101,4647,McCormick Place
 17031330102,4665,Roosevelt
-17031330103,4647,McCormick Place
+17031330103,4653,Cermak-Chinatown
 17031330200,4665,Roosevelt
 17031340300,4645,Halsted
 17031340400,4637,Sox-35th
 17031340500,4637,Sox-35th
 17031340600,4637,Sox-35th
-17031350100,4644,27th Street
 17031350400,4637,Sox-35th
-17031351000,4644,27th Street
 17031351100,4628,Indiana
 17031351400,4628,Indiana
 17031351500,4637,Sox-35th
@@ -2639,32 +2377,15 @@ geoid,station_id,name
 17031381700,4622,47th
 17031381800,4614,51st
 17031381900,4614,51st
-17031390100,4621,47th Street (Kenwood)
-17031390200,4621,47th Street (Kenwood)
-17031390300,4621,47th Street (Kenwood)
-17031390400,4621,47th Street (Kenwood)
-17031390500,4621,47th Street (Kenwood)
-17031390600,4621,47th Street (Kenwood)
-17031390700,4621,47th Street (Kenwood)
 17031400300,4602,Garfield
 17031400400,4602,Garfield
 17031400500,4602,Garfield
-17031400800,4595,King Drive
-17031410100,4613,51st-53rd Street (Hyde Park)
-17031410200,4613,51st-53rd Street (Hyde Park)
-17031410600,4600,55th-56th-57th Street
-17031410700,4613,51st-53rd Street (Hyde Park)
-17031410800,4613,51st-53rd Street (Hyde Park)
-17031410900,4613,51st-53rd Street (Hyde Park)
-17031411000,4600,55th-56th-57th Street
-17031411100,4600,55th-56th-57th Street
-17031411200,4600,55th-56th-57th Street
-17031420100,4592,63rd Street
-17031420200,4592,63rd Street
+17031400800,4597,63rd
+17031420200,4596,Cottage Grove
 17031420300,4596,Cottage Grove
 17031420400,4596,Cottage Grove
 17031420500,4596,Cottage Grove
-17031420600,4595,King Drive
+17031420600,4596,Cottage Grove
 17031420700,4596,Cottage Grove
 17031420800,4596,Cottage Grove
 17031421200,4596,Cottage Grove
@@ -2679,42 +2400,18 @@ geoid,station_id,name
 17031430800,4582,South Shore
 17031430900,4584,Bryn Mawr
 17031431200,4576,Windsor Park
-17031431301,4574,79th Street (Cheltenham)
+17031431301,4576,Windsor Park
 17031431302,4576,Windsor Park
 17031431400,4576,Windsor Park
-17031440101,4572,79th Street (Chatham)
-17031440102,4566,83rd Street (Avalon Park)
-17031440201,4566,83rd Street (Avalon Park)
-17031440202,4566,83rd Street (Avalon Park)
 17031440300,4570,79th
-17031440700,4555,91st Street (Chesterfield)
-17031440800,4555,91st Street (Chesterfield)
-17031440900,4555,91st Street (Chesterfield)
-17031460100,4567,83rd Street (South Chicago)
-17031460200,4561,87th Street (South Chicago)
-17031460301,4561,87th Street (South Chicago)
-17031460302,4574,79th Street (Cheltenham)
-17031460800,4561,87th Street (South Chicago)
-17031461000,4552,93rd Street (South Chicago)
-17031470100,4555,91st Street (Chesterfield)
-17031480200,4555,91st Street (Chesterfield)
-17031480500,4552,93rd Street (South Chicago)
 17031490200,4551,95th/Dan Ryan
-17031490500,4550,95th Street (Chicago State University)
+17031490500,4551,95th/Dan Ryan
 17031490600,4551,95th/Dan Ryan
-17031490800,4538,103rd Street (Rosemoor)
-17031490901,4530,111th Street (Pullman)
-17031490902,4538,103rd Street (Rosemoor)
-17031491400,4525,Kensington (115th Street)
-17031500200,4538,103rd Street (Rosemoor)
-17031500300,4525,Kensington (115th Street)
-17031530100,4525,Kensington (115th Street)
 17031530200,4517,Stewart Ridge
-17031530300,4515,Racine Avenue
-17031530400,4515,Racine Avenue
+17031530300,4516,West Pullman
+17031530400,4516,West Pullman
 17031530501,4517,Stewart Ridge
-17031530502,4518,State Street
-17031530600,4518,State Street
+17031530502,4517,Stewart Ridge
 17031550200,4497,Hegewisch
 17031570300,4612,Pulaski
 17031570400,4612,Pulaski
@@ -2760,8 +2457,6 @@ geoid,station_id,name
 17031691100,4585,69th
 17031691200,4570,79th
 17031691300,4570,79th
-17031691400,4572,79th Street (Chatham)
-17031691500,4572,79th Street (Chatham)
 17031700100,4569,Wrightwood
 17031700401,4569,Wrightwood
 17031700402,4562,Ashburn
@@ -2772,20 +2467,9 @@ geoid,station_id,name
 17031711300,4557,Brainerd
 17031711400,4557,Brainerd
 17031711500,4560,Gresham
-17031720100,4549,95th Street (Beverly Hills)
-17031720200,4544,99th Street (Beverly Hills)
-17031720300,4537,103rd Street (Beverly Hills)
-17031720600,4537,103rd Street (Beverly Hills)
-17031720700,4537,103rd Street (Beverly Hills)
-17031730100,4548,95th Street (Longwood)
 17031730201,4557,Brainerd
-17031730202,4548,95th Street (Longwood)
-17031730300,4549,95th Street (Beverly Hills)
-17031730400,4548,95th Street (Longwood)
-17031730600,4536,103rd Street (Washington Heights)
-17031730700,4536,103rd Street (Washington Heights)
-17031750200,4529,111th Street (Morgan Park)
-17031750500,4524,115th Street (Morgan Park)
+17031730202,4557,Brainerd
+17031730300,4557,Brainerd
 17031760801,4816,Cumberland
 17031770700,4815,Rosemont
 17031770800,4786,Schiller Park
@@ -2798,7 +2482,6 @@ geoid,station_id,name
 17031801100,4872,Wilmette
 17031801200,4872,Wilmette
 17031801300,4872,Wilmette
-17031801500,4913,Lake Cook Road
 17031801702,4905,Northbrook
 17031801901,4885,The Glen of North Glenview
 17031802100,4871,Glenview
@@ -2818,7 +2501,6 @@ geoid,station_id,name
 17031804901,4859,Mount Prospect
 17031805502,4834,Park Ridge
 17031805600,4834,Park Ridge
-17031805801,4838,Dee Road
 17031806102,4853,Cumberland
 17031806103,4853,Cumberland
 17031806201,4848,Des Plaines
@@ -2829,16 +2511,15 @@ geoid,station_id,name
 17031808301,4845,Morton Grove
 17031808600,4856,Golf
 17031808702,4855,Noyes
-17031808800,4861,Evanston Central Street
-17031809100,4861,Evanston Central Street
+17031808800,4855,Noyes
 17031809300,4855,Noyes
 17031809401,4849,Dempster
-17031809402,4851,Evanston Davis Street
+17031809402,4852,Davis
 17031809500,4849,Dempster
 17031809800,4849,Dempster
 17031809900,4849,Dempster
-17031810000,4841,South Boulevard
-17031810100,4844,Evanston Main Street
+17031810000,4843,Main
+17031810100,4843,Main
 17031810200,4837,Howard
 17031810400,4816,Cumberland
 17031810701,4758,Elmwood Park
@@ -2892,36 +2573,28 @@ geoid,station_id,name
 17031818700,4629,Brookfield
 17031818800,4627,Congress Park
 17031819300,4627,Congress Park
-17031819500,4625,LaGrange Road
+17031819500,4627,Congress Park
 17031819801,4619,Western Springs
 17031819900,4619,Western Springs
 17031820202,4558,Willow Springs
 17031820300,4601,Summit
-17031821200,4499,Blue Island (Vermont Street)
-17031821300,4505,Burr Oak
-17031821401,4509,Ashland Avenue
+17031821300,4501,Blue Island
 17031821500,4496,Riverdale
 17031822101,4547,Oak Lawn
 17031822500,4547,Oak Lawn
 17031823001,4535,Chicago Ridge
 17031823101,4528,Worth
-17031823500,4499,Blue Island (Vermont Street)
 17031823806,4523,Palos Heights
 17031823903,4508,Palos Park
 17031824005,4514,Lemont
-17031824116,4486,143rd Street (Orland Park)
-17031824119,4457,179th Street (Orland Park)
 17031824300,4493,Robbins
 17031824701,4483,Midlothian
 17031824702,4483,Midlothian
 17031825000,4473,Oak Forest
 17031825303,4463,Tinley Park
-17031825400,4458,Tinley Park-80th Avenue
-17031826500,4481,147th Street (Sibley Boulevard)
 17031826600,4487,Ivanhoe
 17031826700,4487,Ivanhoe
-17031827000,4481,147th Street (Sibley Boulevard)
-17031827100,4481,147th Street (Sibley Boulevard)
+17031827100,4476,Harvey
 17031827300,4476,Harvey
 17031827700,4464,Hazel Crest
 17031828401,4456,Homewood
@@ -2951,10 +2624,8 @@ geoid,station_id,name
 17031833000,4712,Morgan
 17031833100,4687,Racine
 17031833300,4682,UIC-Halsted
-17031833900,4552,93rd Street (South Chicago)
 17031834000,4551,95th/Dan Ryan
-17031834300,4572,79th Street (Chatham)
-17031834400,4592,63rd Street
+17031834400,4596,Cottage Grove
 17031834500,4597,63rd
 17031834600,4597,63rd
 17031834800,4590,Halsted
@@ -2964,10 +2635,9 @@ geoid,station_id,name
 17031835800,4626,43rd
 17031836000,4626,43rd
 17031836100,4614,51st
-17031836200,4600,55th-56th-57th Street
-17031836700,4705,California
-17031836800,4708,Conservatory-Central Park Drive
-17031836900,4705,California
+17031836700,4716,Kedzie
+17031836800,4716,Kedzie
+17031836900,4716,Kedzie
 17031837000,4705,California
 17031837100,4705,California
 17031837300,4677,Kedzie-Homan
@@ -2980,8 +2650,7 @@ geoid,station_id,name
 17031838600,4677,Kedzie-Homan
 17031838700,4654,Pulaski
 17031839000,4665,Roosevelt
-17031839100,4680,LaSalle Street Station
-17031839200,4644,27th Street
+17031839100,4714,Clark/Lake
 17031839500,4637,Sox-35th
 17031839600,4628,Indiana
 17031839800,4637,Sox-35th
@@ -2991,7 +2660,7 @@ geoid,station_id,name
 17031840300,4633,35th/Archer
 17031840400,4642,Ashland
 17031840700,4657,California
-17031841000,4644,27th Street
+17031841000,4653,Cermak-Chinatown
 17031841100,4653,Cermak-Chinatown
 17031841200,4658,Western
 17031841300,4658,Western
@@ -3003,7 +2672,7 @@ geoid,station_id,name
 17031842200,4747,North/Clybourn
 17031842300,4738,Chicago
 17031842400,4570,79th
-17031842500,4595,King Drive
+17031842500,4597,63rd
 17031842800,4616,Kedzie
 17031842900,4662,18th
 17031843000,4676,Pulaski
@@ -3013,7 +2682,6 @@ geoid,station_id,name
 17031843400,4654,Pulaski
 17031843600,4614,51st
 17031843800,4607,Garfield
-17031843900,4592,63rd Street
 17031844600,4622,47th
 17031844700,4656,Kedzie
 17031980000,4809,O'Hare
@@ -3028,9 +2696,7 @@ geoid,station_id,name
 17043841315,4819,Hanover Park
 17043841403,4669,Winfield
 17043841504,4699,West Chicago
-17043841902,4667,College Avenue
 17043842200,4688,Glen Ellyn
-17043842400,4667,College Avenue
 17043842500,4664,Wheaton
 17043842603,4664,Wheaton
 17043842800,4737,Berkeley
@@ -3038,12 +2704,10 @@ geoid,station_id,name
 17043843100,4739,Villa Park
 17043843200,4739,Villa Park
 17043843500,4715,Lombard
-17043844901,4604,Downers Grove Main Street
 17043845000,4606,Westmont
 17043845100,4609,Clarendon Hills
 17043845200,4611,West Hinsdale
 17043845300,4615,Hinsdale
-17043845602,4605,Fairview Avenue
 17043846002,4603,Belmont
 17043846003,4610,Lisle
 17043846103,4593,Naperville
@@ -3053,16 +2717,15 @@ geoid,station_id,name
 17073030900,4313,Kewanee
 17075950600,3867,Gilman
 17077011100,1690,Carbondale
-17089851400,4839,National Street
-17089851500,4839,National Street
-17089851600,4839,National Street
-17089851910,4857,Big Timber Road
+17089851301,4846,Elgin
+17089851500,4846,Elgin
 17089852608,4700,Geneva
 17089853200,4580,Aurora
 17089853300,4580,Aurora
 17089853402,4580,Aurora
 17089853601,4580,Aurora
 17089854507,4732,Elburn
+17089854600,4846,Elgin
 17091012300,4286,Kankakee
 17093890502,4504,Plano
 17095000800,4200,Galesburg
@@ -3073,7 +2736,6 @@ geoid,station_id,name
 17097860905,5168,Long Lake
 17097861012,5208,Lake Villa
 17097861105,5061,Grayslake
-17097861107,5150,Washington Street (Grayslake)
 17097861202,5184,Round Lake Beach
 17097861403,5144,Round Lake
 17097861509,5162,County Fair
@@ -3094,7 +2756,6 @@ geoid,station_id,name
 17097864520,4923,Buffalo Grove
 17097864601,4946,Lake Forest
 17097864801,4922,Deerfield
-17097864904,4913,Lake Cook Road
 17097865200,4941,Fort Sheridan
 17097865502,4927,Highland Park
 17097865600,4921,Ravinia
@@ -3108,9 +2769,8 @@ geoid,station_id,name
 17111870606,5104,McHenry
 17111870808,4962,Crystal Lake
 17111870903,5023,Woodstock
-17111871301,4957,Pingree Road
 17111871402,4930,Fox River Grove
-17111871502,4947,Springfield Avenue
+17111871502,4949,Barn 9
 17111871600,4937,Cary
 17113000106,3336,Bloomington-Normal
 17113000200,3336,Bloomington-Normal
@@ -3138,7 +2798,6 @@ geoid,station_id,name
 17167001400,2582,Springfield
 17197880502,4489,Romeoville
 17197880602,4469,Lockport
-17197881113,4419,Laraway Road
 17197881115,4441,New Lenox
 17197881900,4447,Joliet
 17197882000,4447,Joliet
@@ -3167,11 +2826,7 @@ geoid,station_id,name
 18089040301,4446,Munster/Dyer
 18089040302,4459,Munster Ridge
 18089042803,4442,Dyer
-18091040300,4542,Michigan City-11th Street
-18091040800,4542,Michigan City-11th Street
-18091040900,4543,Carroll Avenue
 18091041800,4541,Hudson Lake
-18091043000,4542,Michigan City-11th Street
 18097354201,2569,Julia M. Carson Transit Center
 18097356200,2569,Julia M. Carson Transit Center
 18097391001,2568,Indianapolis Union Station
@@ -3185,12 +2840,9 @@ geoid,station_id,name
 18127980001,4480,Portage/Ogden Dunes
 18141000100,4521,South Bend
 18141000500,4521,South Bend
-18141001700,4507,"South Street Station (South Bend, Indiana)"
-18141002000,4507,"South Street Station (South Bend, Indiana)"
 18141002100,4521,South Bend
 18141002200,4521,South Bend
 18141002300,4521,South Bend
-18141002900,4507,"South Street Station (South Bend, Indiana)"
 18141011001,4534,South Bend Airport
 18151971600,4462,Indiana Rail Experience-Pleasant Lake Depot
 18157000400,3294,Lafayette
@@ -3204,12 +2856,10 @@ geoid,station_id,name
 19013001702,5241,Waterloo Subdivision Trains
 19015020100,4873,Pilcher's Overhead
 19015020200,4862,Downtown
-19015020400,4868,Marion Street
 19015020700,4897,Fraser Crossing
 19039960100,4252,Osceola Amtrak
 19057000400,4000,Burlington
 19061000100,5237,Dubuque Intermodal Transportation Center
-19061000702,5234,Fenelon Place
 19087970400,4201,Midway
 19103000600,4502,West Campus Transportation Center
 19103002300,4502,West Campus Transportation Center
@@ -3250,15 +2900,16 @@ geoid,station_id,name
 22045031102,394,New Iberia
 22055000100,398,Lafayette
 22055000200,398,Lafayette
-22071000100,360,Ursulines Avenue
-22071001800,360,Ursulines Avenue
+22071000100,361,French Market
+22071001200,361,French Market
+22071001800,361,French Market
 22071001900,372,Saint Claude at Pauger
 22071002000,372,Saint Claude at Pauger
 22071002600,372,Saint Claude at Pauger
 22071002700,372,Saint Claude at Pauger
 22071002900,372,Saint Claude at Pauger
 22071003400,372,Saint Claude at Pauger
-22071003800,360,Ursulines Avenue
+22071003800,361,French Market
 22071003900,357,North Rampart at Conti
 22071004100,387,North Carrollton at Dumaine
 22071004401,369,Canal at Broad
@@ -3314,7 +2965,7 @@ geoid,station_id,name
 22071013200,349,South Carrollton at South Claiborne
 22071013400,314,New Orleans
 22071013501,357,North Rampart at Conti
-22071013502,327,Canal Street
+22071013502,361,French Market
 22071013900,297,Saint Charles at Melpomene
 22071014000,314,New Orleans
 22071014101,287,Saint Charles at Jackson
@@ -3352,7 +3003,6 @@ geoid,station_id,name
 24003740106,2381,Jessup
 24003740304,2338,Odenton
 24003740502,2376,Savage
-24003750201,2400,Nursery Road
 24003750300,2398,North Linthicum
 24003750400,2394,Linthicum
 24003750801,2384,Glen Burnie
@@ -3371,7 +3021,6 @@ geoid,station_id,name
 24005430600,2401,Saint Denis
 24005430700,2403,Halethorpe
 24005451600,2444,Martin State Airport
-24005490400,2456,Falls Road
 24005980100,2404,Patapsco
 24015031202,2494,Perryville
 24021750100,2461,Frederick
@@ -3438,20 +3087,14 @@ geoid,station_id,name
 24033800103,2350,Laurel
 24033800216,2327,Muirkirk
 24033800410,2308,Bowie State
-24033801807,2194,Southern Avenue
-24033801809,2197,Naylor Road
-24033801905,2191,Branch Avenue
 24033801908,2195,Suitland
 24033802001,2195,Suitland
 24033802405,2195,Suitland
 24033802700,2225,Capitol Heights
-24033802804,2220,Addison Road
-24033802805,2220,Addison Road
 24033802901,2225,Capitol Heights
 24033803100,2259,Cheverly
 24033803509,2271,Landover
 24033803514,2244,Downtown Largo
-24033803519,2233,Morgan Boulevard
 24033803602,2278,New Carrollton
 24033803607,2293,Seabrook
 24033803612,2278,New Carrollton
@@ -3489,16 +3132,15 @@ geoid,station_id,name
 24510110200,2432,Baltimore Penn Station
 24510120400,2432,Baltimore Penn Station
 24510120500,2432,Baltimore Penn Station
-24510120600,2434,North Avenue
-24510120700,2434,North Avenue
+24510120600,2432,Baltimore Penn Station
 24510130100,2433,Penn–North
-24510130200,2434,North Avenue
+24510130200,2433,Penn–North
 24510130300,2433,Penn–North
 24510130400,2436,Mondawmin
-24510130803,2447,Cold Spring Lane
-24510130805,2447,Cold Spring Lane
-24510130806,2447,Cold Spring Lane
-24510140100,2434,North Avenue
+24510130803,2440,Woodberry
+24510130804,2440,Woodberry
+24510130806,2440,Woodberry
+24510140100,2427,State Center
 24510140200,2429,Upton
 24510140300,2429,Upton
 24510150100,2433,Penn–North
@@ -3531,7 +3173,6 @@ geoid,station_id,name
 24510250207,2411,Cherry Hill
 24510250301,2411,Cherry Hill
 24510271501,2454,Mount Washington
-24510271503,2447,Cold Spring Lane
 24510271600,2443,West Cold Spring
 24510271802,2443,West Cold Spring
 24510272006,2449,Reisterstown Plaza
@@ -3558,8 +3199,6 @@ geoid,station_id,name
 25005641800,4545,Fall River Depot
 25005641900,4545,Fall River Depot
 25005642000,4545,Fall River Depot
-25005650202,4519,Church Street
-25005650500,4519,Church Street
 25005651300,4494,New Bedford
 25005651400,4494,New Bedford
 25005651800,4494,New Bedford
@@ -3756,10 +3395,10 @@ geoid,station_id,name
 25017385101,4973,Ashland
 25017388200,5246,Shirley
 25017388300,5287,Swamp Locks
-25021400100,5106,Kent Street
+25021400100,5109,Fenway
 25021400201,5100,Coolidge Corner
-25021400202,5135,Babcock Street
-25021400300,5132,Harvard Avenue
+25021400202,5138,Packards Corner
+25021400300,5138,Packards Corner
 25021400401,5100,Coolidge Corner
 25021400402,5088,Washington Square
 25021400500,5088,Washington Square
@@ -3787,7 +3426,7 @@ geoid,station_id,name
 25021413402,4925,Windsor Gardens
 25021414300,4903,Sharon
 25021415103,4920,Canton Junction
-25021416300,4982,Central Avenue
+25021416400,4983,Milton
 25021417100,4974,Wollaston
 25021417201,4988,North Quincy
 25021417202,4974,Wollaston
@@ -3839,21 +3478,21 @@ geoid,station_id,name
 25025000101,5148,Boston Landing
 25025000102,5148,Boston Landing
 25025000302,5091,Boston College
-25025000401,5097,Sutherland Road
-25025000402,5087,South Street
-25025000502,5087,South Street
-25025000503,5097,Sutherland Road
-25025000505,5097,Sutherland Road
-25025000506,5097,Sutherland Road
+25025000401,5069,Reservoir
+25025000402,5091,Boston College
+25025000502,5091,Boston College
+25025000503,5069,Reservoir
+25025000505,5088,Washington Square
+25025000506,5069,Reservoir
 25025000601,5148,Boston Landing
-25025000603,5123,Warren Street
-25025000604,5123,Warren Street
-25025000701,5123,Warren Street
-25025000703,5132,Harvard Avenue
-25025000704,5132,Harvard Avenue
+25025000603,5148,Boston Landing
+25025000604,5148,Boston Landing
+25025000701,5088,Washington Square
+25025000703,5138,Packards Corner
+25025000704,5138,Packards Corner
 25025000804,5148,Boston Landing
-25025000805,5135,Babcock Street
-25025000807,5135,Babcock Street
+25025000805,5138,Packards Corner
+25025000807,5138,Packards Corner
 25025010103,5125,Kenmore
 25025010104,5125,Kenmore
 25025010204,5109,Fenway
@@ -3861,10 +3500,10 @@ geoid,station_id,name
 25025010206,5120,Hynes Convention Center
 25025010300,5073,Longwood Medical Area
 25025010403,5120,Hynes Convention Center
-25025010404,5094,Massachusetts Avenue
-25025010405,5094,Massachusetts Avenue
+25025010404,5102,Symphony
+25025010405,5102,Symphony
 25025010408,5109,Fenway
-25025010500,5120,Hynes Convention Center
+25025010500,5102,Symphony
 25025010600,5117,Back Bay Station
 25025010701,5120,Hynes Convention Center
 25025010702,5117,Back Bay Station
@@ -3892,8 +3531,8 @@ geoid,station_id,name
 25025050500,5177,Airport Station
 25025050600,5171,Maverick
 25025050700,5177,Airport Station
-25025050901,5189,Eastern Avenue station
-25025051000,5189,Eastern Avenue station
+25025050901,5177,Airport Station
+25025051000,5185,Orient Heights
 25025051101,5185,Orient Heights
 25025051200,5171,Maverick
 25025060101,5083,City Point Bus Terminal
@@ -3902,8 +3541,8 @@ geoid,station_id,name
 25025060400,5083,City Point Bus Terminal
 25025060501,5083,City Point Bus Terminal
 25025060601,5101,Broadway
-25025060602,5115,Silver Line Way station
-25025060603,5115,Silver Line Way station
+25025060602,5140,Courthouse station
+25025060603,5140,Courthouse station
 25025060604,5140,Courthouse station
 25025060700,5101,Broadway
 25025060800,5048,Andrew
@@ -3920,27 +3559,27 @@ geoid,station_id,name
 25025070202,5127,Tufts Medical Center
 25025070301,5117,Back Bay Station
 25025070302,5117,Back Bay Station
-25025070402,5105,East Berkeley Street station
-25025070501,5105,East Berkeley Street station
-25025070502,5085,Newton Street station
+25025070402,5127,Tufts Medical Center
+25025070501,5117,Back Bay Station
+25025070502,5079,Worcester Square station
 25025070600,5117,Back Bay Station
 25025070700,5117,Back Bay Station
-25025070801,5094,Massachusetts Avenue
-25025070802,5094,Massachusetts Avenue
-25025070901,5094,Massachusetts Avenue
-25025070902,5085,Newton Street station
-25025071101,5085,Newton Street station
-25025071201,5105,East Berkeley Street station
+25025070801,5102,Symphony
+25025070802,5102,Symphony
+25025070901,5079,Worcester Square station
+25025070902,5079,Worcester Square station
+25025071101,5079,Worcester Square station
+25025071201,5079,Worcester Square station
 25025080100,5037,Newmarket
-25025080300,5059,Melnea Cass Boulevard station
-25025080401,5059,Melnea Cass Boulevard station
-25025080500,5059,Melnea Cass Boulevard station
+25025080300,5079,Worcester Square station
+25025080401,5079,Worcester Square station
+25025080500,5076,Ruggles
 25025080601,5076,Ruggles
 25025080801,5073,Longwood Medical Area
 25025080900,5073,Longwood Medical Area
-25025081001,5073,Longwood Medical Area
-25025081101,5040,Heath Street
-25025081102,5040,Heath Street
+25025081001,5060,Mission Park
+25025081101,5060,Mission Park
+25025081102,5060,Mission Park
 25025081200,5033,Jackson Square
 25025081301,5033,Jackson Square
 25025081302,5033,Jackson Square
@@ -3970,20 +3609,13 @@ geoid,station_id,name
 25025092000,5010,Fields Corner
 25025092101,5010,Fields Corner
 25025092200,5005,Shawmut
-25025092300,5007,Talbot Avenue
-25025092400,5007,Talbot Avenue
-25025100100,5007,Talbot Avenue
-25025100200,4993,Morton Street
-25025100300,4993,Morton Street
+25025092300,5005,Shawmut
 25025100400,4998,Ashmont/Peabody Square
 25025100500,5005,Shawmut
 25025100601,5005,Shawmut
 25025100800,4998,Ashmont/Peabody Square
-25025100900,4982,Central Avenue
 25025101001,4977,Mattapan
 25025101002,4977,Mattapan
-25025101101,4993,Morton Street
-25025101102,4993,Morton Street
 25025110104,5011,Forest Hills
 25025110105,5011,Forest Hills
 25025110106,5011,Forest Hills
@@ -3999,7 +3631,7 @@ geoid,station_id,name
 25025120400,5019,Green
 25025120500,5024,Stony Brook
 25025120600,5024,Stony Brook
-25025120700,5040,Heath Street
+25025120700,5060,Mission Park
 25025130200,4995,West Roxbury
 25025130300,4995,West Roxbury
 25025140102,4959,Readville
@@ -4008,7 +3640,7 @@ geoid,station_id,name
 25025140202,4969,Fairmount
 25025140300,4969,Fairmount
 25025160102,5192,Box District station
-25025160103,5189,Eastern Avenue station
+25025160103,5192,Box District station
 25025160200,5192,Box District station
 25025160300,5199,Chelsea
 25025160400,5199,Chelsea
@@ -4091,24 +3723,16 @@ geoid,station_id,name
 26161410800,4960,Ypsilanti Transit Center
 26161411000,4960,Ypsilanti Transit Center
 26161980101,4990,Blake Transit Center
-26163505100,5214,East Outer Drive & Van Dyke Street
-26163506100,5214,East Outer Drive & Van Dyke Street
-26163506200,5214,East Outer Drive & Van Dyke Street
 26163508000,5215,Jason Hargrove Transit Center
-26163511900,5164,Amsterdam Street
+26163511200,5167,Detroit
+26163511900,5167,Detroit
 26163517100,5049,Renaissance Center
 26163517200,5049,Renaissance Center
-26163517300,5095,Adelaide Street
-26163517500,5141,Canfield Street
-26163518000,5154,Ferry Street
-26163520200,5154,Ferry Street
-26163520300,5141,Canfield Street
-26163520400,5141,Canfield Street
+26163518000,5167,Detroit
 26163520700,5064,Times Square
-26163520800,5039,Huntington Place
-26163521800,5141,Canfield Street
-26163522500,5114,Martin Luther King Junior Boulevard
-26163533900,5164,Amsterdam Street
+26163520800,5034,Water Square
+26163522500,5064,Times Square
+26163533900,5167,Detroit
 26163574900,5017,Dearborn
 26163983800,5012,Susquehanna Station
 26163985400,4933,South Station
@@ -4124,71 +3748,39 @@ geoid,station_id,name
 27037060737,5498,Burnsville Transit Station
 27037060748,5498,Burnsville Transit Station
 27037060812,5494,Apple Valley
-27037060814,5493,Kenrick Avenue Park and Ride
-27037060824,5495,147th Street
 27037060828,5494,Apple Valley
 27049080201,5486,Red Wing
 27053005901,5577,U.S. Bank Stadium
-27053007700,5553,I-35W & Lake Street station
-27053007801,5553,I-35W & Lake Street station
-27053008200,5553,I-35W & Lake Street station
-27053008300,5553,I-35W & Lake Street station
-27053008400,5553,I-35W & Lake Street station
-27053011998,5524,50th Street/Minnehaha Park
 27053012102,5523,VA Medical Center
 27053020304,5595,Brooklyn Center Transit Center
-27053022802,5546,Beltline Boulevard
-27053022901,5546,Beltline Boulevard
-27053023000,5543,Louisiana Avenue
-27053023202,5538,Blake Road
 27053023300,5525,Shady Oak
 27053023401,5525,Shady Oak
-27053023402,5538,Blake Road
 27053025100,5506,Mall of America
-27053025302,5504,I-35W & 98th Street station
 27053026007,5513,Golden Triangle
 27053026019,5510,Town Center
 27053026104,5522,Opus
-27053103400,5585,Royalston Avenue/Farmers Market
 27053103900,5574,East Bank
 27053104100,5575,Bassett Creek Valley
-27053104400,5579,7th-8th Street & Nicollet station
+27053104400,5580,Hawthorne Transportation Center
 27053104801,5573,West Bank
 27053104802,5573,West Bank
 27053104901,5574,East Bank
 27053104902,5576,Stadium Village
 27053105100,5575,Bassett Creek Valley
-27053105201,5585,Royalston Avenue/Farmers Market
-27053105204,5579,7th-8th Street & Nicollet station
+27053105201,5580,Hawthorne Transportation Center
+27053105204,5580,Hawthorne Transportation Center
 27053105400,5577,U.S. Bank Stadium
 27053105500,5575,Bassett Creek Valley
-27053106000,5565,Franklin Avenue
-27053106200,5565,Franklin Avenue
-27053106500,5564,West 21st Street
-27053107000,5553,I-35W & Lake Street station
-27053107400,5552,Lake Street/Midtown
-27053107500,5552,Lake Street/Midtown
+27053106500,5570,Bryn Mawr
 27053108000,5544,Lakewood Cemetery Stop
-27053108600,5552,Lake Street/Midtown
-27053108700,5552,Lake Street/Midtown
-27053108800,5552,Lake Street/Midtown
 27053109100,5537,42nd St Depot
 27053109200,5544,Lakewood Cemetery Stop
 27053109900,5544,Lakewood Cemetery Stop
-27053110400,5534,46th Street
-27053110500,5532,46th Street & 46th Avenue station
-27053110800,5530,I-35W & 46th Street station
-27053110900,5530,I-35W & 46th Street station
-27053111100,5534,46th Street
-27053122500,5543,Louisiana Avenue
-27053122600,5543,Louisiana Avenue
 27053125600,5576,Stadium Village
-27053125900,5552,Lake Street/Midtown
-27053126000,5553,I-35W & Lake Street station
 27053126101,5577,U.S. Bank Stadium
 27053126102,5577,U.S. Bank Stadium
-27053126201,5585,Royalston Avenue/Farmers Market
-27053126202,5585,Royalston Avenue/Farmers Market
+27053126201,5586,Target Field - Platform 1
+27053126202,5586,Target Field - Platform 1
 27053980000,5516,Terminal 1
 27053980100,5523,VA Medical Center
 27063480400,5426,Jackson Depot
@@ -4196,26 +3788,14 @@ geoid,station_id,name
 27111961700,5839,Dalton Depot
 27123030100,5581,Snelling & Como station
 27123030201,5581,Snelling & Como station
-27123031900,5568,Raymond Avenue
-27123032000,5556,Snelling Avenue
-27123032100,5556,Snelling Avenue
-27123032200,5557,Hamline Avenue
-27123032300,5561,Lexington Parkway
-27123032400,5560,Victoria Street
-27123032500,5560,Victoria Street
-27123032600,5559,Dale Street
-27123032700,5562,Western Avenue
-27123033200,5568,Raymond Avenue
+27123032000,5566,Snelling & Grand station
+27123032100,5566,Snelling & Grand station
+27123032200,5566,Snelling & Grand station
+27123033200,5569,Westgate
 27123033400,5549,Snelling & Dayton station
-27123033500,5560,Victoria Street
-27123033600,5562,Western Avenue
-27123033700,5562,Western Avenue
-27123033800,5560,Victoria Street
-27123033900,5562,Western Avenue
-27123034000,5562,Western Avenue
 27123034201,5548,Saint Paul Union Depot
 27123034203,5548,Saint Paul Union Depot
-27123034204,5554,10th Street
+27123034204,5548,Saint Paul Union Depot
 27123035000,5549,Snelling & Dayton station
 27123035100,5541,Snelling & St. Clair station
 27123035200,5541,Snelling & St. Clair station
@@ -4224,10 +3804,8 @@ geoid,station_id,name
 27123036500,5536,Snelling & Randolph station
 27123037500,5529,Ford & Fairview station
 27123041302,5592,Rosedale Transit Center
-27123041800,5591,Snelling & County Road B station
 27123041900,5589,Snelling & Larpenteur station
 27123042001,5589,Snelling & Larpenteur station
-27123042800,5558,Capitol/Rice Street
 27123043001,5528,Ford & Finn station
 27137001800,5861,Duluth Union Depot
 27137001900,5861,Duluth Union Depot
@@ -4303,9 +3881,9 @@ geoid,station_id,name
 29175490400,2464,Lions Station
 29189213402,2168,Lambert Airport Terminal 2
 29189213701,2165,North Hanley
-29189213702,2154,Rock Road
+29189213702,2157,UMSL South
 29189213900,2151,Wellston
-29189214100,2154,Rock Road
+29189214100,2151,Wellston
 29189216000,2151,Wellston
 29189216101,2145,University City Library
 29189216102,2143,City Limit
@@ -4405,6 +3983,7 @@ geoid,station_id,name
 34001011000,2502,Hammonton
 34003001001,4246,Allendale
 34003001002,4246,Allendale
+34003004001,4147,Hackensack Bus Terminal
 34003011100,4186,Broadway
 34003012001,4012,Meadowlands
 34003014000,4221,Emerson
@@ -4418,15 +3997,11 @@ geoid,station_id,name
 34003021600,4116,Garfield
 34003022100,4214,Glen Rock-Boro Hall
 34003022200,4214,Glen Rock-Boro Hall
-34003023100,4161,Anderson Street
-34003023201,4161,Anderson Street
+34003023100,4147,Hackensack Bus Terminal
 34003023202,4175,New Bridge Landing
-34003023303,4161,Anderson Street
-34003023304,4161,Anderson Street
-34003023402,4138,Essex Street
-34003023501,4161,Anderson Street
-34003023502,4138,Essex Street
-34003023602,4138,Essex Street
+34003023501,4147,Hackensack Bus Terminal
+34003023502,4147,Hackensack Bus Terminal
+34003023602,4147,Hackensack Bus Terminal
 34003025100,4112,Teterboro
 34003026200,4237,Hillsdale
 34003027000,4231,Ho-Ho-Kus
@@ -4468,10 +4043,6 @@ geoid,station_id,name
 34005701700,3172,Bordentown
 34007600400,2792,Broadway
 34007600800,2792,Broadway
-34007601000,2897,36th Street
-34007601102,2897,36th Street
-34007601400,2699,Ferry Avenue
-34007601500,2699,Ferry Avenue
 34007601600,2695,South Camden
 34007601700,2695,South Camden
 34007601800,2695,South Camden
@@ -4479,7 +4050,6 @@ geoid,station_id,name
 34007603505,2608,Woodcrest
 34007603800,2633,Westmont
 34007603901,2633,Westmont
-34007604100,2699,Ferry Avenue
 34007604300,2644,Collingswood
 34007604400,2644,Collingswood
 34007606100,2621,Haddonfield
@@ -4491,51 +4061,35 @@ geoid,station_id,name
 34007608901,2576,Atco
 34007610300,2787,Entertainment Center
 34007610400,2792,Broadway
-34007610500,2897,36th Street
 34007610800,3031,Pennsauken–Route 73
 34009020101,2416,Ocean City Transportation Center
 34009020102,2416,Ocean City Transportation Center
 34009021701,2294,Cold Spring
 34009022000,2272,Cape May
 34013000100,3961,Branch Brook Park
-34013000200,3926,Bloomfield Avenue
+34013000200,3961,Branch Brook Park
 34013000300,3961,Branch Brook Park
 34013000400,3961,Branch Brook Park
-34013000500,3926,Bloomfield Avenue
-34013000600,3926,Bloomfield Avenue
-34013000700,3893,Park Avenue
-34013000800,3893,Park Avenue
-34013000900,3861,Orange Street
-34013001000,3861,Orange Street
-34013001100,3821,Warren Street/NJIT
-34013001300,3821,Warren Street/NJIT
-34013001500,3861,Orange Street
-34013001600,3861,Orange Street
-34013001700,3861,Orange Street
+34013001000,3827,Harriet Tubman Square
+34013001100,3827,Harriet Tubman Square
 34013004200,3774,Irvington Bus Terminal
 34013004300,3774,Irvington Bus Terminal
 34013004802,3677,Newark Liberty Airport
-34013006400,3821,Warren Street/NJIT
+34013006400,3803,Military Park
 34013007600,3794,Newark Penn Station
 34013007700,3794,Newark Penn Station
 34013007800,3794,Newark Penn Station
 34013007900,3794,Newark Penn Station
 34013008000,3803,Military Park
 34013008100,3803,Military Park
-34013008200,3821,Warren Street/NJIT
-34013008700,3845,Broad Street Station
-34013008800,3845,Broad Street Station
-34013008900,3845,Broad Street Station
-34013009000,3893,Park Avenue
-34013009100,3893,Park Avenue
-34013009400,3926,Bloomfield Avenue
+34013008800,3827,Harriet Tubman Square
 34013009500,3961,Branch Brook Park
 34013009700,3961,Branch Brook Park
 34013010400,3925,Brick Church
 34013010500,3925,Brick Church
 34013010600,3904,East Orange
 34013010700,3904,East Orange
-34013010800,3893,Park Avenue
+34013010800,3904,East Orange
 34013010900,3904,East Orange
 34013011100,3904,East Orange
 34013011200,3904,East Orange
@@ -4560,19 +4114,10 @@ geoid,station_id,name
 34013015400,3980,Bloomfield
 34013015500,3980,Bloomfield
 34013015600,3980,Bloomfield
-34013015700,3968,Watsessing Avenue
-34013015800,3963,Grove Street
-34013015900,3963,Grove Street
+34013015700,3980,Bloomfield
 34013016000,3991,Glen Ridge
 34013016100,4070,Upper Montclair
-34013016300,4048,Watchung Avenue
-34013016400,4048,Watchung Avenue
-34013016500,4048,Watchung Avenue
-34013016600,4023,Walnut Street
-34013016700,4005,Bay Street
-34013016800,4023,Walnut Street
-34013017000,4005,Bay Street
-34013017100,4005,Bay Street
+34013017100,3991,Glen Ridge
 34013017800,3945,Orange
 34013018200,3945,Orange
 34013018300,3945,Orange
@@ -4589,125 +4134,63 @@ geoid,station_id,name
 34013019900,3783,Maplewood
 34013020200,3772,Millburn
 34013020300,3769,Short Hills
-34013022800,3821,Warren Street/NJIT
-34013022900,3845,Broad Street Station
+34013022900,3827,Harriet Tubman Square
 34013980200,3677,Newark Liberty Airport
-34015501001,2596,Red Bank Avenue
-34017000200,3851,9th Street–Congress Street
-34017000300,3851,9th Street–Congress Street
-34017000500,3851,9th Street–Congress Street
-34017000600,3816,2nd Street
-34017000700,3816,2nd Street
-34017000800,3816,2nd Street
 34017000902,3786,Journal Square Transportation Center
-34017001100,3816,2nd Street
 34017001201,3786,Journal Square Transportation Center
 34017001202,3786,Journal Square Transportation Center
-34017001300,3816,2nd Street
 34017001400,3786,Journal Square Transportation Center
 34017001800,3786,Journal Square Transportation Center
 34017001900,3786,Journal Square Transportation Center
 34017002001,3786,Journal Square Transportation Center
 34017002002,3786,Journal Square Transportation Center
-34017002200,3740,Grove Street
-34017002300,3740,Grove Street
-34017002400,3740,Grove Street
+34017002300,3776,Newport
+34017002400,3776,Newport
 34017002800,3786,Journal Square Transportation Center
 34017002900,3786,Journal Square Transportation Center
 34017003000,3786,Journal Square Transportation Center
 34017003101,3786,Journal Square Transportation Center
 34017003102,3786,Journal Square Transportation Center
-34017003500,3728,Jersey Avenue
-34017004102,3711,Martin Luther King Drive
-34017004103,3711,Martin Luther King Drive
-34017004200,3726,West Side Avenue
-34017004300,3711,Martin Luther King Drive
-34017004400,3711,Martin Luther King Drive
-34017004500,3711,Martin Luther King Drive
 34017004600,3701,Liberty State Park
 34017004700,3701,Liberty State Park
-34017004800,3726,West Side Avenue
-34017004900,3726,West Side Avenue
-34017005200,3726,West Side Avenue
-34017005300,3658,Richard Street
-34017005500,3658,Richard Street
-34017005801,3658,Richard Street
-34017006000,3640,Danforth Avenue
-34017006102,3640,Danforth Avenue
-34017006200,3640,Danforth Avenue
-34017006300,3640,Danforth Avenue
-34017006400,3740,Grove Street
-34017006500,3728,Jersey Avenue
+34017006400,3741,Harborside Financial Center
+34017006500,3701,Liberty State Park
 34017006600,3786,Journal Square Transportation Center
 34017006700,3701,Liberty State Park
-34017006800,3711,Martin Luther King Drive
-34017007001,3740,Grove Street
-34017007002,3740,Grove Street
+34017007001,3776,Newport
+34017007002,3741,Harborside Financial Center
 34017007100,3786,Journal Square Transportation Center
 34017007200,3776,Newport
-34017007300,3728,Jersey Avenue
-34017007400,3729,Exchange Place
-34017007500,3740,Grove Street
-34017007601,3740,Grove Street
-34017007602,3729,Exchange Place
+34017007300,3701,Liberty State Park
+34017007400,3741,Harborside Financial Center
+34017007500,3741,Harborside Financial Center
+34017007601,3741,Harborside Financial Center
+34017007602,3741,Harborside Financial Center
 34017007701,3776,Newport
 34017007702,3776,Newport
 34017007703,3792,Hoboken Terminal
 34017007800,3776,Newport
-34017010200,3584,45th Street
-34017010300,3584,45th Street
-34017010400,3556,34th Street
-34017010500,3584,45th Street
-34017010602,3522,22nd Street
-34017010701,3556,34th Street
-34017010702,3522,22nd Street
-34017010900,3522,22nd Street
-34017011000,3522,22nd Street
-34017011100,3522,22nd Street
-34017011200,3505,8th Street
-34017011300,3505,8th Street
-34017011400,3505,8th Street
-34017011500,3505,8th Street
-34017011600,3505,8th Street
-34017013400,3845,Broad Street Station
+34017013400,3827,Harriet Tubman Square
 34017013600,3806,Harrison
-34017013700,3845,Broad Street Station
+34017013700,3827,Harriet Tubman Square
 34017013800,3806,Harrison
 34017013900,3806,Harrison
-34017014502,3974,Tonnelle Avenue
-34017014600,3974,Tonnelle Avenue
-34017014700,3967,Bergenline Avenue
-34017015500,3967,Bergenline Avenue
-34017015600,3967,Bergenline Avenue
-34017015700,3967,Bergenline Avenue
+34017015700,3955,Port Imperial
 34017015801,3955,Port Imperial
-34017015802,3967,Bergenline Avenue
-34017015900,3967,Bergenline Avenue
-34017016000,3967,Bergenline Avenue
-34017016100,3967,Bergenline Avenue
-34017016200,3967,Bergenline Avenue
-34017016300,3967,Bergenline Avenue
-34017016400,3967,Bergenline Avenue
-34017016600,3967,Bergenline Avenue
-34017017500,3851,9th Street–Congress Street
-34017017700,3851,9th Street–Congress Street
-34017017800,3851,9th Street–Congress Street
+34017015802,3955,Port Imperial
+34017015900,3955,Port Imperial
+34017016100,3955,Port Imperial
+34017016200,3955,Port Imperial
+34017016300,3955,Port Imperial
+34017016400,3955,Port Imperial
 34017017900,3955,Port Imperial
 34017018000,3955,Port Imperial
 34017018100,3955,Port Imperial
 34017018301,3792,Hoboken Terminal
-34017018401,3851,9th Street–Congress Street
-34017018402,3851,9th Street–Congress Street
-34017018501,3851,9th Street–Congress Street
-34017018502,3851,9th Street–Congress Street
-34017018600,3851,9th Street–Congress Street
 34017018701,3792,Hoboken Terminal
-34017018702,3851,9th Street–Congress Street
 34017018800,3792,Hoboken Terminal
-34017018900,3851,9th Street–Congress Street
-34017019000,3816,2nd Street
-34017019100,3816,2nd Street
-34017019200,3816,2nd Street
+34017019100,3792,Hoboken Terminal
+34017019200,3792,Hoboken Terminal
 34017019300,3792,Hoboken Terminal
 34017019400,3792,Hoboken Terminal
 34017020100,3905,Secaucus Junction
@@ -4718,13 +4201,9 @@ geoid,station_id,name
 34019011100,3435,White House
 34019011400,3334,Flemington Station
 34019011600,3292,Bowne Station
-34021000100,3188,Cass Street
-34021000200,3188,Cass Street
-34021000400,3188,Cass Street
-34021000700,3192,Hamilton Avenue
-34021000800,3192,Hamilton Avenue
+34021000700,3195,Trenton
+34021000800,3195,Trenton
 34021000900,3195,Trenton
-34021001000,3192,Hamilton Avenue
 34021001600,3195,Trenton
 34021002000,3195,Trenton
 34021002100,3195,Trenton
@@ -4733,7 +4212,6 @@ geoid,station_id,name
 34021004204,3251,Princeton
 34021004307,3235,Princeton Junction
 34021004501,3251,Princeton
-34021980000,3188,Cass Street
 34023000300,3398,Dunellen
 34023001418,3367,Metropark
 34023001502,3342,Edison
@@ -4753,8 +4231,6 @@ geoid,station_id,name
 34023005100,3330,New Brunswick
 34023005200,3330,New Brunswick
 34023005300,3330,New Brunswick
-34023005500,3326,Jersey Avenue
-34023005601,3326,Jersey Avenue
 34023005602,3330,New Brunswick
 34023007500,3329,South Amboy
 34023007600,3329,South Amboy
@@ -4933,163 +4409,103 @@ geoid,station_id,name
 35049000600,1410,Santa Fe Depot
 35049000700,1410,Santa Fe Depot
 35049001002,1409,South Capitol
-35049001105,1407,Zia Road
 35049001304,1400,Santa Fe County/NM 599
 35049010701,1393,Lamy
 35061970401,1253,Los Lunas
 35061970901,1226,Belen
 36001002500,5286,Albany-Rensselaer
-36005001901,4008,3rd Avenue–138th Street
-36005001902,4001,Brook Avenue
-36005001903,4006,East 143rd Street–Saint Mary’s Street
-36005002300,4008,3rd Avenue–138th Street
-36005002500,4001,Brook Avenue
-36005002701,4001,Brook Avenue
-36005002702,4001,Brook Avenue
-36005002800,4044,Elder Avenue
-36005003100,4006,East 143rd Street–Saint Mary’s Street
-36005003300,4006,East 143rd Street–Saint Mary’s Street
-36005003500,4006,East 143rd Street–Saint Mary’s Street
-36005003700,4006,East 143rd Street–Saint Mary’s Street
-36005003900,4001,Brook Avenue
 36005004001,4056,Parkchester
-36005004100,4001,Brook Avenue
 36005004200,4056,Parkchester
-36005004300,4020,3rd Avenue–149th Street
 36005004400,4056,Parkchester
-36005004800,4044,Elder Avenue
-36005005001,4044,Elder Avenue
-36005005002,4044,Elder Avenue
-36005005100,4026,149th Street–Hostos
-36005005200,4044,Elder Avenue
 36005005300,4093,Morris Heights
-36005005400,4044,Elder Avenue
-36005005600,4044,Elder Avenue
-36005005902,4042,161st Street–Yankee Stadium
-36005006000,4069,East 180th Street
-36005006100,4026,149th Street–Hostos
-36005006200,4044,Elder Avenue
-36005006301,4026,149th Street–Hostos
-36005006302,4042,161st Street–Yankee Stadium
-36005006400,4044,Elder Avenue
-36005006500,4020,3rd Avenue–149th Street
-36005006700,4020,3rd Avenue–149th Street
-36005006800,4044,Elder Avenue
+36005005902,4039,Melrose
+36005006100,4039,Melrose
+36005006302,4039,Melrose
+36005006400,4056,Parkchester
+36005006500,4039,Melrose
+36005006700,4039,Melrose
+36005006800,4056,Parkchester
 36005006900,4039,Melrose
 36005007000,4056,Parkchester
-36005007100,4020,3rd Avenue–149th Street
+36005007100,4039,Melrose
 36005007200,4056,Parkchester
-36005007300,4022,Jackson Avenue
-36005007500,4022,Jackson Avenue
+36005007500,4039,Melrose
 36005007600,4056,Parkchester
-36005007700,4027,Prospect Avenue
+36005007700,4039,Melrose
 36005007800,4056,Parkchester
-36005007900,4027,Prospect Avenue
-36005008300,4027,Prospect Avenue
-36005008500,4027,Prospect Avenue
-36005008700,4027,Prospect Avenue
-36005008900,4029,Hunts Point Avenue
-36005009200,4058,Castle Hill Avenue
-36005009301,4029,Hunts Point Avenue
-36005009600,4066,Westchester Square–East Tremont Avenue
-36005011502,4029,Hunts Point Avenue
-36005011701,4029,Hunts Point Avenue
-36005011900,4029,Hunts Point Avenue
-36005012101,4049,Freeman Street
-36005012102,4041,Whitlock Avenue
-36005012300,4041,Whitlock Avenue
-36005012500,4049,Freeman Street
-36005012701,4041,Whitlock Avenue
-36005012901,4027,Prospect Avenue
-36005013100,4049,Freeman Street
-36005013300,4027,Prospect Avenue
-36005013500,4027,Prospect Avenue
+36005009200,4056,Parkchester
+36005013300,4039,Melrose
+36005013500,4039,Melrose
 36005014100,4039,Melrose
 36005014300,4039,Melrose
 36005014500,4039,Melrose
-36005014900,4049,Freeman Street
-36005015100,4049,Freeman Street
-36005015300,4049,Freeman Street
-36005015500,4064,174th Street
-36005015700,4064,174th Street
-36005015900,4029,Hunts Point Avenue
-36005016100,4064,174th Street
-36005016300,4064,174th Street
+36005014702,4074,174th–175th Streets
+36005016300,4076,Tremont
 36005016500,4076,Tremont
 36005016700,4076,Tremont
-36005016900,4076,Tremont
-36005017100,4079,176th Street
+36005016900,4074,174th–175th Streets
+36005017100,4074,174th–175th Streets
 36005017300,4039,Melrose
 36005017500,4039,Melrose
-36005017701,4059,167th Street
-36005017702,4059,167th Street
-36005017901,4059,167th Street
-36005017902,4059,167th Street
-36005018101,4059,167th Street
-36005018102,4059,167th Street
-36005018301,4042,161st Street–Yankee Stadium
+36005017701,4039,Melrose
+36005017702,4074,174th–175th Streets
+36005017901,4039,Melrose
+36005017902,4074,174th–175th Streets
+36005018101,4039,Melrose
+36005018102,4039,Melrose
+36005018301,4039,Melrose
 36005018302,4039,Melrose
-36005018400,4077,Buhre Avenue
 36005018501,4039,Melrose
-36005018502,4027,Prospect Avenue
-36005018900,4042,161st Street–Yankee Stadium
-36005019300,4059,167th Street
-36005019400,4066,Westchester Square–East Tremont Avenue
-36005019500,4042,161st Street–Yankee Stadium
-36005019700,4059,167th Street
-36005019900,4059,167th Street
-36005020000,4066,Westchester Square–East Tremont Avenue
-36005020100,4059,167th Street
-36005020200,4066,Westchester Square–East Tremont Avenue
-36005020400,4066,Westchester Square–East Tremont Avenue
+36005018502,4039,Melrose
+36005019500,4039,Melrose
+36005019700,4039,Melrose
 36005020501,4093,Morris Heights
 36005020502,4093,Morris Heights
-36005020601,4058,Castle Hill Avenue
-36005020900,4079,176th Street
+36005020601,4056,Parkchester
+36005020900,4074,174th–175th Streets
 36005021001,4056,Parkchester
-36005021002,4058,Castle Hill Avenue
-36005021100,4059,167th Street
+36005021002,4056,Parkchester
 36005021200,4056,Parkchester
-36005021301,4079,176th Street
-36005021302,4059,167th Street
+36005021301,4074,174th–175th Streets
+36005021302,4074,174th–175th Streets
 36005021501,4093,Morris Heights
-36005021502,4079,176th Street
+36005021502,4074,174th–175th Streets
 36005021601,4056,Parkchester
 36005021602,4056,Parkchester
-36005021700,4079,176th Street
-36005021800,4069,East 180th Street
-36005021900,4059,167th Street
-36005022000,4069,East 180th Street
-36005022101,4059,167th Street
-36005022102,4059,167th Street
-36005022200,4058,Castle Hill Avenue
-36005022300,4059,167th Street
-36005022401,4099,Pelham Parkway
-36005022403,4099,Pelham Parkway
+36005021700,4074,174th–175th Streets
+36005021800,4056,Parkchester
+36005021900,4074,174th–175th Streets
+36005022000,4082,Bronx Park East
+36005022101,4074,174th–175th Streets
+36005022102,4074,174th–175th Streets
+36005022200,4056,Parkchester
+36005022300,4074,174th–175th Streets
+36005022401,4082,Bronx Park East
+36005022403,4094,Morris Park
 36005022404,4082,Bronx Park East
-36005022500,4079,176th Street
-36005022701,4079,176th Street
-36005022702,4079,176th Street
-36005022703,4079,176th Street
+36005022500,4074,174th–175th Streets
+36005022701,4074,174th–175th Streets
+36005022702,4074,174th–175th Streets
+36005022703,4074,174th–175th Streets
 36005022800,4094,Morris Park
-36005022901,4079,176th Street
-36005022902,4079,176th Street
+36005022901,4074,174th–175th Streets
+36005022902,4074,174th–175th Streets
 36005023000,4082,Bronx Park East
 36005023100,4076,Tremont
 36005023200,4082,Bronx Park East
-36005023301,4079,176th Street
+36005023301,4074,174th–175th Streets
 36005023302,4076,Tremont
 36005023501,4097,182nd–183rd Streets
 36005023502,4097,182nd–183rd Streets
 36005023600,4082,Bronx Park East
-36005023702,4109,Fordham Road
-36005023703,4109,Fordham Road
+36005023702,4097,182nd–183rd Streets
+36005023703,4097,182nd–183rd Streets
 36005023704,4097,182nd–183rd Streets
 36005023800,4082,Bronx Park East
-36005023900,4109,Fordham Road
-36005024000,4069,East 180th Street
-36005024100,4092,Burnside Avenue
-36005024300,4092,Burnside Avenue
+36005023900,4097,182nd–183rd Streets
+36005024000,4082,Bronx Park East
+36005024100,4097,182nd–183rd Streets
+36005024300,4074,174th–175th Streets
 36005024400,4094,Morris Park
 36005024501,4093,Morris Heights
 36005024502,4093,Morris Heights
@@ -5098,164 +4514,104 @@ geoid,station_id,name
 36005024800,4094,Morris Park
 36005024900,4108,University Heights
 36005025000,4094,Morris Park
-36005025100,4092,Burnside Avenue
+36005025100,4097,182nd–183rd Streets
 36005025200,4094,Morris Park
-36005025300,4109,Fordham Road
+36005025300,4097,182nd–183rd Streets
 36005025400,4094,Morris Park
 36005025500,4108,University Heights
-36005025600,4066,Westchester Square–East Tremont Avenue
 36005025700,4108,University Heights
 36005026100,4108,University Heights
-36005026300,4109,Fordham Road
-36005026400,4077,Buhre Avenue
-36005026500,4118,Kingsbridge Road
-36005026601,4077,Buhre Avenue
-36005026602,4077,Buhre Avenue
-36005026701,4118,Kingsbridge Road
-36005026702,4118,Kingsbridge Road
+36005026300,4108,University Heights
+36005026500,4097,182nd–183rd Streets
+36005026601,4090,Pelham Bay Park
+36005026602,4090,Pelham Bay Park
+36005026701,4132,Marble Hill
+36005026702,4132,Marble Hill
 36005026900,4108,University Heights
-36005027300,4141,231st Street
-36005027401,4077,Buhre Avenue
+36005027300,4132,Marble Hill
 36005027600,4090,Pelham Bay Park
-36005027700,4141,231st Street
-36005027900,4141,231st Street
-36005028100,4143,Mosholu Parkway
-36005028300,4141,231st Street
-36005028400,4066,Westchester Square–East Tremont Avenue
-36005028500,4159,Van Cortlandt Park–242nd Street
-36005028600,4066,Westchester Square–East Tremont Avenue
-36005028700,4141,231st Street
-36005028800,4103,Pelham Parkway
-36005028900,4141,231st Street
+36005027700,4132,Marble Hill
+36005028100,4156,Woodlawn
+36005028300,4132,Marble Hill
+36005028400,4090,Pelham Bay Park
+36005028700,4132,Marble Hill
+36005028800,4094,Morris Park
+36005028900,4132,Marble Hill
 36005029301,4139,Spuyten Duyvil
 36005029302,4139,Spuyten Duyvil
-36005029500,4141,231st Street
-36005029600,4103,Pelham Parkway
-36005029700,4141,231st Street
+36005029700,4139,Spuyten Duyvil
 36005030000,4090,Pelham Bay Park
 36005030100,4139,Spuyten Duyvil
 36005030201,4090,Pelham Bay Park
-36005030701,4159,Van Cortlandt Park–242nd Street
 36005030900,4171,Riverdale
 36005031000,4090,Pelham Bay Park
-36005031200,4125,Gun Hill Road
-36005031400,4125,Gun Hill Road
-36005031600,4103,Pelham Parkway
-36005031800,4103,Pelham Parkway
+36005031800,4094,Morris Park
 36005031900,4171,Riverdale
 36005032300,4171,Riverdale
-36005032400,4103,Pelham Parkway
-36005032600,4103,Pelham Parkway
-36005032800,4114,Allerton Avenue
-36005033000,4114,Allerton Avenue
-36005033201,4099,Pelham Parkway
-36005033202,4114,Allerton Avenue
+36005032400,4094,Morris Park
+36005032600,4094,Morris Park
+36005032800,4094,Morris Park
+36005033000,4094,Morris Park
+36005033201,4094,Morris Park
 36005033400,4082,Bronx Park East
-36005033500,4159,Van Cortlandt Park–242nd Street
-36005033601,4114,Allerton Avenue
-36005033602,4126,Burke Avenue
 36005033700,4171,Riverdale
-36005033801,4114,Allerton Avenue
-36005033802,4126,Burke Avenue
-36005034000,4114,Allerton Avenue
-36005034200,4126,Burke Avenue
-36005034400,4126,Burke Avenue
-36005034800,4125,Gun Hill Road
-36005035000,4125,Gun Hill Road
-36005035100,4159,Van Cortlandt Park–242nd Street
-36005035600,4125,Gun Hill Road
-36005035800,4125,Gun Hill Road
-36005035900,4064,174th Street
-36005036000,4125,Gun Hill Road
-36005036100,4069,East 180th Street
-36005036300,4064,174th Street
-36005036400,4125,Gun Hill Road
-36005036501,4064,174th Street
-36005036502,4064,174th Street
-36005036700,4064,174th Street
-36005036800,4136,Gun Hill Road
+36005036502,4076,Tremont
+36005036700,4076,Tremont
 36005036901,4076,Tremont
 36005036902,4076,Tremont
-36005037000,4126,Burke Avenue
 36005037100,4076,Tremont
-36005037200,4126,Burke Avenue
 36005037300,4076,Tremont
-36005037400,4126,Burke Avenue
 36005037504,4076,Tremont
-36005037600,4126,Burke Avenue
-36005037800,4136,Gun Hill Road
 36005037900,4076,Tremont
-36005038000,4136,Gun Hill Road
 36005038100,4097,182nd–183rd Streets
-36005038200,4136,Gun Hill Road
 36005038301,4097,182nd–183rd Streets
 36005038303,4097,182nd–183rd Streets
 36005038304,4107,Fordham
 36005038500,4107,Fordham
-36005038600,4142,Baychester Avenue
 36005038700,4107,Fordham
-36005038800,4136,Gun Hill Road
 36005038900,4107,Fordham
-36005039000,4136,Gun Hill Road
 36005039100,4107,Fordham
-36005039200,4157,225th Street
 36005039300,4107,Fordham
-36005039400,4157,225th Street
+36005039400,4163,Woodlawn
 36005039500,4076,Tremont
-36005039600,4157,225th Street
 36005039700,4107,Fordham
-36005039800,4157,225th Street
 36005039901,4107,Fordham
 36005039902,4107,Fordham
-36005040100,4109,Fordham Road
-36005040302,4118,Kingsbridge Road
-36005040303,4118,Kingsbridge Road
-36005040304,4118,Kingsbridge Road
-36005040400,4157,225th Street
-36005040501,4118,Kingsbridge Road
+36005040100,4107,Fordham
+36005040302,4107,Fordham
+36005040303,4107,Fordham
+36005040304,4107,Fordham
+36005040501,4107,Fordham
 36005040502,4107,Fordham
-36005040600,4157,225th Street
-36005040701,4127,Bedford Park Boulevard
-36005040702,4127,Bedford Park Boulevard
-36005040800,4157,225th Street
-36005040900,4143,Mosholu Parkway
-36005041100,4127,Bedford Park Boulevard
-36005041300,4127,Bedford Park Boulevard
-36005041400,4169,Wakefield–241st Street
+36005040600,4163,Woodlawn
+36005040701,4117,Botanical Garden
+36005040702,4117,Botanical Garden
+36005040800,4163,Woodlawn
+36005041100,4117,Botanical Garden
+36005041300,4117,Botanical Garden
+36005041400,4172,Wakefield
 36005041500,4117,Botanical Garden
-36005041800,4166,Nereid Avenue
-36005041900,4143,Mosholu Parkway
-36005042000,4160,233rd Street
-36005042100,4143,Mosholu Parkway
-36005042200,4160,233rd Street
-36005042300,4131,Norwood–205th Street
-36005042400,4160,233rd Street
+36005041800,4163,Woodlawn
+36005041900,4117,Botanical Garden
+36005042000,4163,Woodlawn
+36005042100,4156,Woodlawn
+36005042200,4163,Woodlawn
+36005042300,4156,Woodlawn
 36005042500,4117,Botanical Garden
-36005042600,4158,Eastchester–Dyre Avenue
-36005042800,4160,233rd Street
-36005042901,4131,Norwood–205th Street
-36005042902,4131,Norwood–205th Street
-36005043000,4160,233rd Street
+36005042901,4117,Botanical Garden
+36005042902,4156,Woodlawn
+36005043000,4163,Woodlawn
 36005043101,4156,Woodlawn
-36005043102,4136,Gun Hill Road
-36005043400,4169,Wakefield–241st Street
-36005043501,4136,Gun Hill Road
+36005043102,4156,Woodlawn
+36005043400,4163,Woodlawn
+36005043501,4163,Woodlawn
 36005043502,4156,Woodlawn
-36005043600,4169,Wakefield–241st Street
-36005044200,4169,Wakefield–241st Street
-36005044400,4169,Wakefield–241st Street
-36005044800,4169,Wakefield–241st Street
-36005045101,4166,Nereid Avenue
-36005045102,4166,Nereid Avenue
-36005045600,4158,Eastchester–Dyre Avenue
-36005045800,4142,Baychester Avenue
-36005046000,4142,Baychester Avenue
-36005046206,4142,Baychester Avenue
-36005046207,4142,Baychester Avenue
-36005046208,4142,Baychester Avenue
-36005046209,4142,Baychester Avenue
-36005048401,4158,Eastchester–Dyre Avenue
-36005048402,4158,Eastchester–Dyre Avenue
+36005043600,4163,Woodlawn
+36005044200,4172,Wakefield
+36005044901,4163,Woodlawn
+36005044902,4163,Woodlawn
+36005045101,4163,Woodlawn
+36005045102,4163,Woodlawn
 36015010500,4924,Sullivans Railroad
 36019100102,5590,Rouses Point
 36019103100,5491,Plattsburgh
@@ -5276,13 +4632,10 @@ geoid,station_id,name
 36029002502,5317,Allen/Medical Campus
 36029003100,5317,Allen/Medical Campus
 36029003301,5323,Delavan/Canisius College
-36029004002,5325,Amherst Street
-36029004003,5325,Amherst Street
-36029004500,5325,Amherst Street
+36029004500,5327,LaSalle
 36029004601,5329,University
 36029004701,5327,LaSalle
 36029004702,5327,LaSalle
-36029005201,5325,Amherst Street
 36029005202,5323,Delavan/Canisius College
 36029005300,5323,Delavan/Canisius College
 36029006602,5322,Utica
@@ -5302,527 +4655,234 @@ geoid,station_id,name
 36031961201,5439,Ticonderoga
 36033951100,5472,Tupper Lake
 36043011502,5434,Thendara Station
-36047000100,3655,Clark Street
-36047000200,3497,45th Street
-36047000301,3655,Clark Street
-36047000501,3655,Clark Street
-36047000502,3655,Clark Street
-36047000700,3655,Clark Street
-36047000900,3638,Jay Street–MetroTech
-36047001100,3638,Jay Street–MetroTech
-36047001300,3668,York Street
-36047001501,3638,Jay Street–MetroTech
-36047001502,3638,Jay Street–MetroTech
-36047001801,3518,25th Street
-36047001802,3506,36th Street
-36047001803,3497,45th Street
-36047001804,3480,59th Street
-36047002000,3497,45th Street
-36047002100,3668,York Street
-36047002200,3480,59th Street
-36047002300,3668,York Street
-36047002901,3638,Jay Street–MetroTech
-36047003000,3465,Bay Ridge Avenue
-36047003101,3638,Jay Street–MetroTech
-36047003102,3608,Atlantic Avenue–Barclays Center
-36047003300,3608,Atlantic Avenue–Barclays Center
-36047003400,3465,Bay Ridge Avenue
-36047003500,3608,Atlantic Avenue–Barclays Center
-36047003600,3465,Bay Ridge Avenue
-36047003700,3638,Jay Street–MetroTech
-36047003800,3458,77th Street
-36047003900,3608,Atlantic Avenue–Barclays Center
-36047004100,3615,Bergen Street
-36047004300,3615,Bergen Street
-36047004400,3458,77th Street
-36047004500,3615,Bergen Street
-36047004600,3447,86th Street
-36047004700,3594,Carroll Street
-36047004900,3615,Bergen Street
-36047005000,3447,86th Street
-36047005100,3594,Carroll Street
-36047005201,3447,86th Street
-36047005202,3436,Bay Ridge–95th Street
-36047005400,3436,Bay Ridge–95th Street
-36047005601,3436,Bay Ridge–95th Street
-36047005602,3436,Bay Ridge–95th Street
-36047005800,3436,Bay Ridge–95th Street
-36047005900,3594,Carroll Street
-36047006000,3447,86th Street
-36047006200,3447,86th Street
-36047006300,3594,Carroll Street
-36047006400,3458,77th Street
-36047006500,3594,Carroll Street
-36047006600,3458,77th Street
-36047006700,3594,Carroll Street
-36047006800,3465,Bay Ridge Avenue
-36047006901,3615,Bergen Street
-36047006902,3615,Bergen Street
-36047007000,3465,Bay Ridge Avenue
-36047007100,3615,Bergen Street
-36047007200,3480,59th Street
-36047007400,3480,59th Street
-36047007500,3594,Carroll Street
-36047007600,3480,59th Street
-36047007700,3594,Carroll Street
-36047007800,3497,45th Street
-36047008000,3497,45th Street
-36047008200,3497,45th Street
-36047008400,3506,36th Street
-36047008500,3594,Carroll Street
-36047008600,3497,45th Street
-36047008800,3506,36th Street
-36047009001,3491,9th Avenue
-36047009002,3491,9th Avenue
-36047009201,3491,9th Avenue
-36047009202,3491,9th Avenue
-36047009401,3491,9th Avenue
-36047009402,3491,9th Avenue
-36047009600,3497,45th Street
-36047009800,3497,45th Street
-36047010000,3480,59th Street
-36047010100,3518,25th Street
-36047010200,3468,8th Avenue
-36047010401,3468,8th Avenue
-36047010402,3468,8th Avenue
-36047010601,3468,8th Avenue
-36047010602,3468,8th Avenue
-36047010801,3497,45th Street
-36047010802,3469,50th Street
-36047011000,3491,9th Avenue
-36047011200,3491,9th Avenue
-36047011400,3469,50th Street
-36047011600,3460,Fort Hamilton Parkway
-36047011700,3552,4th Avenue
-36047011800,3468,8th Avenue
-36047011901,3579,Union Street
+36047000100,3641,Borough Hall
+36047000301,3641,Borough Hall
+36047000501,3641,Borough Hall
+36047000502,3641,Borough Hall
+36047000700,3641,Borough Hall
+36047000900,3641,Borough Hall
+36047001100,3641,Borough Hall
+36047001300,3641,Borough Hall
+36047001501,3641,Borough Hall
+36047001502,3623,Hoyt–Schermerhorn Streets
+36047001801,3561,Smith–9th Streets
+36047002300,3641,Borough Hall
+36047002901,3623,Hoyt–Schermerhorn Streets
+36047003101,3623,Hoyt–Schermerhorn Streets
+36047003102,3610,Atlantic Terminal
+36047003300,3623,Hoyt–Schermerhorn Streets
+36047003500,3610,Atlantic Terminal
+36047003700,3623,Hoyt–Schermerhorn Streets
+36047003900,3610,Atlantic Terminal
+36047004100,3623,Hoyt–Schermerhorn Streets
+36047004300,3623,Hoyt–Schermerhorn Streets
+36047004500,3641,Borough Hall
+36047004700,3641,Borough Hall
+36047004900,3641,Borough Hall
+36047005302,3561,Smith–9th Streets
+36047005900,3561,Smith–9th Streets
+36047006300,3561,Smith–9th Streets
+36047006500,3561,Smith–9th Streets
+36047006700,3623,Hoyt–Schermerhorn Streets
+36047006901,3623,Hoyt–Schermerhorn Streets
+36047006902,3623,Hoyt–Schermerhorn Streets
+36047007100,3623,Hoyt–Schermerhorn Streets
+36047007500,3561,Smith–9th Streets
+36047007700,3561,Smith–9th Streets
+36047008500,3561,Smith–9th Streets
+36047011700,3561,Smith–9th Streets
+36047011901,3561,Smith–9th Streets
 36047011902,3561,Smith–9th Streets
-36047012000,3468,8th Avenue
-36047012100,3552,4th Avenue
-36047012200,3480,59th Street
-36047012600,3465,Bay Ridge Avenue
-36047012700,3608,Atlantic Avenue–Barclays Center
-36047012801,3468,8th Avenue
-36047012901,3608,Atlantic Avenue–Barclays Center
-36047012902,3608,Atlantic Avenue–Barclays Center
-36047013000,3465,Bay Ridge Avenue
-36047013100,3579,Union Street
-36047013200,3468,8th Avenue
-36047013300,3579,Union Street
-36047013400,3458,77th Street
-36047013500,3579,Union Street
-36047013600,3458,77th Street
-36047013700,3552,4th Avenue
-36047013800,3447,86th Street
-36047013900,3552,4th Avenue
-36047014000,3447,86th Street
-36047014101,3552,4th Avenue
-36047014102,3552,4th Avenue
-36047014200,3447,86th Street
-36047014300,3518,25th Street
-36047014500,3518,25th Street
-36047014700,3518,25th Street
-36047014800,3432,79th Street
-36047014901,3517,15th Street–Prospect Park
-36047014902,3517,15th Street–Prospect Park
-36047015000,3432,79th Street
-36047015100,3537,7th Avenue
-36047015200,3436,Bay Ridge–95th Street
-36047015300,3537,7th Avenue
-36047015500,3537,7th Avenue
-36047015700,3578,7th Avenue
-36047015900,3578,7th Avenue
-36047016000,3447,86th Street
-36047016100,3578,7th Avenue
-36047016200,3436,Bay Ridge–95th Street
-36047016300,3578,7th Avenue
-36047016400,3436,Bay Ridge–95th Street
-36047016500,3537,7th Avenue
-36047016600,3447,86th Street
-36047016700,3517,15th Street–Prospect Park
-36047016900,3517,15th Street–Prospect Park
-36047017000,3432,79th Street
-36047017100,3517,15th Street–Prospect Park
-36047017200,3432,79th Street
-36047017400,3423,18th Avenue
-36047017500,3491,9th Avenue
-36047017600,3423,18th Avenue
-36047017700,3517,15th Street–Prospect Park
-36047017800,3423,18th Avenue
+36047012100,3561,Smith–9th Streets
+36047012700,3610,Atlantic Terminal
+36047012901,3610,Atlantic Terminal
+36047012902,3610,Atlantic Terminal
+36047013100,3567,Grand Army Plaza
+36047013300,3567,Grand Army Plaza
+36047013500,3561,Smith–9th Streets
+36047013700,3561,Smith–9th Streets
+36047013900,3561,Smith–9th Streets
+36047014101,3561,Smith–9th Streets
+36047014102,3561,Smith–9th Streets
+36047014300,3561,Smith–9th Streets
+36047015300,3567,Grand Army Plaza
+36047015500,3567,Grand Army Plaza
+36047015700,3567,Grand Army Plaza
+36047015900,3567,Grand Army Plaza
+36047016100,3567,Grand Army Plaza
+36047016300,3567,Grand Army Plaza
+36047016500,3567,Grand Army Plaza
+36047017700,3525,Prospect Park
 36047017900,3605,Clinton–Washington Avenues
-36047018000,3423,18th Avenue
-36047018100,3608,Atlantic Avenue–Barclays Center
-36047018200,3432,79th Street
-36047018300,3608,Atlantic Avenue–Barclays Center
-36047018400,3432,79th Street
-36047018501,3638,Jay Street–MetroTech
-36047018600,3432,79th Street
-36047018800,3432,79th Street
-36047019000,3442,71st Street
+36047018100,3610,Atlantic Terminal
+36047018300,3610,Atlantic Terminal
+36047018501,3623,Hoyt–Schermerhorn Streets
 36047019100,3629,Bedford–Nostrand Avenues
-36047019200,3448,New Utrecht Avenue
 36047019300,3629,Bedford–Nostrand Avenues
-36047019400,3448,New Utrecht Avenue
 36047019500,3605,Clinton–Washington Avenues
-36047019600,3448,New Utrecht Avenue
 36047019700,3605,Clinton–Washington Avenues
-36047019800,3442,71st Street
 36047019900,3605,Clinton–Washington Avenues
-36047020000,3442,71st Street
 36047020100,3605,Clinton–Washington Avenues
-36047020200,3460,Fort Hamilton Parkway
 36047020300,3605,Clinton–Washington Avenues
-36047020400,3460,Fort Hamilton Parkway
-36047020500,3578,7th Avenue
-36047020600,3460,Fort Hamilton Parkway
-36047020700,3578,7th Avenue
-36047020800,3460,Fort Hamilton Parkway
-36047021000,3460,Fort Hamilton Parkway
-36047021200,3460,Fort Hamilton Parkway
-36047021300,3554,Franklin Avenue-Medgar Evers College
-36047021400,3460,Fort Hamilton Parkway
-36047021500,3554,Franklin Avenue-Medgar Evers College
-36047021600,3460,Fort Hamilton Parkway
-36047021700,3554,Franklin Avenue-Medgar Evers College
-36047021800,3469,50th Street
-36047021900,3554,Franklin Avenue-Medgar Evers College
-36047022000,3469,50th Street
-36047022100,3589,Nostrand Avenue
-36047022200,3469,50th Street
-36047022400,3469,50th Street
-36047022600,3486,Church Avenue
-36047022700,3589,Nostrand Avenue
-36047022800,3470,Ditmas Avenue
+36047020500,3567,Grand Army Plaza
+36047020700,3567,Grand Army Plaza
+36047021300,3553,Botanic Garden
+36047021500,3553,Botanic Garden
+36047021700,3553,Botanic Garden
+36047021900,3553,Botanic Garden
+36047022100,3553,Botanic Garden
+36047022700,3605,Clinton–Washington Avenues
 36047022900,3629,Bedford–Nostrand Avenues
-36047023000,3470,Ditmas Avenue
 36047023100,3605,Clinton–Washington Avenues
-36047023200,3470,Ditmas Avenue
 36047023300,3629,Bedford–Nostrand Avenues
-36047023400,3469,50th Street
 36047023500,3629,Bedford–Nostrand Avenues
-36047023600,3469,50th Street
-36047023800,3469,50th Street
-36047024000,3448,New Utrecht Avenue
 36047024100,3629,Bedford–Nostrand Avenues
-36047024200,3448,New Utrecht Avenue
 36047024300,3629,Bedford–Nostrand Avenues
-36047024400,3443,18th Avenue
-36047024500,3589,Nostrand Avenue
-36047024600,3443,18th Avenue
-36047024700,3589,Nostrand Avenue
-36047024800,3443,18th Avenue
-36047024900,3589,Nostrand Avenue
-36047025000,3448,New Utrecht Avenue
+36047024500,3629,Bedford–Nostrand Avenues
+36047024700,3592,Kingston–Throop Avenues
+36047024900,3592,Kingston–Throop Avenues
 36047025100,3629,Bedford–Nostrand Avenues
-36047025200,3443,18th Avenue
 36047025300,3646,Myrtle–Willoughby Avenues
-36047025400,3430,Bay Parkway
-36047025500,3663,Flushing Avenue
-36047025600,3430,Bay Parkway
-36047025700,3663,Flushing Avenue
-36047025800,3430,Bay Parkway
+36047025500,3646,Myrtle–Willoughby Avenues
+36047025700,3646,Myrtle–Willoughby Avenues
 36047025901,3646,Myrtle–Willoughby Avenues
 36047025902,3646,Myrtle–Willoughby Avenues
-36047026000,3443,18th Avenue
 36047026100,3646,Myrtle–Willoughby Avenues
-36047026200,3442,71st Street
 36047026300,3629,Bedford–Nostrand Avenues
-36047026400,3432,79th Street
 36047026500,3629,Bedford–Nostrand Avenues
-36047026600,3430,Bay Parkway
-36047026700,3589,Nostrand Avenue
-36047026800,3430,Bay Parkway
-36047026900,3589,Nostrand Avenue
-36047027000,3415,Bay Parkway
-36047027100,3587,Utica Avenue
-36047027200,3423,18th Avenue
-36047027300,3587,Utica Avenue
-36047027400,3432,79th Street
-36047027500,3587,Utica Avenue
-36047027600,3432,79th Street
-36047027700,3642,Kosciuszko Street
-36047027800,3423,18th Avenue
-36047027900,3653,Myrtle Avenue
-36047028000,3423,18th Avenue
-36047028100,3653,Myrtle Avenue
-36047028200,3423,18th Avenue
-36047028300,3653,Myrtle Avenue
-36047028400,3423,18th Avenue
-36047028501,3662,Flushing Avenue
-36047028502,3662,Flushing Avenue
-36047028600,3415,Bay Parkway
-36047028700,3653,Myrtle Avenue
-36047028800,3415,Bay Parkway
-36047028900,3642,Kosciuszko Street
-36047029000,3415,Bay Parkway
-36047029100,3642,Kosciuszko Street
-36047029200,3415,Bay Parkway
-36047029300,3642,Kosciuszko Street
-36047029400,3415,Bay Parkway
-36047029500,3587,Utica Avenue
-36047029600,3415,Bay Parkway
-36047029700,3587,Utica Avenue
-36047029800,3410,25th Avenue
-36047029900,3586,Ralph Avenue
-36047030000,3410,25th Avenue
-36047030100,3586,Ralph Avenue
-36047030200,3410,25th Avenue
-36047030300,3586,Ralph Avenue
-36047030400,3410,25th Avenue
-36047030500,3554,Franklin Avenue-Medgar Evers College
-36047030600,3393,Bay 50th Street
-36047030700,3586,Ralph Avenue
-36047030800,3393,Bay 50th Street
-36047030900,3587,Utica Avenue
-36047031100,3587,Utica Avenue
-36047031300,3589,Nostrand Avenue
-36047031401,3393,Bay 50th Street
-36047031402,3393,Bay 50th Street
-36047031500,3589,Nostrand Avenue
-36047031701,3551,Nostrand Avenue
-36047031702,3551,Nostrand Avenue
-36047031900,3551,Nostrand Avenue
-36047032100,3551,Nostrand Avenue
-36047032300,3551,Nostrand Avenue
-36047032500,3554,Franklin Avenue-Medgar Evers College
+36047026700,3592,Kingston–Throop Avenues
+36047026900,3592,Kingston–Throop Avenues
+36047027100,3592,Kingston–Throop Avenues
+36047027300,3592,Kingston–Throop Avenues
+36047027500,3592,Kingston–Throop Avenues
+36047027700,3592,Kingston–Throop Avenues
+36047027900,3646,Myrtle–Willoughby Avenues
+36047028100,3646,Myrtle–Willoughby Avenues
+36047028300,3646,Myrtle–Willoughby Avenues
+36047028501,3646,Myrtle–Willoughby Avenues
+36047028502,3646,Myrtle–Willoughby Avenues
+36047028700,3646,Myrtle–Willoughby Avenues
+36047029300,3592,Kingston–Throop Avenues
+36047029500,3592,Kingston–Throop Avenues
+36047029700,3592,Kingston–Throop Avenues
+36047030100,3585,Broadway Junction
+36047030500,3553,Botanic Garden
+36047030900,3592,Kingston–Throop Avenues
+36047031100,3592,Kingston–Throop Avenues
+36047031300,3592,Kingston–Throop Avenues
+36047031500,3592,Kingston–Throop Avenues
+36047031701,3553,Botanic Garden
+36047031702,3553,Botanic Garden
+36047031900,3553,Botanic Garden
+36047032100,3553,Botanic Garden
+36047032300,3553,Botanic Garden
+36047032500,3553,Botanic Garden
 36047032700,3525,Prospect Park
-36047032900,3528,Sterling Street
-36047033100,3528,Sterling Street
-36047033300,3549,Kingston Avenue
-36047033500,3549,Kingston Avenue
-36047033701,3549,Kingston Avenue
-36047033702,3549,Kingston Avenue
-36047033900,3549,Kingston Avenue
-36047034100,3549,Kingston Avenue
-36047034300,3549,Kingston Avenue
-36047034500,3547,Crown Heights–Utica Avenue
-36047034700,3547,Crown Heights–Utica Avenue
-36047034800,3380,Neptune Avenue
-36047034901,3547,Crown Heights–Utica Avenue
-36047034902,3547,Crown Heights–Utica Avenue
-36047035000,3375,Coney Island–Stillwell Avenue
-36047035101,3547,Crown Heights–Utica Avenue
-36047035102,3547,Crown Heights–Utica Avenue
-36047035200,3374,Ocean Parkway
-36047035301,3547,Crown Heights–Utica Avenue
-36047035302,3547,Crown Heights–Utica Avenue
-36047035400,3380,Neptune Avenue
-36047035500,3547,Crown Heights–Utica Avenue
-36047035601,3380,Neptune Avenue
-36047035602,3374,Ocean Parkway
-36047035701,3547,Crown Heights–Utica Avenue
-36047035702,3533,Sutter Avenue–Rutland Road
-36047035900,3533,Sutter Avenue–Rutland Road
-36047036001,3374,Ocean Parkway
+36047032900,3525,Prospect Park
+36047033701,3592,Kingston–Throop Avenues
+36047033900,3592,Kingston–Throop Avenues
+36047034100,3592,Kingston–Throop Avenues
+36047034300,3592,Kingston–Throop Avenues
+36047034500,3592,Kingston–Throop Avenues
+36047035301,3592,Kingston–Throop Avenues
+36047035400,3376,Brighton Beach
+36047035601,3376,Brighton Beach
+36047035602,3376,Brighton Beach
+36047036001,3376,Brighton Beach
 36047036002,3376,Brighton Beach
-36047036100,3533,Sutter Avenue–Rutland Road
-36047036200,3374,Ocean Parkway
-36047036300,3586,Ralph Avenue
-36047036400,3374,Ocean Parkway
+36047036200,3376,Brighton Beach
+36047036400,3376,Brighton Beach
 36047036501,3585,Broadway Junction
 36047036502,3585,Broadway Junction
 36047036600,3376,Brighton Beach
 36047036700,3585,Broadway Junction
-36047036900,3604,Chauncey Street
+36047036900,3585,Broadway Junction
 36047037000,3389,Sheepshead Bay
-36047037100,3604,Chauncey Street
-36047037300,3604,Chauncey Street
-36047037401,3380,Neptune Avenue
-36047037402,3380,Neptune Avenue
-36047037500,3628,Gates Avenue
-36047037700,3586,Ralph Avenue
-36047037900,3586,Ralph Avenue
-36047038100,3586,Ralph Avenue
-36047038200,3393,Bay 50th Street
-36047038300,3628,Gates Avenue
-36047038500,3628,Gates Avenue
-36047038600,3409,Avenue U
-36047038700,3642,Kosciuszko Street
-36047038800,3409,Avenue U
-36047038900,3662,Flushing Avenue
-36047039000,3412,Avenue U
-36047039100,3662,Flushing Avenue
-36047039200,3412,Avenue U
-36047039300,3642,Kosciuszko Street
-36047039400,3412,Avenue U
-36047039500,3642,Kosciuszko Street
-36047039600,3417,Kings Highway
-36047039700,3628,Gates Avenue
-36047039800,3409,Avenue U
-36047039900,3628,Gates Avenue
-36047040000,3409,Avenue U
-36047040100,3604,Chauncey Street
-36047040200,3410,25th Avenue
-36047040300,3604,Chauncey Street
-36047040400,3410,25th Avenue
+36047037100,3585,Broadway Junction
+36047037300,3585,Broadway Junction
+36047037401,3389,Sheepshead Bay
+36047038900,3646,Myrtle–Willoughby Avenues
+36047039000,3389,Sheepshead Bay
+36047039900,3661,Myrtle–Wyckoff Avenues
+36047040100,3585,Broadway Junction
+36047040300,3585,Broadway Junction
 36047040500,3585,Broadway Junction
-36047040600,3409,Avenue U
-36047040700,3624,Wilson Avenue
-36047040800,3418,Kings Highway
-36047040900,3624,Wilson Avenue
-36047041000,3417,Kings Highway
-36047041100,3624,Wilson Avenue
-36047041200,3417,Kings Highway
-36047041300,3624,Wilson Avenue
-36047041401,3417,Kings Highway
-36047041402,3417,Kings Highway
-36047041500,3628,Gates Avenue
-36047041600,3412,Avenue U
-36047041700,3628,Gates Avenue
-36047041800,3426,Kings Highway
-36047041900,3628,Gates Avenue
-36047042000,3426,Kings Highway
-36047042100,3642,Kosciuszko Street
-36047042200,3427,Avenue P
-36047042300,3642,Kosciuszko Street
-36047042400,3427,Avenue P
-36047042500,3684,Morgan Avenue
-36047042600,3418,Kings Highway
-36047042700,3684,Morgan Avenue
-36047042800,3418,Kings Highway
-36047042900,3676,DeKalb Avenue
-36047043000,3430,Bay Parkway
-36047043100,3676,DeKalb Avenue
-36047043200,3430,Bay Parkway
+36047040700,3585,Broadway Junction
+36047040900,3661,Myrtle–Wyckoff Avenues
+36047041100,3585,Broadway Junction
+36047041300,3661,Myrtle–Wyckoff Avenues
+36047041500,3661,Myrtle–Wyckoff Avenues
+36047041700,3661,Myrtle–Wyckoff Avenues
+36047041900,3661,Myrtle–Wyckoff Avenues
+36047042100,3661,Myrtle–Wyckoff Avenues
+36047042900,3661,Myrtle–Wyckoff Avenues
+36047043100,3661,Myrtle–Wyckoff Avenues
 36047043300,3661,Myrtle–Wyckoff Avenues
-36047043400,3427,Avenue P
 36047043500,3661,Myrtle–Wyckoff Avenues
-36047043600,3430,Bay Parkway
-36047043700,3650,Halsey Street
-36047043800,3427,Avenue P
+36047043700,3661,Myrtle–Wyckoff Avenues
 36047043900,3661,Myrtle–Wyckoff Avenues
-36047044000,3433,Avenue N
 36047044100,3661,Myrtle–Wyckoff Avenues
-36047044200,3439,Avenue M
-36047044300,3676,DeKalb Avenue
-36047044400,3433,Avenue N
-36047044500,3676,DeKalb Avenue
-36047044600,3433,Avenue N
-36047044700,3676,DeKalb Avenue
-36047044800,3444,Bay Parkway
-36047044901,3727,Graham Avenue
-36047045000,3444,Bay Parkway
-36047045200,3444,Bay Parkway
-36047045300,3684,Morgan Avenue
-36047045400,3439,Avenue M
-36047045600,3449,Avenue J
-36047045800,3459,18th Avenue
+36047044300,3661,Myrtle–Wyckoff Avenues
+36047044500,3661,Myrtle–Wyckoff Avenues
+36047045600,3467,Newkirk Plaza
+36047045800,3467,Newkirk Plaza
 36047046000,3467,Newkirk Plaza
-36047046201,3459,18th Avenue
-36047046202,3444,Bay Parkway
-36047046400,3444,Bay Parkway
-36047046800,3444,Bay Parkway
-36047047000,3443,18th Avenue
-36047047200,3459,18th Avenue
-36047047400,3459,18th Avenue
-36047047600,3459,18th Avenue
-36047047700,3727,Graham Avenue
-36047047800,3470,Ditmas Avenue
-36047048000,3459,18th Avenue
-36047048100,3727,Graham Avenue
+36047048000,3467,Newkirk Plaza
 36047048200,3467,Newkirk Plaza
-36047048400,3470,Ditmas Avenue
-36047048500,3684,Morgan Avenue
-36047048600,3470,Ditmas Avenue
-36047048800,3486,Church Avenue
-36047048900,3662,Flushing Avenue
-36047049000,3470,Ditmas Avenue
-36047049100,3662,Flushing Avenue
-36047049200,3485,Beverley Road
-36047049301,3692,Montrose Avenue
-36047049302,3692,Montrose Avenue
-36047049400,3486,Church Avenue
-36047049500,3727,Graham Avenue
-36047049600,3486,Church Avenue
-36047049700,3727,Graham Avenue
-36047049800,3486,Church Avenue
-36047049900,3766,Nassau Avenue
-36047050001,3501,Fort Hamilton Parkway
-36047050002,3486,Church Avenue
-36047050100,3717,Metropolitan Avenue
-36047050202,3501,Fort Hamilton Parkway
-36047050300,3727,Graham Avenue
-36047050401,3501,Fort Hamilton Parkway
-36047050402,3501,Fort Hamilton Parkway
-36047050500,3692,Montrose Avenue
-36047050600,3500,Church Avenue
-36047050700,3663,Flushing Avenue
-36047050801,3500,Church Avenue
-36047050803,3500,Church Avenue
-36047050804,3500,Church Avenue
+36047048400,3467,Newkirk Plaza
+36047048900,3682,Broadway
+36047049000,3467,Newkirk Plaza
+36047049100,3682,Broadway
+36047049200,3467,Newkirk Plaza
+36047049301,3682,Broadway
+36047049302,3682,Broadway
+36047049500,3682,Broadway
+36047050100,3698,Williamsburg Bridge Plaza Bus Terminal
+36047050300,3682,Broadway
+36047050500,3682,Broadway
+36047050700,3682,Broadway
+36047050801,3525,Prospect Park
+36047050803,3525,Prospect Park
+36047050804,3525,Prospect Park
 36047050900,3682,Broadway
-36047051001,3485,Beverley Road
-36047051002,3500,Church Avenue
 36047051100,3682,Broadway
-36047051200,3485,Beverley Road
-36047051300,3717,Metropolitan Avenue
-36047051400,3485,Beverley Road
-36047051500,3717,Metropolitan Avenue
+36047051300,3698,Williamsburg Bridge Plaza Bus Terminal
+36047051400,3467,Newkirk Plaza
 36047051601,3467,Newkirk Plaza
-36047051602,3485,Beverley Road
-36047051700,3732,Bedford Avenue
+36047051602,3467,Newkirk Plaza
 36047051800,3467,Newkirk Plaza
-36047051900,3732,Bedford Avenue
+36047051900,3698,Williamsburg Bridge Plaza Bus Terminal
 36047052000,3467,Newkirk Plaza
-36047052300,3694,Marcy Avenue
-36047052500,3694,Marcy Avenue
+36047052300,3698,Williamsburg Bridge Plaza Bus Terminal
+36047052500,3698,Williamsburg Bridge Plaza Bus Terminal
 36047052600,3467,Newkirk Plaza
 36047052700,3682,Broadway
 36047052800,3467,Newkirk Plaza
-36047052900,3694,Marcy Avenue
-36047053000,3449,Avenue J
-36047053101,3663,Flushing Avenue
-36047053102,3663,Flushing Avenue
-36047053200,3449,Avenue J
-36047053300,3694,Marcy Avenue
-36047053400,3449,Avenue J
-36047053500,3694,Marcy Avenue
-36047053700,3663,Flushing Avenue
-36047053800,3439,Avenue M
-36047053900,3694,Marcy Avenue
-36047054200,3426,Kings Highway
-36047054400,3426,Kings Highway
-36047054500,3694,Marcy Avenue
-36047054600,3426,Kings Highway
-36047054700,3694,Marcy Avenue
-36047054800,3426,Kings Highway
-36047054900,3694,Marcy Avenue
-36047055000,3426,Kings Highway
-36047055100,3694,Marcy Avenue
-36047055200,3426,Kings Highway
-36047055300,3732,Bedford Avenue
-36047055400,3426,Kings Highway
-36047055500,3732,Bedford Avenue
-36047055600,3412,Avenue U
-36047055700,3732,Bedford Avenue
-36047055800,3412,Avenue U
-36047056000,3412,Avenue U
-36047056100,3766,Nassau Avenue
-36047056200,3412,Avenue U
-36047056301,3784,Greenpoint Avenue
-36047056302,3822,Vernon Boulevard–Jackson Avenue
-36047056500,3784,Greenpoint Avenue
-36047056900,3766,Nassau Avenue
-36047057100,3766,Nassau Avenue
-36047057300,3766,Nassau Avenue
-36047057400,3412,Avenue U
-36047057500,3784,Greenpoint Avenue
-36047057600,3412,Avenue U
-36047057800,3412,Avenue U
-36047057901,3784,Greenpoint Avenue
-36047057902,3784,Greenpoint Avenue
-36047058000,3412,Avenue U
-36047058200,3412,Avenue U
-36047058400,3412,Avenue U
-36047058600,3412,Avenue U
+36047052900,3682,Broadway
+36047053000,3467,Newkirk Plaza
+36047053101,3682,Broadway
+36047053102,3682,Broadway
+36047053200,3467,Newkirk Plaza
+36047053300,3698,Williamsburg Bridge Plaza Bus Terminal
+36047053500,3698,Williamsburg Bridge Plaza Bus Terminal
+36047053700,3698,Williamsburg Bridge Plaza Bus Terminal
+36047053900,3698,Williamsburg Bridge Plaza Bus Terminal
+36047054500,3698,Williamsburg Bridge Plaza Bus Terminal
+36047054700,3698,Williamsburg Bridge Plaza Bus Terminal
+36047054900,3698,Williamsburg Bridge Plaza Bus Terminal
+36047055100,3698,Williamsburg Bridge Plaza Bus Terminal
+36047055300,3698,Williamsburg Bridge Plaza Bus Terminal
+36047055500,3698,Williamsburg Bridge Plaza Bus Terminal
+36047056301,3815,Long Island City
+36047056302,3815,Long Island City
+36047057500,3815,Long Island City
+36047057901,3815,Long Island City
+36047058400,3389,Sheepshead Bay
+36047058600,3389,Sheepshead Bay
 36047058800,3389,Sheepshead Bay
-36047058901,3766,Nassau Avenue
-36047058902,3766,Nassau Avenue
 36047059000,3389,Sheepshead Bay
-36047059100,3766,Nassau Avenue
 36047059200,3389,Sheepshead Bay
-36047059300,3766,Nassau Avenue
-36047059403,3412,Avenue U
+36047059403,3389,Sheepshead Bay
 36047059404,3389,Sheepshead Bay
 36047060000,3389,Sheepshead Bay
 36047060600,3389,Sheepshead Bay
@@ -5832,166 +4892,40 @@ geoid,station_id,name
 36047061004,3376,Brighton Beach
 36047061200,3389,Sheepshead Bay
 36047062000,3389,Sheepshead Bay
-36047064200,3426,Kings Highway
-36047072600,3463,Flatbush Avenue–Brooklyn College
-36047073400,3463,Flatbush Avenue–Brooklyn College
-36047074000,3463,Flatbush Avenue–Brooklyn College
-36047074200,3463,Flatbush Avenue–Brooklyn College
-36047074800,3439,Avenue M
-36047075000,3463,Flatbush Avenue–Brooklyn College
-36047075200,3463,Flatbush Avenue–Brooklyn College
-36047075400,3439,Avenue M
-36047075600,3439,Avenue M
-36047075800,3439,Avenue M
-36047076000,3449,Avenue J
-36047076200,3449,Avenue J
+36047076200,3467,Newkirk Plaza
 36047076400,3467,Newkirk Plaza
 36047076600,3467,Newkirk Plaza
-36047076800,3439,Avenue M
-36047077000,3463,Flatbush Avenue–Brooklyn College
-36047077200,3463,Flatbush Avenue–Brooklyn College
-36047077400,3463,Flatbush Avenue–Brooklyn College
-36047077600,3463,Flatbush Avenue–Brooklyn College
-36047078000,3463,Flatbush Avenue–Brooklyn College
-36047078200,3476,Newkirk Avenue–Little Haiti
-36047078400,3463,Flatbush Avenue–Brooklyn College
-36047078601,3463,Flatbush Avenue–Brooklyn College
-36047078602,3463,Flatbush Avenue–Brooklyn College
-36047078801,3476,Newkirk Avenue–Little Haiti
-36047078802,3476,Newkirk Avenue–Little Haiti
-36047079001,3476,Newkirk Avenue–Little Haiti
-36047079002,3476,Newkirk Avenue–Little Haiti
-36047079201,3485,Beverley Road
-36047079202,3476,Newkirk Avenue–Little Haiti
-36047079400,3502,Church Avenue
+36047077000,3467,Newkirk Plaza
+36047077200,3467,Newkirk Plaza
+36047078801,3467,Newkirk Plaza
+36047079001,3467,Newkirk Plaza
+36047079002,3467,Newkirk Plaza
 36047079601,3525,Prospect Park
-36047079602,3500,Church Avenue
+36047079602,3525,Prospect Park
 36047079801,3525,Prospect Park
 36047079802,3525,Prospect Park
-36047080000,3528,Sterling Street
-36047080200,3511,Winthrop Street
-36047080400,3511,Winthrop Street
-36047080600,3528,Sterling Street
-36047080800,3511,Winthrop Street
-36047081000,3511,Winthrop Street
-36047081400,3502,Church Avenue
-36047081600,3511,Winthrop Street
-36047081800,3502,Church Avenue
-36047082000,3502,Church Avenue
-36047082200,3502,Church Avenue
-36047082400,3502,Church Avenue
-36047082600,3476,Newkirk Avenue–Little Haiti
-36047082800,3476,Newkirk Avenue–Little Haiti
-36047083000,3476,Newkirk Avenue–Little Haiti
-36047083200,3476,Newkirk Avenue–Little Haiti
-36047083400,3476,Newkirk Avenue–Little Haiti
-36047083600,3463,Flatbush Avenue–Brooklyn College
-36047083800,3476,Newkirk Avenue–Little Haiti
-36047085200,3502,Church Avenue
-36047085400,3476,Newkirk Avenue–Little Haiti
-36047085600,3502,Church Avenue
-36047085800,3502,Church Avenue
-36047086400,3523,Saratoga Avenue
-36047086600,3533,Sutter Avenue–Rutland Road
-36047087200,3502,Church Avenue
-36047087401,3547,Crown Heights–Utica Avenue
-36047087600,3547,Crown Heights–Utica Avenue
-36047087800,3533,Sutter Avenue–Rutland Road
-36047088001,3547,Crown Heights–Utica Avenue
-36047088002,3547,Crown Heights–Utica Avenue
-36047088200,3533,Sutter Avenue–Rutland Road
-36047088400,3533,Sutter Avenue–Rutland Road
-36047088600,3523,Saratoga Avenue
-36047088800,3523,Saratoga Avenue
-36047089000,3523,Saratoga Avenue
-36047089200,3533,Sutter Avenue–Rutland Road
-36047089400,3523,Saratoga Avenue
-36047089600,3523,Saratoga Avenue
-36047089800,3523,Saratoga Avenue
-36047090000,3533,Sutter Avenue–Rutland Road
-36047090200,3523,Saratoga Avenue
-36047090600,3550,Sutter Avenue
-36047090800,3550,Sutter Avenue
-36047091000,3550,Sutter Avenue
-36047091200,3527,Rockaway Avenue
-36047091600,3527,Rockaway Avenue
-36047091800,3527,Rockaway Avenue
-36047092000,3514,New Lots Avenue
-36047092200,3514,New Lots Avenue
-36047092400,3527,Rockaway Avenue
-36047092800,3492,Canarsie–Rockaway Parkway
-36047095800,3492,Canarsie–Rockaway Parkway
-36047096000,3492,Canarsie–Rockaway Parkway
-36047096200,3492,Canarsie–Rockaway Parkway
-36047096400,3492,Canarsie–Rockaway Parkway
-36047096600,3492,Canarsie–Rockaway Parkway
-36047096800,3492,Canarsie–Rockaway Parkway
-36047097000,3492,Canarsie–Rockaway Parkway
-36047097400,3492,Canarsie–Rockaway Parkway
-36047098200,3492,Canarsie–Rockaway Parkway
-36047098400,3492,Canarsie–Rockaway Parkway
-36047098600,3492,Canarsie–Rockaway Parkway
-36047098800,3492,Canarsie–Rockaway Parkway
-36047099000,3492,Canarsie–Rockaway Parkway
-36047099200,3492,Canarsie–Rockaway Parkway
-36047101200,3492,Canarsie–Rockaway Parkway
-36047101400,3492,Canarsie–Rockaway Parkway
-36047107800,3538,New Lots Avenue
-36047109800,3492,Canarsie–Rockaway Parkway
-36047110400,3514,New Lots Avenue
-36047110600,3538,New Lots Avenue
-36047111000,3538,New Lots Avenue
-36047111600,3538,New Lots Avenue
-36047111800,3563,Shepherd Avenue
-36047112000,3538,New Lots Avenue
-36047112200,3538,New Lots Avenue
-36047112400,3538,New Lots Avenue
-36047112600,3532,Pennsylvania Avenue
-36047112800,3532,Pennsylvania Avenue
-36047113000,3532,Pennsylvania Avenue
-36047113200,3514,New Lots Avenue
-36047113400,3550,Sutter Avenue
+36047080000,3525,Prospect Park
+36047080200,3525,Prospect Park
+36047080400,3525,Prospect Park
+36047082200,3525,Prospect Park
+36047090600,3585,Broadway Junction
+36047090800,3585,Broadway Junction
 36047114201,3585,Broadway Junction
-36047114202,3581,Van Siclen Avenue
-36047114400,3550,Sutter Avenue
-36047114600,3581,Van Siclen Avenue
-36047115000,3559,Van Siclen Avenue
-36047115200,3559,Van Siclen Avenue
-36047115600,3532,Pennsylvania Avenue
-36047115800,3559,Van Siclen Avenue
-36047116000,3559,Van Siclen Avenue
-36047116200,3538,New Lots Avenue
-36047116400,3563,Shepherd Avenue
-36047116600,3563,Shepherd Avenue
-36047116800,3563,Shepherd Avenue
-36047117000,3581,Van Siclen Avenue
-36047117201,3581,Van Siclen Avenue
-36047117202,3581,Van Siclen Avenue
-36047117400,3606,Crescent Street
-36047117601,3606,Crescent Street
-36047117602,3606,Crescent Street
-36047117800,3606,Crescent Street
-36047118000,3637,75th Street–Elderts Lane
-36047118201,3606,Crescent Street
-36047118202,3637,75th Street–Elderts Lane
-36047118400,3606,Crescent Street
-36047118600,3606,Crescent Street
-36047118800,3588,80th Street
-36047119000,3570,Euclid Avenue
-36047119200,3563,Shepherd Avenue
-36047119400,3563,Shepherd Avenue
-36047119600,3570,Euclid Avenue
-36047119800,3581,Van Siclen Avenue
-36047120000,3570,Euclid Avenue
-36047120200,3570,Euclid Avenue
-36047120801,3570,Euclid Avenue
-36047120802,3570,Euclid Avenue
-36047120803,3570,Euclid Avenue
-36047121000,3570,Euclid Avenue
-36047121400,3570,Euclid Avenue
-36047123700,3663,Flushing Avenue
-36047150200,3501,Fort Hamilton Parkway
-36047152200,3485,Beverley Road
+36047114202,3585,Broadway Junction
+36047114400,3585,Broadway Junction
+36047114600,3585,Broadway Junction
+36047117400,3631,Cypress Hills
+36047117601,3631,Cypress Hills
+36047117602,3631,Cypress Hills
+36047117800,3631,Cypress Hills
+36047118000,3631,Cypress Hills
+36047118201,3631,Cypress Hills
+36047118202,3631,Cypress Hills
+36047118400,3631,Cypress Hills
+36047118600,3631,Cypress Hills
+36047119800,3585,Broadway Junction
+36047123700,3646,Myrtle–Willoughby Avenues
+36047152200,3467,Newkirk Plaza
 36055000700,5359,Rochester
 36055001300,5359,Rochester
 36055009200,5359,Rochester
@@ -6012,13 +4946,10 @@ geoid,station_id,name
 36059302501,3946,Albertson
 36059302600,3767,Floral Park
 36059303000,3781,New Hyde Park
-36059303204,3797,Merillon Avenue
 36059303301,3883,East Williston
 36059303302,3883,East Williston
 36059303400,3883,East Williston
 36059303600,3812,Mineola
-36059303800,3854,Carle Place
-36059304001,3854,Carle Place
 36059304002,3871,Westbury
 36059304100,3871,Westbury
 36059404300,3744,Elmont–UBS Arena
@@ -6032,8 +4963,8 @@ geoid,station_id,name
 36059406002,3671,West Hempstead
 36059406201,3648,Hempstead Gardens
 36059406300,3760,Stewart Manor
-36059406400,3797,Merillon Avenue
-36059406501,3759,Nassau Boulevard
+36059406400,3761,Garden City
+36059406501,3748,Country Life Press
 36059406702,3713,Hempstead
 36059406801,3713,Hempstead
 36059406802,3713,Hempstead
@@ -6053,7 +4984,7 @@ geoid,station_id,name
 36059411901,3509,Lynbrook
 36059411902,3509,Lynbrook
 36059412000,3509,Lynbrook
-36059412100,3495,Centre Avenue
+36059412100,3481,East Rockaway
 36059412301,3513,Rockville Centre
 36059412302,3513,Rockville Centre
 36059412400,3513,Rockville Centre
@@ -6096,306 +5027,150 @@ geoid,station_id,name
 36059521601,3580,Massapequa Park
 36059521700,3580,Massapequa Park
 36059522700,3572,Seaford
-36059980100,3759,Nassau Boulevard
-36061000201,3668,York Street
-36061000202,3736,Essex Street
-36061000600,3668,York Street
-36061000700,3699,Fulton Street
-36061000800,3668,York Street
-36061000900,3674,Whitehall Street–South Ferry
-36061001002,3736,Essex Street
-36061001200,3736,Essex Street
-36061001300,3699,Fulton Street
-36061001401,3736,Essex Street
-36061001402,3736,Essex Street
-36061001501,3699,Fulton Street
-36061001502,3699,Fulton Street
-36061001600,3736,Essex Street
-36061001800,3736,Essex Street
-36061002100,3699,Fulton Street
-36061002201,3736,Essex Street
-36061002202,3736,Essex Street
-36061002500,3699,Fulton Street
-36061002601,3736,Essex Street
-36061002602,3782,1st Avenue
-36061002700,3699,Fulton Street
-36061002800,3782,1st Avenue
-36061002901,3743,Canal Street
-36061002902,3743,Canal Street
-36061003001,3736,Essex Street
-36061003002,3736,Essex Street
-36061003100,3743,Canal Street
-36061003200,3782,1st Avenue
-36061003300,3743,Canal Street
-36061003400,3782,1st Avenue
-36061003601,3736,Essex Street
-36061003602,3770,Broadway–Lafayette Street
-36061003700,3771,Spring Street
-36061003800,3770,Broadway–Lafayette Street
-36061003900,3771,Spring Street
-36061004001,3782,1st Avenue
+36059980100,3761,Garden City
+36061000201,3721,East Broadway
+36061000202,3721,East Broadway
+36061000600,3721,East Broadway
+36061000700,3679,Bowling Green
+36061000800,3721,East Broadway
+36061000900,3679,Bowling Green
+36061001001,3698,Williamsburg Bridge Plaza Bus Terminal
+36061001200,3721,East Broadway
+36061001300,3710,World Trade Center
+36061001401,3721,East Broadway
+36061001402,3721,East Broadway
+36061001501,3710,World Trade Center
+36061001502,3710,World Trade Center
+36061001600,3721,East Broadway
+36061001800,3746,Bowery
+36061002100,3710,World Trade Center
+36061002201,3721,East Broadway
+36061002202,3746,Bowery
+36061002500,3721,East Broadway
+36061002601,3746,Bowery
+36061002700,3721,East Broadway
+36061002901,3746,Bowery
+36061002902,3746,Bowery
+36061003001,3746,Bowery
+36061003002,3746,Bowery
+36061003100,3710,World Trade Center
+36061003200,3746,Bowery
+36061003300,3710,World Trade Center
+36061003400,3793,Union Square
+36061003601,3746,Bowery
+36061003602,3746,Bowery
+36061003800,3793,Union Square
+36061004001,3793,Union Square
 36061004002,3793,Union Square
-36061004100,3743,Canal Street
+36061004100,3746,Bowery
 36061004200,3793,Union Square
-36061004300,3770,Broadway–Lafayette Street
-36061004400,3782,1st Avenue
-36061004500,3743,Canal Street
-36061004700,3743,Canal Street
-36061004800,3782,1st Avenue
-36061004900,3771,Spring Street
+36061004300,3746,Bowery
+36061004500,3746,Bowery
+36061004700,3746,Bowery
+36061004800,3793,Union Square
+36061004900,3746,Bowery
 36061005000,3793,Union Square
 36061005200,3793,Union Square
-36061005400,3825,23rd Street
-36061005501,3770,Broadway–Lafayette Street
-36061005502,3770,Broadway–Lafayette Street
-36061005600,3810,23rd Street-Baruch College
+36061005400,3793,Union Square
+36061005501,3746,Bowery
+36061005502,3746,Bowery
+36061005600,3793,Union Square
 36061005700,3793,Union Square
-36061005800,3825,23rd Street
+36061005800,3858,New York Penn Station
 36061005900,3793,Union Square
-36061006000,3782,1st Avenue
 36061006100,3793,Union Square
-36061006300,3785,West 4th Street–Washington Square
-36061006400,3810,23rd Street-Baruch College
-36061006500,3785,West 4th Street–Washington Square
-36061006600,3810,23rd Street-Baruch College
-36061006700,3785,West 4th Street–Washington Square
-36061006800,3810,23rd Street-Baruch College
-36061006900,3771,Spring Street
-36061007001,3841,33rd Street
-36061007002,3841,33rd Street
-36061007100,3785,West 4th Street–Washington Square
-36061007200,3841,33rd Street
-36061007300,3785,West 4th Street–Washington Square
-36061007400,3841,33rd Street
-36061007500,3808,8th Avenue
-36061007600,3841,33rd Street
-36061007700,3808,8th Avenue
-36061007800,3841,33rd Street
-36061007900,3808,8th Avenue
-36061008000,3841,33rd Street
-36061008100,3808,8th Avenue
-36061008200,3841,33rd Street
-36061008300,3808,8th Avenue
-36061008400,3876,42nd Street–Bryant Park
-36061008601,3822,Vernon Boulevard–Jackson Avenue
-36061008602,3822,Vernon Boulevard–Jackson Avenue
-36061008603,3891,Lexington Avenue–53rd Street
-36061008700,3825,23rd Street
+36061006300,3793,Union Square
+36061006400,3793,Union Square
+36061006500,3793,Union Square
+36061006600,3793,Union Square
+36061006800,3793,Union Square
+36061007002,3874,Grand Central Terminal
+36061007100,3793,Union Square
+36061007200,3874,Grand Central Terminal
+36061007300,3793,Union Square
+36061007400,3858,New York Penn Station
+36061007600,3858,New York Penn Station
+36061007700,3793,Union Square
+36061007800,3874,Grand Central Terminal
+36061008000,3874,Grand Central Terminal
+36061008100,3793,Union Square
+36061008200,3874,Grand Central Terminal
+36061008400,3881,Times Square
+36061008601,3815,Long Island City
+36061008602,3815,Long Island City
+36061008603,3895,Roosevelt Island
+36061008700,3793,Union Square
 36061008800,3874,Grand Central Terminal
-36061008900,3808,8th Avenue
+36061008900,3858,New York Penn Station
 36061009000,3874,Grand Central Terminal
-36061009100,3825,23rd Street
+36061009100,3858,New York Penn Station
 36061009200,3874,Grand Central Terminal
-36061009300,3825,23rd Street
+36061009300,3858,New York Penn Station
 36061009400,3874,Grand Central Terminal
 36061009500,3858,New York Penn Station
-36061009600,3876,42nd Street–Bryant Park
+36061009600,3881,Times Square
 36061009700,3858,New York Penn Station
-36061009800,3891,Lexington Avenue–53rd Street
-36061009901,3808,8th Avenue
-36061009902,3882,34th Street–Hudson Yards
-36061009903,3882,34th Street–Hudson Yards
-36061010000,3891,Lexington Avenue–53rd Street
+36061009800,3874,Grand Central Terminal
+36061010000,3874,Grand Central Terminal
 36061010100,3858,New York Penn Station
-36061010200,3891,Lexington Avenue–53rd Street
+36061010200,3874,Grand Central Terminal
 36061010300,3858,New York Penn Station
-36061010400,3919,57th Street
+36061010400,3874,Grand Central Terminal
 36061010601,3895,Roosevelt Island
 36061010602,3895,Roosevelt Island
-36061010801,3891,Lexington Avenue–53rd Street
-36061010802,3891,Lexington Avenue–53rd Street
-36061010803,3891,Lexington Avenue–53rd Street
+36061010801,3874,Grand Central Terminal
+36061010802,3895,Roosevelt Island
+36061010803,3874,Grand Central Terminal
 36061010900,3858,New York Penn Station
-36061011000,3921,Lexington Avenue–63rd Street
+36061011000,3895,Roosevelt Island
 36061011100,3858,New York Penn Station
-36061011201,3919,57th Street
-36061011202,3891,Lexington Avenue–53rd Street
-36061011203,3891,Lexington Avenue–53rd Street
-36061011300,3876,42nd Street–Bryant Park
-36061011401,3921,Lexington Avenue–63rd Street
-36061011402,3921,Lexington Avenue–63rd Street
-36061011500,3888,Port Authority Bus Terminal
+36061011201,3874,Grand Central Terminal
+36061011202,3874,Grand Central Terminal
+36061011203,3874,Grand Central Terminal
+36061011300,3881,Times Square
+36061011500,3881,Times Square
 36061011600,3895,Roosevelt Island
-36061011700,3882,34th Street–Hudson Yards
-36061011800,3921,Lexington Avenue–63rd Street
-36061011900,3876,42nd Street–Bryant Park
-36061012000,3921,Lexington Avenue–63rd Street
-36061012101,3888,Port Authority Bus Terminal
-36061012102,3888,Port Authority Bus Terminal
-36061012200,3921,Lexington Avenue–63rd Street
-36061012400,3935,72nd Street
-36061012500,3898,49th Street
-36061012601,3935,72nd Street
-36061012602,3935,72nd Street
-36061012700,3898,49th Street
-36061012800,3935,72nd Street
-36061012901,3888,Port Authority Bus Terminal
-36061013000,3935,72nd Street
-36061013100,3898,49th Street
-36061013201,3935,72nd Street
-36061013202,3935,72nd Street
-36061013203,3935,72nd Street
-36061013300,3898,49th Street
-36061013400,3935,72nd Street
-36061013601,3958,86th Street
-36061013602,3958,86th Street
-36061013603,3958,86th Street
-36061013604,3958,86th Street
-36061013700,3919,57th Street
-36061013800,3958,86th Street
-36061013900,3933,59th Street–Columbus Circle
-36061014000,3958,86th Street
-36061014200,3958,86th Street
-36061014300,3966,81st Street–Museum of Natural History
-36061014401,3958,86th Street
-36061014402,3958,86th Street
-36061014500,3933,59th Street–Columbus Circle
-36061014601,3958,86th Street
-36061014602,3958,86th Street
-36061014700,3933,59th Street–Columbus Circle
-36061014801,3958,86th Street
-36061014802,3958,86th Street
-36061014900,3933,59th Street–Columbus Circle
-36061015001,3958,86th Street
-36061015002,3958,86th Street
-36061015101,3959,72nd Street
-36061015102,3959,72nd Street
-36061015200,3971,96th Street
-36061015301,3959,72nd Street
-36061015302,3959,72nd Street
-36061015401,3958,86th Street
-36061015402,3971,96th Street
-36061015403,3971,96th Street
-36061015501,3959,72nd Street
-36061015502,3959,72nd Street
-36061015601,3971,96th Street
-36061015602,3971,96th Street
-36061015700,3959,72nd Street
-36061015801,3971,96th Street
-36061015802,3971,96th Street
-36061015900,3959,72nd Street
-36061016001,3971,96th Street
-36061016002,3971,96th Street
-36061016100,3959,72nd Street
-36061016200,3971,96th Street
-36061016300,3959,72nd Street
-36061016400,3971,96th Street
-36061016500,3966,81st Street–Museum of Natural History
-36061016600,3971,96th Street
-36061016700,3975,86th Street
-36061016800,3971,96th Street
-36061016900,3966,81st Street–Museum of Natural History
-36061017000,3988,116th Street
-36061017100,3975,86th Street
-36061017200,3988,116th Street
-36061017300,3975,86th Street
-36061017401,3988,116th Street
-36061017402,3988,116th Street
-36061017500,3975,86th Street
-36061017700,3978,96th Street
-36061017800,3988,116th Street
-36061017900,3981,96th Street
-36061018000,3988,116th Street
-36061018100,3978,96th Street
-36061018200,3988,116th Street
-36061018300,3981,96th Street
-36061018400,3988,116th Street
-36061018500,3978,96th Street
-36061018600,3993,116th Street
-36061018700,3990,103rd Street
-36061018800,3988,116th Street
-36061018900,3990,103rd Street
-36061019000,3993,116th Street
-36061019100,3990,103rd Street
-36061019200,3996,125th Street
-36061019300,3992,Cathedral Parkway–110th Street
-36061019400,3996,125th Street
-36061019500,3990,103rd Street
-36061019600,3996,125th Street
-36061019701,3992,Cathedral Parkway–110th Street
-36061019702,3992,Cathedral Parkway–110th Street
-36061019800,3996,125th Street
-36061019900,4003,116th Street–Columbia University
-36061020000,4002,125th Street
-36061020101,4003,116th Street–Columbia University
-36061020102,3992,Cathedral Parkway–110th Street
-36061020300,4003,116th Street–Columbia University
-36061020500,4003,116th Street–Columbia University
-36061020600,3996,125th Street
-36061020701,4003,116th Street–Columbia University
-36061020800,4002,125th Street
-36061020901,4009,125th Street
-36061021000,4016,135th Street
-36061021100,4017,125th Street
-36061021200,4016,135th Street
-36061021303,4009,125th Street
-36061021400,4016,135th Street
-36061021500,4009,125th Street
-36061021600,3992,Cathedral Parkway–110th Street
-36061021703,4024,135th Street
-36061021800,3993,116th Street
-36061021900,4017,125th Street
-36061022000,3993,116th Street
-36061022102,4024,135th Street
-36061022200,4002,125th Street
-36061022301,4031,137th Street–City College
-36061022302,4031,137th Street–City College
-36061022400,4002,125th Street
-36061022500,4031,137th Street–City College
-36061022600,4016,135th Street
-36061022700,4035,145th Street
-36061022800,4016,135th Street
-36061022900,4035,145th Street
-36061023000,4016,135th Street
-36061023100,4035,145th Street
-36061023200,4033,Harlem–148th Street
-36061023300,4035,145th Street
-36061023400,4033,Harlem–148th Street
-36061023501,4052,155th Street
-36061023502,4052,155th Street
-36061023600,4033,Harlem–148th Street
-36061023700,4057,157th Street
+36061011800,3895,Roosevelt Island
+36061011900,3881,Times Square
+36061012101,3881,Times Square
+36061012102,3881,Times Square
+36061012400,3895,Roosevelt Island
+36061012500,3881,Times Square
+36061012601,3895,Roosevelt Island
+36061012700,3881,Times Square
+36061013100,3881,Times Square
+36061013201,3895,Roosevelt Island
+36061013300,3881,Times Square
+36061013700,3881,Times Square
 36061023803,3895,Roosevelt Island
 36061023804,3895,Roosevelt Island
-36061023900,4052,155th Street
-36061024100,4057,157th Street
-36061024200,3996,125th Street
-36061024301,4068,168th Street
-36061024302,4052,155th Street
-36061024500,4057,157th Street
-36061024700,4057,157th Street
-36061024900,4068,168th Street
-36061025100,4068,168th Street
-36061025300,4068,168th Street
-36061025500,4068,168th Street
-36061025700,4009,125th Street
-36061025900,4035,145th Street
-36061026100,4087,181st Street
-36061026300,4087,181st Street
-36061026500,4087,181st Street
-36061026700,4096,191st Street
-36061026900,4096,191st Street
-36061027100,4087,181st Street
-36061027300,4087,181st Street
-36061027500,4087,181st Street
-36061027700,4096,191st Street
-36061027900,4096,191st Street
-36061028100,4096,191st Street
-36061028300,4106,Dyckman Street
-36061028500,4106,Dyckman Street
-36061028700,4106,Dyckman Street
-36061029100,4106,Dyckman Street
-36061029300,4119,Inwood–207th Street
-36061029500,4119,Inwood–207th Street
+36061024900,4081,George Washington Bridge Bus Station
+36061025100,4081,George Washington Bridge Bus Station
+36061025300,4081,George Washington Bridge Bus Station
+36061025500,4081,George Washington Bridge Bus Station
+36061026100,4081,George Washington Bridge Bus Station
+36061026300,4081,George Washington Bridge Bus Station
+36061026500,4081,George Washington Bridge Bus Station
+36061026700,4081,George Washington Bridge Bus Station
+36061026900,4081,George Washington Bridge Bus Station
+36061027100,4081,George Washington Bridge Bus Station
+36061027300,4081,George Washington Bridge Bus Station
+36061027500,4081,George Washington Bridge Bus Station
+36061027700,4081,George Washington Bridge Bus Station
+36061027900,4081,George Washington Bridge Bus Station
+36061028100,4081,George Washington Bridge Bus Station
+36061029100,4108,University Heights
+36061029300,4108,University Heights
+36061029500,4108,University Heights
 36061029700,4139,Spuyten Duyvil
-36061029900,4106,Dyckman Street
-36061030300,4119,Inwood–207th Street
-36061030700,4119,Inwood–207th Street
-36061030900,4129,Marble Hill–225th Street
-36061031100,4096,191st Street
-36061031703,3699,Fulton Street
-36061031704,3674,Whitehall Street–South Ferry
-36061031900,3674,Whitehall Street–South Ferry
+36061029900,4108,University Heights
+36061030300,4108,University Heights
+36061030700,4139,Spuyten Duyvil
+36061030900,4132,Marble Hill
+36061031100,4081,George Washington Bridge Bus Station
+36061031703,3710,World Trade Center
+36061031704,3679,Bowling Green
+36061031900,3679,Bowling Green
 36063020100,5356,"Niagara Falls, New York"
 36063020500,5356,"Niagara Falls, New York"
 36063020600,5356,"Niagara Falls, New York"
@@ -6420,150 +5195,73 @@ geoid,station_id,name
 36079010800,4348,Garrison
 36079011801,4354,Brewster
 36079011802,4361,Southeast
-36081000101,3822,Vernon Boulevard–Jackson Avenue
-36081000102,3822,Vernon Boulevard–Jackson Avenue
-36081000103,3822,Vernon Boulevard–Jackson Avenue
-36081000104,3822,Vernon Boulevard–Jackson Avenue
-36081000200,3637,75th Street–Elderts Lane
-36081000400,3637,75th Street–Elderts Lane
-36081000600,3639,85th Street–Forest Parkway
-36081000701,3822,Vernon Boulevard–Jackson Avenue
+36081000101,3815,Long Island City
+36081000102,3815,Long Island City
+36081000103,3895,Roosevelt Island
+36081000104,3815,Long Island City
+36081000200,3631,Cypress Hills
+36081000400,3631,Cypress Hills
+36081000600,3631,Cypress Hills
+36081000701,3815,Long Island City
 36081000702,3842,Court Square
-36081000800,3639,85th Street–Forest Parkway
-36081001000,3639,85th Street–Forest Parkway
-36081001200,3639,85th Street–Forest Parkway
-36081001400,3643,Woodhaven Boulevard
-36081001600,3639,85th Street–Forest Parkway
-36081001800,3643,Woodhaven Boulevard
+36081001000,3631,Cypress Hills
+36081001200,3631,Cypress Hills
 36081001901,3842,Court Square
 36081001902,3852,Queens Plaza
 36081001903,3842,Court Square
-36081002000,3643,Woodhaven Boulevard
-36081002200,3643,Woodhaven Boulevard
-36081002400,3649,104th Street
-36081002500,3875,21st Street–Queensbridge
-36081002600,3649,104th Street
-36081002800,3649,104th Street
-36081003000,3643,Woodhaven Boulevard
+36081002500,3895,Roosevelt Island
 36081003100,3852,Queens Plaza
-36081003200,3649,104th Street
 36081003301,3852,Queens Plaza
-36081003302,3875,21st Street–Queensbridge
-36081003400,3588,80th Street
-36081003600,3588,80th Street
+36081003302,3852,Queens Plaza
 36081003700,3895,Roosevelt Island
-36081003800,3595,Rockaway Boulevard
-36081003900,3875,21st Street–Queensbridge
-36081004001,3595,Rockaway Boulevard
-36081004002,3595,Rockaway Boulevard
-36081004200,3588,80th Street
-36081004300,3875,21st Street–Queensbridge
-36081004401,3588,80th Street
+36081003900,3895,Roosevelt Island
+36081004300,3909,Broadway
 36081004500,3909,Broadway
-36081004700,3884,36th Avenue
-36081005000,3588,80th Street
-36081005100,3884,36th Avenue
-36081005200,3591,88th Street
-36081005300,3884,36th Avenue
-36081005400,3591,88th Street
-36081005500,3884,36th Avenue
-36081005700,3884,36th Avenue
-36081005800,3588,80th Street
+36081004700,3909,Broadway
+36081005100,3909,Broadway
+36081005300,3909,Broadway
+36081005500,3909,Broadway
+36081005700,3909,Broadway
+36081005800,3558,Aqueduct Racetrack
 36081005900,3909,Broadway
 36081006100,3909,Broadway
-36081006300,3928,30th Avenue
-36081006501,3928,30th Avenue
-36081006502,3928,30th Avenue
-36081006900,3928,30th Avenue
-36081007100,3928,30th Avenue
-36081007300,3928,30th Avenue
+36081006300,3909,Broadway
+36081006501,3909,Broadway
+36081006502,3909,Broadway
+36081006900,3909,Broadway
+36081007100,3909,Broadway
+36081007300,3909,Broadway
 36081007500,3909,Broadway
 36081007700,3909,Broadway
-36081007900,3928,30th Avenue
-36081008100,3928,30th Avenue
-36081008300,3928,30th Avenue
-36081008500,3875,21st Street–Queensbridge
-36081008600,3595,Rockaway Boulevard
-36081008800,3545,Aqueduct–North Conduit Avenue
-36081009100,3928,30th Avenue
-36081009400,3595,Rockaway Boulevard
-36081009500,3954,Astoria–Ditmars Boulevard
-36081009600,3614,Ozone Park–Lefferts Boulevard
-36081009700,3954,Astoria–Ditmars Boulevard
-36081009800,3614,Ozone Park–Lefferts Boulevard
-36081009900,3954,Astoria–Ditmars Boulevard
-36081010000,3614,Ozone Park–Lefferts Boulevard
-36081010100,3954,Astoria–Ditmars Boulevard
-36081010200,3614,Ozone Park–Lefferts Boulevard
-36081010300,3954,Astoria–Ditmars Boulevard
-36081010400,3614,Ozone Park–Lefferts Boulevard
-36081010500,3954,Astoria–Ditmars Boulevard
-36081010600,3614,Ozone Park–Lefferts Boulevard
-36081010800,3614,Ozone Park–Lefferts Boulevard
-36081011000,3614,Ozone Park–Lefferts Boulevard
-36081011100,3957,20th Avenue & Steinway Street
-36081011200,3595,Rockaway Boulevard
-36081011300,3954,Astoria–Ditmars Boulevard
-36081011400,3595,Rockaway Boulevard
-36081011500,3954,Astoria–Ditmars Boulevard
-36081011600,3649,104th Street
-36081011700,3954,Astoria–Ditmars Boulevard
-36081011800,3614,Ozone Park–Lefferts Boulevard
-36081011900,3954,Astoria–Ditmars Boulevard
-36081012000,3614,Ozone Park–Lefferts Boulevard
-36081012100,3957,20th Avenue & Steinway Street
-36081012200,3665,121st Street
-36081012301,3957,20th Avenue & Steinway Street
-36081012400,3654,111th Street
-36081012500,3954,Astoria–Ditmars Boulevard
-36081012601,3654,111th Street
-36081012602,3649,104th Street
-36081012800,3654,111th Street
-36081013000,3654,111th Street
-36081013200,3654,111th Street
-36081013400,3665,121st Street
-36081013500,3957,20th Avenue & Steinway Street
-36081013600,3665,121st Street
-36081013700,3954,Astoria–Ditmars Boulevard
+36081007900,3909,Broadway
+36081008100,3909,Broadway
+36081008500,3895,Roosevelt Island
+36081008600,3558,Aqueduct Racetrack
+36081008800,3558,Aqueduct Racetrack
+36081009400,3558,Aqueduct Racetrack
+36081009600,3558,Aqueduct Racetrack
+36081010000,3558,Aqueduct Racetrack
+36081013400,3723,Kew Gardens–Union Turnpike
+36081013600,3723,Kew Gardens–Union Turnpike
 36081013800,3672,Jamaica–Van Wyck
-36081014000,3665,121st Street
-36081014100,3954,Astoria–Ditmars Boulevard
-36081014201,3665,121st Street
+36081014000,3672,Jamaica–Van Wyck
+36081014201,3672,Jamaica–Van Wyck
 36081014202,3672,Jamaica–Van Wyck
-36081014300,3928,30th Avenue
-36081014400,3665,121st Street
-36081014700,3928,30th Avenue
+36081014400,3672,Jamaica–Van Wyck
 36081014800,3672,Jamaica–Van Wyck
-36081014900,3890,Steinway Street
-36081015000,3614,Ozone Park–Lefferts Boulevard
-36081015100,3890,Steinway Street
+36081014900,3909,Broadway
+36081015000,3672,Jamaica–Van Wyck
 36081015200,3660,Jamaica
-36081015300,3890,Steinway Street
-36081015400,3614,Ozone Park–Lefferts Boulevard
-36081015500,3890,Steinway Street
-36081015600,3614,Ozone Park–Lefferts Boulevard
-36081015700,3890,Steinway Street
-36081015802,3614,Ozone Park–Lefferts Boulevard
-36081015900,3890,Steinway Street
-36081016100,3890,Steinway Street
-36081016300,3870,Northern Boulevard
-36081016400,3614,Ozone Park–Lefferts Boulevard
-36081016600,3614,Ozone Park–Lefferts Boulevard
-36081016800,3614,Ozone Park–Lefferts Boulevard
-36081016900,3823,46th Street–Bliss Street
+36081015300,3909,Broadway
+36081015500,3909,Broadway
+36081015700,3909,Broadway
+36081015900,3909,Broadway
+36081016100,3909,Broadway
+36081016900,3839,Woodside
 36081017101,3852,Queens Plaza
-36081017102,3870,Northern Boulevard
-36081017901,3832,33rd Street–Rawson Street
-36081017902,3832,33rd Street–Rawson Street
-36081018101,3823,46th Street–Bliss Street
-36081018102,3823,46th Street–Bliss Street
-36081018300,3823,46th Street–Bliss Street
-36081018501,3823,46th Street–Bliss Street
-36081018502,3823,46th Street–Bliss Street
-36081018700,3823,46th Street–Bliss Street
-36081018900,3832,33rd Street–Rawson Street
+36081017901,3852,Queens Plaza
+36081017902,3852,Queens Plaza
 36081019800,3660,Jamaica
-36081019901,3832,33rd Street–Rawson Street
 36081020200,3660,Jamaica
 36081020400,3670,Jamaica Center–York College
 36081020600,3660,Jamaica
@@ -6575,55 +5273,33 @@ geoid,station_id,name
 36081021603,3696,Briarwood
 36081022001,3696,Briarwood
 36081022002,3696,Briarwood
-36081023000,3691,Parsons Boulevard
-36081023200,3681,Sutphin Boulevard
-36081023501,3823,46th Street–Bliss Street
-36081023502,3823,46th Street–Bliss Street
-36081023600,3691,Parsons Boulevard
-36081023800,3681,Sutphin Boulevard
+36081023000,3696,Briarwood
+36081023200,3696,Briarwood
+36081023600,3670,Jamaica Center–York College
+36081023800,3672,Jamaica–Van Wyck
 36081024000,3670,Jamaica Center–York College
-36081024300,3837,61st Street–Woodside
-36081024500,3837,61st Street–Woodside
+36081024300,3839,Woodside
+36081024500,3839,Woodside
 36081024600,3670,Jamaica Center–York College
-36081024700,3837,61st Street–Woodside
-36081024900,3837,61st Street–Woodside
-36081025100,3837,61st Street–Woodside
-36081025301,3823,46th Street–Bliss Street
-36081025302,3823,46th Street–Bliss Street
+36081024700,3839,Woodside
+36081024900,3839,Woodside
+36081025100,3839,Woodside
+36081025301,3839,Woodside
+36081025302,3839,Woodside
 36081025401,3670,Jamaica Center–York College
 36081025402,3670,Jamaica Center–York College
-36081025500,3870,Northern Boulevard
-36081025700,3870,Northern Boulevard
-36081025900,3837,61st Street–Woodside
-36081026100,3837,61st Street–Woodside
-36081026300,3855,65th Street
-36081026501,3843,Jackson Heights–Roosevelt Avenue
-36081026502,3843,Jackson Heights–Roosevelt Avenue
-36081026700,3843,Jackson Heights–Roosevelt Avenue
-36081026901,3846,82nd Street–Jackson Heights
-36081026902,3818,Elmhurst Avenue
-36081027101,3818,Elmhurst Avenue
-36081027102,3849,90th Street–Elmhurst Avenue
-36081027301,3853,Junction Boulevard
-36081027302,3853,Junction Boulevard
-36081027500,3849,90th Street–Elmhurst Avenue
-36081027701,3849,90th Street–Elmhurst Avenue
-36081027702,3849,90th Street–Elmhurst Avenue
-36081027900,3849,90th Street–Elmhurst Avenue
-36081028100,3846,82nd Street–Jackson Heights
+36081025500,3839,Woodside
+36081025700,3839,Woodside
+36081025900,3839,Woodside
+36081026100,3839,Woodside
+36081026300,3839,Woodside
+36081026501,3839,Woodside
+36081026502,3839,Woodside
 36081028200,3636,St. Albans
-36081028300,3846,82nd Street–Jackson Heights
-36081028500,3846,82nd Street–Jackson Heights
-36081028700,3843,Jackson Heights–Roosevelt Avenue
-36081028900,3843,Jackson Heights–Roosevelt Avenue
-36081029100,3855,65th Street
-36081029300,3855,65th Street
-36081029500,3870,Northern Boulevard
-36081029700,3870,Northern Boulevard
-36081030903,3855,65th Street
-36081030905,3870,Northern Boulevard
-36081030906,3855,65th Street
-36081031700,3957,20th Avenue & Steinway Street
+36081028900,3839,Woodside
+36081029100,3839,Woodside
+36081029300,3839,Woodside
+36081029500,3839,Woodside
 36081032800,3546,Laurelton
 36081033000,3568,Locust Manor
 36081033100,3965,Rikers Island Bridge
@@ -6631,137 +5307,60 @@ geoid,station_id,name
 36081033403,3568,Locust Manor
 36081033404,3568,Locust Manor
 36081033405,3568,Locust Manor
-36081035100,3849,90th Street–Elmhurst Avenue
 36081035200,3568,Locust Manor
 36081035800,3546,Laurelton
-36081036300,3853,Junction Boulevard
 36081036600,3636,St. Albans
 36081036800,3636,St. Albans
-36081037300,3865,111th Street
-36081037501,3853,Junction Boulevard
-36081037502,3853,Junction Boulevard
 36081037600,3636,St. Albans
-36081037700,3853,Junction Boulevard
-36081037900,3853,Junction Boulevard
-36081038100,3865,111th Street
-36081038301,3894,Flushing–Main Street
 36081038302,3723,Kew Gardens–Union Turnpike
 36081039400,3636,St. Albans
 36081039800,3636,St. Albans
-36081039901,3865,111th Street
-36081039902,3865,111th Street
 36081040000,3636,St. Albans
-36081040101,3865,111th Street
-36081040102,3865,111th Street
 36081040200,3636,St. Albans
-36081040301,3865,111th Street
-36081040302,3865,111th Street
 36081040400,3700,Hollis
-36081040501,3853,Junction Boulevard
-36081040502,3853,Junction Boulevard
-36081040701,3853,Junction Boulevard
-36081040702,3853,Junction Boulevard
-36081040901,3853,Junction Boulevard
-36081040902,3853,Junction Boulevard
-36081041100,3853,Junction Boulevard
-36081041300,3853,Junction Boulevard
-36081041500,3865,111th Street
 36081042400,3636,St. Albans
 36081042600,3636,St. Albans
-36081042700,3865,111th Street
 36081043200,3636,St. Albans
-36081043702,3779,63rd Drive–Rego Park
-36081043900,3865,111th Street
-36081044000,3702,169th Street
-36081044302,3789,Woodhaven Boulevard
-36081044400,3702,169th Street
 36081044601,3670,Jamaica Center–York College
-36081044602,3691,Parsons Boulevard
-36081044800,3691,Parsons Boulevard
-36081045000,3691,Parsons Boulevard
-36081045200,3702,169th Street
-36081045400,3702,169th Street
-36081045500,3789,Woodhaven Boulevard
-36081045600,3702,169th Street
-36081045700,3801,Grand Avenue–Newtown
-36081045800,3702,169th Street
-36081045900,3801,Grand Avenue–Newtown
-36081046000,3702,169th Street
-36081046100,3801,Grand Avenue–Newtown
-36081046200,3715,Jamaica–179th Street
-36081046300,3853,Junction Boulevard
-36081046400,3715,Jamaica–179th Street
-36081046500,3853,Junction Boulevard
-36081046600,3715,Jamaica–179th Street
-36081046700,3849,90th Street–Elmhurst Avenue
-36081046800,3715,Jamaica–179th Street
-36081046901,3818,Elmhurst Avenue
-36081046902,3849,90th Street–Elmhurst Avenue
-36081047000,3715,Jamaica–179th Street
-36081047100,3818,Elmhurst Avenue
-36081047200,3715,Jamaica–179th Street
-36081047300,3801,Grand Avenue–Newtown
-36081047500,3789,Woodhaven Boulevard
+36081044602,3670,Jamaica Center–York College
+36081044800,3670,Jamaica Center–York College
+36081046000,3670,Jamaica Center–York College
+36081047000,3700,Hollis
 36081047801,3700,Hollis
 36081047802,3700,Hollis
-36081047900,3801,Grand Avenue–Newtown
 36081048000,3700,Hollis
-36081048100,3818,Elmhurst Avenue
 36081048200,3700,Hollis
-36081048301,3843,Jackson Heights–Roosevelt Avenue
-36081048302,3843,Jackson Heights–Roosevelt Avenue
+36081048302,3839,Woodside
 36081048400,3700,Hollis
-36081048500,3818,Elmhurst Avenue
-36081048900,3818,Elmhurst Avenue
-36081049900,3801,Grand Avenue–Newtown
 36081050000,3700,Hollis
 36081050201,3700,Hollis
 36081050202,3700,Hollis
 36081050400,3700,Hollis
-36081050500,3789,Woodhaven Boulevard
 36081050600,3700,Hollis
 36081050800,3700,Hollis
 36081051000,3700,Hollis
 36081052400,3700,Hollis
 36081052600,3636,St. Albans
 36081052800,3636,St. Albans
-36081053901,3676,DeKalb Avenue
-36081053902,3676,DeKalb Avenue
-36081054500,3676,DeKalb Avenue
+36081054500,3661,Myrtle–Wyckoff Avenues
 36081054700,3661,Myrtle–Wyckoff Avenues
 36081054900,3661,Myrtle–Wyckoff Avenues
-36081055100,3678,Forest Avenue
+36081055100,3661,Myrtle–Wyckoff Avenues
 36081055300,3661,Myrtle–Wyckoff Avenues
-36081055500,3650,Halsey Street
-36081055700,3650,Halsey Street
-36081055900,3650,Halsey Street
+36081055500,3661,Myrtle–Wyckoff Avenues
+36081055700,3661,Myrtle–Wyckoff Avenues
+36081055900,3661,Myrtle–Wyckoff Avenues
 36081056000,3744,Elmont–UBS Arena
 36081056200,3744,Elmont–UBS Arena
 36081056400,3744,Elmont–UBS Arena
-36081056500,3650,Halsey Street
 36081056600,3720,Belmont Park
-36081056700,3683,Fresh Pond Road
 36081056800,3720,Belmont Park
-36081057700,3683,Fresh Pond Road
-36081057900,3683,Fresh Pond Road
 36081058000,3720,Belmont Park
-36081058100,3683,Fresh Pond Road
 36081058200,3720,Belmont Park
-36081058300,3683,Fresh Pond Road
-36081058500,3678,Forest Avenue
-36081058700,3683,Fresh Pond Road
-36081058900,3678,Forest Avenue
-36081059100,3678,Forest Avenue
-36081059300,3678,Forest Avenue
-36081059501,3678,Forest Avenue
-36081060100,3683,Fresh Pond Road
-36081060300,3683,Fresh Pond Road
-36081061301,3683,Fresh Pond Road
-36081061302,3683,Fresh Pond Road
-36081062500,3683,Fresh Pond Road
-36081062700,3683,Fresh Pond Road
+36081058500,3661,Myrtle–Wyckoff Avenues
+36081058900,3661,Myrtle–Wyckoff Avenues
+36081059100,3661,Myrtle–Wyckoff Avenues
 36081063800,3536,Rosedale
-36081064101,3643,Woodhaven Boulevard
 36081064600,3536,Rosedale
 36081065000,3546,Laurelton
 36081065401,3536,Rosedale
@@ -6769,90 +5368,43 @@ geoid,station_id,name
 36081065600,3536,Rosedale
 36081066000,3536,Rosedale
 36081066402,3536,Rosedale
-36081067900,3789,Woodhaven Boulevard
 36081068000,3546,Laurelton
 36081068200,3546,Laurelton
-36081068300,3789,Woodhaven Boulevard
-36081068700,3789,Woodhaven Boulevard
 36081069000,3546,Laurelton
-36081069300,3779,63rd Drive–Rego Park
-36081069500,3779,63rd Drive–Rego Park
-36081069701,3779,63rd Drive–Rego Park
-36081069702,3779,63rd Drive–Rego Park
-36081070700,3749,Forest Hills–71st Avenue
-36081070900,3749,Forest Hills–71st Avenue
-36081071100,3749,Forest Hills–71st Avenue
-36081071303,3775,67th Avenue
-36081071304,3775,67th Avenue
-36081071305,3775,67th Avenue
-36081071306,3775,67th Avenue
+36081070700,3742,Forest Hills
+36081070900,3742,Forest Hills
+36081071100,3742,Forest Hills
+36081071303,3742,Forest Hills
+36081071305,3742,Forest Hills
+36081071306,3742,Forest Hills
 36081071600,3482,Terminal 1
-36081071701,3779,63rd Drive–Rego Park
-36081071702,3789,Woodhaven Boulevard
-36081071900,3779,63rd Drive–Rego Park
-36081072100,3775,67th Avenue
-36081072300,3749,Forest Hills–71st Avenue
-36081072900,3749,Forest Hills–71st Avenue
-36081073100,3735,75th Avenue
-36081073700,3749,Forest Hills–71st Avenue
-36081073900,3749,Forest Hills–71st Avenue
-36081074100,3775,67th Avenue
-36081074300,3775,67th Avenue
-36081074500,3775,67th Avenue
-36081074700,3775,67th Avenue
-36081074900,3735,75th Avenue
-36081075701,3735,75th Avenue
-36081075702,3735,75th Avenue
-36081076901,3735,75th Avenue
+36081072300,3742,Forest Hills
+36081072900,3742,Forest Hills
+36081073100,3742,Forest Hills
+36081073700,3742,Forest Hills
+36081073900,3742,Forest Hills
+36081074100,3742,Forest Hills
+36081074900,3742,Forest Hills
+36081075701,3723,Kew Gardens–Union Turnpike
+36081075702,3742,Forest Hills
+36081076901,3723,Kew Gardens–Union Turnpike
 36081076902,3723,Kew Gardens–Union Turnpike
 36081077300,3723,Kew Gardens–Union Turnpike
 36081077500,3723,Kew Gardens–Union Turnpike
-36081077902,3738,Main Street & 78th Road
-36081077903,3738,Main Street & 78th Road
-36081077904,3738,Main Street & 78th Road
-36081077905,3738,Main Street & 78th Road
-36081077906,3738,Main Street & 78th Road
-36081077907,3738,Main Street & 78th Road
-36081077908,3738,Main Street & 78th Road
-36081079701,3894,Flushing–Main Street
-36081079702,3894,Flushing–Main Street
-36081084601,3545,Aqueduct–North Conduit Avenue
-36081084901,3894,Flushing–Main Street
-36081084902,3894,Flushing–Main Street
-36081085300,3894,Flushing–Main Street
-36081085500,3894,Flushing–Main Street
-36081085700,3894,Flushing–Main Street
+36081077903,3723,Kew Gardens–Union Turnpike
+36081077905,3696,Briarwood
+36081085500,3914,Murray Hill
+36081085700,3914,Murray Hill
 36081085900,3914,Murray Hill
 36081086100,3914,Murray Hill
 36081086300,3914,Murray Hill
-36081086400,3545,Aqueduct–North Conduit Avenue
-36081086500,3894,Flushing–Main Street
-36081086900,3894,Flushing–Main Street
-36081087100,3894,Flushing–Main Street
+36081086400,3558,Aqueduct Racetrack
+36081086500,3914,Murray Hill
 36081088400,3519,Howard Beach–JFK Airport
-36081088902,3894,Flushing–Main Street
-36081091800,3366,Rockaway Beach Boulevard
-36081093401,3379,Rockaway Park–Beach 116th Street
-36081093402,3379,Rockaway Park–Beach 116th Street
-36081093800,3379,Rockaway Park–Beach 116th Street
-36081094201,3388,Beach 98th Street
-36081094202,3391,Beach 90th Street
-36081094203,3391,Beach 90th Street
-36081095400,3399,Beach 67th Street
-36081096400,3400,Beach 60th Street
-36081097202,3400,Beach 60th Street
-36081097204,3400,Beach 60th Street
-36081097205,3400,Beach 60th Street
-36081097206,3413,Beach 25th Street
-36081099200,3413,Beach 25th Street
-36081099801,3413,Beach 25th Street
-36081099802,3413,Beach 25th Street
-36081100803,3419,Far Rockaway–Mott Avenue
-36081100804,3413,Beach 25th Street
-36081101003,3419,Far Rockaway–Mott Avenue
-36081101004,3419,Far Rockaway–Mott Avenue
-36081103201,3419,Far Rockaway–Mott Avenue
-36081103202,3419,Far Rockaway–Mott Avenue
+36081100803,3428,Far Rockaway
+36081101003,3428,Far Rockaway
+36081103201,3428,Far Rockaway
+36081103202,3428,Far Rockaway
 36081107201,3424,Broad Channel
 36081109700,3917,Bayside
 36081109900,3906,Auburndale
@@ -6867,7 +5419,7 @@ geoid,station_id,name
 36081115500,3914,Murray Hill
 36081115700,3914,Murray Hill
 36081115900,3914,Murray Hill
-36081116100,3894,Flushing–Main Street
+36081116100,3914,Murray Hill
 36081116301,3914,Murray Hill
 36081116302,3914,Murray Hill
 36081116700,3914,Murray Hill
@@ -6883,7 +5435,6 @@ geoid,station_id,name
 36081119900,3908,Broadway
 36081120100,3914,Murray Hill
 36081120702,3908,Broadway
-36081125700,3738,Main Street & 78th Road
 36081143500,3917,Bayside
 36081144100,3917,Bayside
 36081144700,3917,Bayside
@@ -6919,8 +5470,8 @@ geoid,station_id,name
 36085009601,3408,Old Town
 36085009602,3394,Dongan Hills
 36085011203,3378,Grant City
-36085011401,3384,Jefferson Avenue
-36085011402,3384,Jefferson Avenue
+36085011401,3394,Dongan Hills
+36085011402,3378,Grant City
 36085012200,3378,Grant City
 36085013201,3364,Oakwood Heights
 36085013203,3358,Bay Terrace
@@ -7039,19 +5590,17 @@ geoid,station_id,name
 36119000702,4220,Greystone
 36119001101,4194,Yonkers
 36119001305,4188,Ludlow
-36119001502,4166,Nereid Avenue
-36119001504,4179,Mount Vernon West
-36119001505,4179,Mount Vernon West
+36119001502,4172,Wakefield
+36119001504,4172,Wakefield
+36119001505,4172,Wakefield
 36119002103,4212,Crestwood
 36119002202,4197,Bronxville
 36119002204,4190,Fleetwood
 36119002402,4190,Fleetwood
 36119002403,4179,Mount Vernon West
-36119002600,4158,Eastchester–Dyre Avenue
 36119002700,4178,Mount Vernon East
-36119002800,4169,Wakefield–241st Street
-36119002900,4169,Wakefield–241st Street
-36119003000,4179,Mount Vernon West
+36119002900,4178,Mount Vernon East
+36119003000,4172,Wakefield
 36119003100,4178,Mount Vernon East
 36119003200,4178,Mount Vernon East
 36119003300,4178,Mount Vernon East
@@ -7138,29 +5687,27 @@ geoid,station_id,name
 37081014300,1424,High Point
 37101040301,1399,Selma
 37119000101,1332,CTC/Arena
-37119000102,1336,Mint Street
-37119000103,1336,Mint Street
-37119000104,1335,9th Street
+37119000102,1337,Gateway Station
+37119000103,1337,Gateway Station
+37119000104,1332,CTC/Arena
 37119000301,1320,Elizabeth & Hawthorne
 37119000302,1332,CTC/Arena
-37119000401,1319,East/West Boulevard
-37119000402,1319,East/West Boulevard
-37119000501,1340,Irwin Avenue
-37119000502,1340,Irwin Avenue
-37119000503,1335,9th Street
-37119000600,1335,9th Street
+37119000501,1337,Gateway Station
+37119000502,1337,Gateway Station
+37119000503,1337,Gateway Station
+37119000600,1332,CTC/Arena
 37119000700,1344,Charlotte
 37119001400,1350,Sugar Creek
 37119001607,1317,Eastland Community Transit Center
 37119002400,1320,Elizabeth & Hawthorne
 37119002500,1320,Elizabeth & Hawthorne
 37119002600,1320,Elizabeth & Hawthorne
+37119003108,1281,Arrowood
 37119003110,1308,Tyvola
 37119003301,1315,New Bern
 37119003302,1315,New Bern
-37119003401,1319,East/West Boulevard
-37119003600,1319,East/West Boulevard
-37119003701,1319,East/West Boulevard
+37119003401,1315,New Bern
+37119003701,1315,New Bern
 37119003702,1315,New Bern
 37119003802,1308,Tyvola
 37119003807,1304,Archdale
@@ -7169,14 +5716,11 @@ geoid,station_id,name
 37119004700,1346,Johnson C. Smith University
 37119005200,1344,Charlotte
 37119005301,1350,Sugar Creek
-37119005306,1351,Old Concord Road
 37119005307,1355,Tom Hunter
 37119005308,1355,Tom Hunter
-37119005534,1359,JW Clay Boulevard/UNC Charlotte
-37119005536,1356,University City Boulevard
+37119005536,1357,McCullough
 37119005604,1360,UNC Charlotte–Main
-37119005824,1274,I-485/South Boulevard
-37119005827,1274,I-485/South Boulevard
+37119005824,1281,Arrowood
 37119980300,1332,CTC/Arena
 37125950900,1309,Southern Pines
 37127010400,1422,Rocky Mount
@@ -7201,13 +5745,9 @@ geoid,station_id,name
 38105954100,5975,Williston
 39009972600,2480,Glouster
 39017010906,2441,Oscar Event Center
-39035101101,4403,West Boulevard–Cudell
-39035101102,4403,West Boulevard–Cudell
 39035101300,4392,West 117th–Madison
 39035101400,4392,West 117th–Madison
-39035101501,4403,West Boulevard–Cudell
-39035101603,4403,West Boulevard–Cudell
-39035101700,4403,West Boulevard–Cudell
+39035101501,4392,West 117th–Madison
 39035101800,4394,West 65th–Lorain (Eco-Village)
 39035101901,4394,West 65th–Lorain (Eco-Village)
 39035102700,4394,West 65th–Lorain (Eco-Village)
@@ -7257,7 +5797,7 @@ geoid,station_id,name
 39035161600,4392,West 117th–Madison
 39035183100,4413,Coventry
 39035183200,4395,Eaton
-39035183300,4400,Green Road
+39035183300,4399,West Green
 39035183401,4383,Lee–Van Aken
 39035183402,4389,Ashby
 39035183501,4381,Warrensville–Van Aken
@@ -7329,30 +5869,24 @@ geoid,station_id,name
 40027200500,1327,Norman
 40049681300,1233,Pauls Valley
 40087400300,1267,Purcell
-40109102500,1388,Northwest 10th Street
-40109103200,1388,Northwest 10th Street
+40109102500,1386,Law School
+40109103200,1386,Law School
 40109105300,1369,Oklahoma City Bus Station
 40109106100,1397,Adventure DistrictTrain Station
-40109109400,1388,Northwest 10th Street
-40109109600,1385,Broadway Avenue
 40109109700,1371,Ballpark
-40109109900,1385,Broadway Avenue
-40109980006,1388,Northwest 10th Street
+40109109900,1368,Scissortail Park
+40109980006,1386,Law School
 40109980007,1380,Library
 40109980009,1368,Scissortail Park
 40143002500,1459,Tulsa Greyhound station
 41001950100,5492,McEwen
 41005020102,5604,Willamette Shore Trolley Lake Oswego Station
 41005020201,5604,Willamette Shore Trolley Lake Oswego Station
-41005020800,5611,Milwaukie/Main Street
-41005021200,5608,Southeast Park Avenue
+41005020800,5612,Milwaukie Transit Center
 41005022201,5610,Clackamas Town Center Transit Center
 41005022301,5602,Oregon City
 41005022400,5601,Oregon City Transit Center
 41005022707,5598,Wilsonville
-41007950100,5840,Astoria Basin Street
-41007950200,5846,9th Street
-41007950300,5841,17th Street
 41027950100,5715,Parkdale
 41027950301,5834,Hood River
 41027950400,5830,Lenz
@@ -7367,36 +5901,23 @@ geoid,station_id,name
 41047002502,5593,Brooks Historical Society Depot
 41051000102,5619,Oaks Park
 41051000201,5617,Southeast Tacoma/Johnson Creek
-41051000202,5620,Southeast Bybee Boulevard
-41051000601,5621,Lents Town Center/Southeast Foster Road
-41051000602,5621,Lents Town Center/Southeast Foster Road
-41051001000,5623,Southeast 17th Avenue & Holgate Boulevard
+41051001000,5633,Southeast 17th & Rhine MAX Station
 41051001101,5650,OMSI/Southeast Water
 41051001102,5650,OMSI/Southeast Water
-41051001602,5676,Southeast Main Street
-41051001702,5793,Northeast 82nd Avenue
-41051001703,5793,Northeast 82nd Avenue
-41051001801,5756,Northeast 60th Avenue
-41051001802,5756,Northeast 60th Avenue
-41051001900,5791,Hollywood/Northeast 42nd Avenue
+41051001702,5790,Gateway North
 41051002101,5704,Southeast Grand & Stark
-41051002102,5770,Lloyd Center/Northeast 11th Avenue
+41051002102,5704,Southeast Grand & Stark
 41051002303,5752,Northeast Martin Luther King & Hoyt
-41051002402,5770,Lloyd Center/Northeast 11th Avenue
-41051002600,5791,Hollywood/Northeast 42nd Avenue
-41051002702,5791,Hollywood/Northeast 42nd Avenue
-41051002802,5756,Northeast 60th Avenue
-41051003401,5809,North Killingsworth Street
+41051002402,5752,Northeast Martin Luther King & Hoyt
 41051003402,5803,Overlook Park
-41051003501,5809,North Killingsworth Street
 41051003502,5803,Overlook Park
 41051003701,5819,North Lombard Transit Center
-41051003702,5809,North Killingsworth Street
+41051003702,5813,Rosa Parks
 41051003801,5819,North Lombard Transit Center
-41051003802,5814,North Rosa Parks Way
-41051003803,5809,North Killingsworth Street
+41051003802,5813,Rosa Parks
+41051003803,5813,Rosa Parks
 41051004601,5658,Zoo Train
-41051004602,5693,Goose Hollow/Southwest Jefferson Street
+41051004602,5658,Zoo Train
 41051004700,5762,Northwest Lovejoy & 22nd
 41051004800,5762,Northwest Lovejoy & 22nd
 41051004901,5762,Northwest Lovejoy & 22nd
@@ -7406,35 +5927,23 @@ geoid,station_id,name
 41051005101,5766,Northwest Lovejoy & 13th
 41051005102,5759,Portland Union Station
 41051005103,5759,Portland Union Station
-41051005201,5693,Goose Hollow/Southwest Jefferson Street
-41051005202,5693,Goose Hollow/Southwest Jefferson Street
-41051005500,5693,Goose Hollow/Southwest Jefferson Street
+41051005201,5699,Southwest 11th & Taylor
+41051005202,5699,Southwest 11th & Taylor
+41051005500,5699,Southwest 11th & Taylor
 41051005601,5670,PSU Urban Center
 41051005602,5670,PSU Urban Center
 41051005701,5640,South Waterfront/South Moody
 41051005702,5670,PSU Urban Center
-41051005901,5626,Bancroft Street
-41051005902,5626,Bancroft Street
-41051006403,5615,Barbur Boulevard Transit Center
-41051006502,5615,Barbur Boulevard Transit Center
+41051005901,5627,South Lowell & Bond
+41051005902,5627,South Lowell & Bond
 41051007202,5824,Delta Park/Vanport
 41051007300,5816,Cascades
 41051007700,5807,Parkrose/Sumner Transit Center
 41051007800,5807,Parkrose/Sumner Transit Center
-41051008100,5730,East 122nd Avenue
-41051008201,5676,Southeast Main Street
-41051008203,5730,East 122nd Avenue
-41051008301,5630,Southeast Powell Boulevard
-41051008302,5630,Southeast Powell Boulevard
-41051008902,5618,Southeast Flavel Street
-41051009202,5729,East 148th Avenue
-41051009204,5730,East 122nd Avenue
-41051009301,5729,East 148th Avenue
-41051009604,5710,Rockwood/East 188th Avenue
-41051009606,5725,East 172nd Avenue
-41051009801,5685,Ruby Junction/East 197th Avenue
-41051010001,5637,Cleveland Avenue
-41051010601,5705,Galleria/Southwest 10th Avenue
+41051008001,5790,Gateway North
+41051008100,5790,Gateway North
+41051010001,5638,Gresham Central Transit Center
+41051010601,5699,Southwest 11th & Taylor
 41051010602,5690,Yamhill District
 41057960102,5833,Wheeler - Norm Laknes Station
 41057960200,5806,Garibaldi
@@ -7444,18 +5953,17 @@ geoid,station_id,name
 41067030900,5616,Hall/Nimbus
 41067031011,5616,Hall/Nimbus
 41067031302,5624,Beaverton Transit Center
-41067031402,5628,Millikan Way
-41067031618,5691,Willow Creek/Southwest 185th Avenue Transit Center
-41067031619,5691,Willow Creek/Southwest 185th Avenue Transit Center
-41067031623,5646,Merlo Road/Southwest 158th Avenue
+41067031402,5636,Beaverton Creek
+41067031618,5736,Quatama
+41067031625,5736,Quatama
+41067031626,5736,Quatama
 41067032003,5603,Tualatin
 41067032404,5750,Hillsboro Airport/Fairgrounds
-41067032409,5713,Washington/Southeast 12th Avenue
+41067032409,5714,Hillsboro Health District
 41067032413,5775,Orenco
 41067032414,5775,Orenco
 41067032501,5714,Hillsboro Health District
 41067032604,5728,Hatfield Government Center
-41067032606,5713,Washington/Southeast 12th Avenue
 41067032608,5765,Hawthorn Farm
 41067032611,5775,Orenco
 42001031501,2592,Gettysburg & Harrisburg Railroad Depot
@@ -7609,8 +6117,6 @@ geoid,station_id,name
 42029307400,2889,Parkesburg
 42029311401,3028,Thorndale
 42029980000,2882,West Chester Transportation Center
-42039111100,4482,Perry Street Station
-42039111200,4482,Perry Street Station
 42041011700,3173,Train Station
 42043020100,3210,Harrisburg Transportation Center
 42043020300,3210,Harrisburg Transportation Center
@@ -7619,19 +6125,17 @@ geoid,station_id,name
 42043023700,3185,Middletown Station
 42043023800,3182,M&H Railroad
 42045400302,2778,Fernwood-Yeadon
-42045400401,2902,69th Street Transportation Center
-42045400402,2888,Walnut Street
-42045400500,2902,69th Street Transportation Center
-42045400700,2888,Walnut Street
-42045400801,2868,Beverly Boulevard
-42045400802,2855,Lansdowne Avenue
-42045400900,2840,Irvington Road
-42045401000,2819,Huey Avenue
+42045400500,2917,Parkview
+42045400600,2917,Parkview
+42045400802,2849,Drexel Park
+42045400900,2849,Drexel Park
+42045401000,2845,Aronimink
+42045401103,2845,Aronimink
 42045401200,2801,Drexeline
-42045401302,2819,Huey Avenue
-42045401303,2830,Anderson Avenue
+42045401302,2845,Aronimink
+42045401303,2801,Drexeline
 42045401401,2790,Drexel Manor
-42045401402,2763,Creek Road
+42045401402,2790,Drexel Manor
 42045401502,2651,Secane
 42045401600,2771,Lansdowne
 42045401700,2778,Fernwood-Yeadon
@@ -7640,20 +6144,18 @@ geoid,station_id,name
 42045402000,2771,Lansdowne
 42045402100,2778,Fernwood-Yeadon
 42045402200,2778,Fernwood-Yeadon
-42045402300,2707,Chester Avenue & Alfred Avenue
+42045402300,2710,Yeadon Loop
 42045402400,2642,Darby
-42045402500,2669,Main Street & Mill Street
-42045402600,2707,Chester Avenue & Alfred Avenue
-42045402700,2654,Main Street & Front Street
+42045402500,2678,Darby Transportation Center
+42045402600,2678,Darby Transportation Center
+42045402700,2642,Darby
 42045402800,2637,Curtis Park
 42045402900,2637,Curtis Park
 42045403001,2651,Secane
-42045403002,2639,MacDade Boulevard
-42045403101,2639,MacDade Boulevard
-42045403103,2639,MacDade Boulevard
-42045403104,2669,Main Street & Mill Street
+42045403103,2678,Darby Transportation Center
+42045403104,2678,Darby Transportation Center
 42045403200,2691,Primos
-42045403300,2725,Springfield Road
+42045403300,2691,Primos
 42045403401,2623,Folcroft
 42045403501,2620,Glenolden
 42045403502,2620,Glenolden
@@ -7667,37 +6169,31 @@ geoid,station_id,name
 42045404800,2602,Eddystone
 42045404900,2600,Chester Transportation Center
 42045405000,2600,Chester Transportation Center
-42045405300,2593,Highland Avenue
-42045405400,2593,Highland Avenue
 42045406600,2589,Marcus Hook
 42045406700,2589,Marcus Hook
 42045407102,2635,Elwyn
 42045407202,2624,Wawa
 42045407401,2648,Pine Ridge
 42045407404,2627,Wallingford
-42045407501,2656,Providence Road
-42045407502,2656,Providence Road
+42045407501,2645,Media
+42045407502,2645,Media
 42045407600,2625,Swarthmore
 42045407700,2636,Morton
-42045407801,2650,Paper Mill Road
-42045407802,2760,Springfield Road
-42045407803,2712,Woodland Avenue
-42045407804,2760,Springfield Road
+42045407801,2672,Springfield Mall
+42045407804,2801,Drexeline
 42045407805,2651,Secane
 42045407806,2636,Morton
 42045407902,2645,Media
 42045408300,3050,Haverford
 42045408700,3033,Ardmore Junction
 42045408800,3033,Ardmore Junction
-42045408900,2982,Township Line Road
-42045409601,3063,Roberts Road
+42045408900,3011,Penfield
 42045409602,3072,Garrett Hill
 42045409803,3097,Wayne
 42045409804,3094,Saint Davids
 42045410101,2744,Locksley
 42045410500,2907,Millbourne
 42045410602,2636,Morton
-42045410700,2593,Highland Avenue
 42045410800,2630,Moylan-Rose Valley
 42045980100,3086,Villanova
 42045980200,3096,Radnor
@@ -7736,7 +6232,7 @@ geoid,station_id,name
 42091200401,3178,Hatboro
 42091200402,3178,Hatboro
 42091200703,3213,Colmar
-42091200901,3203,9th Street
+42091200901,3201,Lansdale Septa
 42091200902,3201,Lansdale Septa
 42091200903,3198,Pennbrook
 42091200907,3201,Lansdale Septa
@@ -7769,11 +6265,7 @@ geoid,station_id,name
 42091203000,3165,Fort Washington
 42091203105,3111,Miquon
 42091203106,3125,Spring Mill
-42091203601,3159,Elm Street
-42091203801,3159,Elm Street
-42091203803,3159,Elm Street
-42091203804,3159,Elm Street
-42091203901,3159,Elm Street
+42091203901,3151,Norristown
 42091203902,3151,Norristown
 42091204103,3123,Conshohocken
 42091204104,3123,Conshohocken
@@ -7790,8 +6282,7 @@ geoid,station_id,name
 42091205402,3047,Ardmore
 42091205501,3047,Ardmore
 42091205600,3044,Narberth
-42091205700,3141,DeKalb Street
-42091205806,3141,DeKalb Street
+42091205700,3145,Bridgeport
 42091205904,3120,Gulph Mills
 42091205905,3133,Hughes Park
 42091205906,3120,Gulph Mills
@@ -7799,25 +6290,25 @@ geoid,station_id,name
 42091980300,3136,King of Prussia Transit Center
 42095014300,3626,Easton Intermodal Transportation Center
 42095014400,3626,Easton Intermodal Transportation Center
-42101000101,2850,2nd Street
+42101000101,2870,Franklin Square
 42101000102,2870,Franklin Square
 42101000200,2870,Franklin Square
 42101000300,2866,Suburban Station
-42101000401,2875,Philadelphia 30th Street Station
+42101000401,2866,Suburban Station
 42101000403,2866,Suburban Station
 42101000404,2866,Suburban Station
 42101000500,2859,Jefferson Station
 42101000600,2817,9th-10th & Locust
 42101000701,2837,15th-16th & Locust
-42101000702,2875,Philadelphia 30th Street Station
-42101000801,2875,Philadelphia 30th Street Station
+42101000702,2866,Suburban Station
+42101000801,2829,Penn Medicine
 42101000803,2837,15th-16th & Locust
 42101000805,2837,15th-16th & Locust
 42101000806,2837,15th-16th & Locust
 42101000901,2837,15th-16th & Locust
 42101000902,2817,9th-10th & Locust
 42101001001,2817,9th-10th & Locust
-42101001002,2850,2nd Street
+42101001002,2817,9th-10th & Locust
 42101001101,2817,9th-10th & Locust
 42101001102,2817,9th-10th & Locust
 42101001201,2829,Penn Medicine
@@ -7851,98 +6342,48 @@ geoid,station_id,name
 42101004103,2705,Snyder
 42101004104,2658,Oregon
 42101005400,2619,Eastwick
-42101005500,2634,Island Avenue & 76th Street
-42101005600,2622,Island Avenue & Suffolk Avenue
-42101006000,2634,Island Avenue & 76th Street
-42101006100,2694,Elmwood Avenue & 65th Street
-42101006200,2662,Elmwood Avenue & 70th Street
-42101006300,2698,Woodland Avenue & 68th Street
-42101006400,2732,65th Street & Chester Avenue
-42101006500,2757,60th Street & Chester Avenue
-42101006600,2730,Woodland Avenue & 62nd Street
-42101006700,2694,Elmwood Avenue & 65th Street
-42101007000,2765,Woodland Avenue & 55th Street
-42101007101,2765,Woodland Avenue & 55th Street
-42101007102,2822,Baltimore Avenue & Broomall Street
+42101005500,2642,Darby
+42101005600,2619,Eastwick
+42101006300,2710,Yeadon Loop
+42101006400,2710,Yeadon Loop
+42101006500,2802,Angora
+42101007102,2802,Angora
 42101007200,2802,Angora
-42101007300,2822,Baltimore Avenue & Broomall Street
-42101007400,2777,Woodland Avenue & 51st Street
-42101007700,2800,Woodland Avenue & 46th Street
-42101007800,2833,Baltimore Avenue & Florence Avenue
-42101007900,2833,Baltimore Avenue & Florence Avenue
-42101008000,2822,Baltimore Avenue & Broomall Street
+42101008000,2802,Angora
 42101008101,2802,Angora
-42101008102,2822,Baltimore Avenue & Broomall Street
-42101008200,2795,Baltimore Avenue & 61st Street
-42101008301,2899,60th Street
-42101008302,2899,60th Street
-42101008400,2896,56th Street
-42101008500,2891,52nd Street
-42101008601,2887,46th Street
-42101008602,2887,46th Street
-42101008701,2887,46th Street
-42101008702,2846,40th Street Portal
-42101008801,2864,36th Street
-42101008802,2846,40th Street Portal
-42101009000,2875,Philadelphia 30th Street Station
-42101009100,2879,40th Street
-42101009200,2887,46th Street
-42101009300,2891,52nd Street
-42101009400,2896,56th Street
-42101009500,2899,60th Street
-42101009600,2899,60th Street
-42101010000,2988,Lansdowne Avenue & 63rd Street
-42101010100,2927,Girard Avenue & 61st Street
-42101010200,2937,Girard Avenue & 57th Street
-42101010300,2945,Girard Avenue & 52nd Street
-42101010400,2940,Lancaster Avenue & Wyalusing Avenue
-42101010500,2940,Lancaster Avenue & Wyalusing Avenue
-42101010600,2911,Lancaster Avenue & 42nd Street
-42101010700,2911,Lancaster Avenue & 42nd Street
-42101010800,2904,Lancaster Avenue & Haverford Avenue
-42101010900,2904,Lancaster Avenue & Haverford Avenue
-42101011000,2974,Girard Avenue & 41st Street
-42101011100,2945,Girard Avenue & 52nd Street
-42101011200,2937,Girard Avenue & 57th Street
-42101011300,2994,Lansdowne Avenue & 58th Street
-42101011400,2988,Lansdowne Avenue & 63rd Street
-42101011500,2988,Lansdowne Avenue & 63rd Street
+42101008102,2802,Angora
+42101008200,2802,Angora
+42101008301,2907,Millbourne
+42101008801,2829,Penn Medicine
+42101009600,2907,Millbourne
+42101010000,2907,Millbourne
+42101011400,3024,Overbrook
 42101011700,3024,Overbrook
-42101011800,2994,Lansdowne Avenue & 58th Street
-42101011900,3025,Wynnefield Avenue
 42101012000,3038,Bala
-42101012100,3025,Wynnefield Avenue
+42101012100,3038,Bala
 42101012204,3038,Bala
 42101012501,2866,Suburban Station
-42101012502,2875,Philadelphia 30th Street Station
-42101013100,2935,Girard Avenue & 7th Street
+42101012502,2866,Suburban Station
+42101013100,2912,Fairmount
 42101013200,2912,Fairmount
 42101013300,2912,Fairmount
-42101013401,2957,South College Avenue & 24th Street
 42101013402,2912,Fairmount
-42101013500,2957,South College Avenue & 24th Street
-42101013601,2957,South College Avenue & 24th Street
-42101013602,2957,South College Avenue & 24th Street
-42101013701,2981,Girard Avenue & 29th Street
-42101013702,2981,Girard Avenue & 29th Street
-42101013800,2957,South College Avenue & 24th Street
-42101013900,2957,South College Avenue & 24th Street
-42101014000,2954,Girard Avenue & 17th Street
-42101014100,2935,Girard Avenue & 7th Street
-42101014201,2935,Girard Avenue & 7th Street
+42101013500,2912,Fairmount
+42101013900,3007,Cecil B. Moore
+42101014000,3007,Cecil B. Moore
+42101014100,2912,Fairmount
+42101014201,2921,Girard
 42101014202,2921,Girard
-42101014300,2968,Girard Av & Richmond St
+42101014300,2921,Girard
 42101014400,2921,Girard
 42101014500,3013,Temple University
 42101014600,3007,Cecil B. Moore
 42101014700,3007,Cecil B. Moore
 42101014800,3007,Cecil B. Moore
-42101014900,2981,Girard Avenue & 29th Street
 42101015300,3022,Susquehanna-Dauphin
 42101015600,3013,Temple University
 42101015700,3006,Berks
-42101015800,2942,Girard Avenue & Palmer Street
-42101016001,2997,Richmond St & Lehigh Ave
+42101015800,2921,Girard
 42101016002,3019,York-Dauphin
 42101016100,3019,York-Dauphin
 42101016200,3019,York-Dauphin
@@ -7966,8 +6407,6 @@ geoid,station_id,name
 42101017702,3026,Somerset
 42101017800,3026,Somerset
 42101017900,3026,Somerset
-42101018001,2997,Richmond St & Lehigh Ave
-42101018002,3014,Richmond St & Clearfield St
 42101018801,3037,Tioga
 42101018802,3037,Tioga
 42101019000,3045,Erie-Torresdale
@@ -7983,7 +6422,6 @@ geoid,station_id,name
 42101020300,3059,Hunting Park
 42101020400,3059,Hunting Park
 42101020500,3065,Wayne Junction
-42101020600,3068,Queen Lane
 42101020701,3053,East Falls
 42101020702,3053,East Falls
 42101020800,3053,East Falls
@@ -8000,17 +6438,16 @@ geoid,station_id,name
 42101023700,3104,Carpenter
 42101023800,3082,Tulpehocken
 42101023900,3082,Tulpehocken
-42101024000,3068,Queen Lane
+42101024000,3082,Tulpehocken
 42101024100,3085,Germantown
-42101024200,3068,Queen Lane
-42101024300,3068,Queen Lane
+42101024200,3085,Germantown
+42101024300,3065,Wayne Junction
 42101024400,3065,Wayne Junction
 42101024500,3083,Wister
 42101024600,3085,Germantown
 42101024700,3085,Germantown
-42101024800,3103,Washington Lane
-42101024900,3103,Washington Lane
-42101025200,3103,Washington Lane
+42101024800,3085,Germantown
+42101025200,3085,Germantown
 42101025300,3113,Stenton
 42101025400,3113,Stenton
 42101025500,3113,Stenton
@@ -8065,26 +6502,20 @@ geoid,station_id,name
 42101036501,3163,Somerton
 42101036700,2893,Spring Garden
 42101036901,2829,Penn Medicine
-42101036902,2864,36th Street
+42101036902,2829,Penn Medicine
 42101037200,2658,Oregon
 42101037300,2631,NRG
 42101037500,3024,Overbrook
 42101037600,2870,Franklin Square
 42101037700,3013,Temple University
-42101037800,2997,Richmond St & Lehigh Ave
 42101038000,3052,Bridesburg
 42101038200,3045,Erie-Torresdale
 42101038500,3128,Chestnut Hill West
 42101038700,3128,Chestnut Hill West
-42101038800,3108,Allen Lane
-42101038900,3103,Washington Lane
-42101039100,2741,Elmwood Avenue & 57th Street
-42101980002,2983,Girard Avenue & 34th Street
-42101980003,2875,Philadelphia 30th Street Station
+42101038800,3104,Carpenter
 42101980400,2610,Airport Terminal A
 42101980500,3059,Hunting Park
 42101980600,2631,NRG
-42101980800,2902,69th Street Transportation Center
 42107002600,3986,Tamaqua
 42117950800,4573,Wellsboro
 42121201100,4414,Rynd Farm Station
@@ -8153,7 +6584,6 @@ geoid,station_id,name
 47065011444,1272,Grand Junction
 47065012000,1265,Point Park
 47065012200,1271,East Chattanooga
-47085130300,1433,Greyhound Half-Way House
 47093000902,1423,Three Rivers Rambler
 47093006901,1423,Three Rivers Rambler
 47093006902,1423,Three Rivers Rambler
@@ -8162,8 +6592,7 @@ geoid,station_id,name
 47157001600,1302,Farm Train Station
 47157002100,1303,Convention Center
 47157002600,1302,Farm Train Station
-47157003400,1285,Cleveland Street
-47157003600,1285,Cleveland Street
+47157003600,1286,Pauline
 47157003700,1286,Pauline
 47157003800,1286,Pauline
 47157003900,1290,Orleans
@@ -8171,7 +6600,7 @@ geoid,station_id,name
 47157004300,1278,Central Station
 47157011300,1303,Convention Center
 47157011401,1290,Orleans
-47157011402,1295,Third Street
+47157011402,1284,"Dr. Martin Luther King, Jr."
 47189030202,1466,Martha
 47189030206,1467,Hamilton Springs
 47189030311,1464,Mount Juliet
@@ -8199,11 +6628,9 @@ geoid,station_id,name
 48085031806,749,UT Dallas
 48085031813,749,UT Dallas
 48085031815,746,Galatyn Park
-48085031901,752,Shiloh Road
-48085031902,756,Parker Road
+48085031902,755,Downtown Plano
 48085031904,750,CityLine/Bush
-48085032012,756,Parker Road
-48085032014,752,Shiloh Road
+48085032003,755,Downtown Plano
 48091310302,217,Landa Park Railroad Depot
 48097000500,873,Gainesville
 48113000202,678,SMU/Mockingbird
@@ -8252,31 +6679,24 @@ geoid,station_id,name
 48113006701,564,Cockrell Hill Transfer Location
 48113007203,687,Bachman
 48113007204,687,Bachman
-48113007805,731,Forest Lane
 48113007809,688,White Rock
-48113007819,699,Park Lane
-48113007822,699,Park Lane
+48113007815,711,Walnut Hill
+48113007822,711,Walnut Hill
+48113007823,711,Walnut Hill
 48113007824,707,Lake Highlands
 48113007826,707,Lake Highlands
 48113007827,707,Lake Highlands
 48113007828,733,LBJ/Central
 48113007829,733,LBJ/Central
-48113007830,699,Park Lane
-48113007832,699,Park Lane
 48113007834,719,LBJ/Skillman
 48113007835,719,LBJ/Skillman
-48113007909,685,Lovers Lane
-48113007913,685,Lovers Lane
 48113007914,678,SMU/Mockingbird
-48113007915,699,Park Lane
 48113008401,587,Lawnview
 48113008402,587,Lawnview
 48113008704,533,VA Medical Center
 48113009301,553,Buckner
-48113009610,717,Royal Lane
 48113009701,709,Walnut Hill/Denton
 48113009803,709,Walnut Hill/Denton
-48113009900,717,Royal Lane
 48113010001,654,Market Center Station
 48113010003,629,Victory
 48113010601,601,Bernal/Singleton Transfer Location
@@ -8284,6 +6704,7 @@ geoid,station_id,name
 48113011004,528,Red Bird Transit Center
 48113011300,523,UNT Dallas
 48113013008,707,Lake Highlands
+48113013104,711,Walnut Hill
 48113013620,743,Knoll Trail
 48113013621,743,Knoll Trail
 48113013628,742,Addison
@@ -8295,7 +6716,7 @@ geoid,station_id,name
 48113014157,739,Cypress Waters
 48113014204,686,University of Dallas
 48113014207,705,Irving Convention Center
-48113014208,689,600 Las Colinas Boulevard
+48113014208,691,Bell Tower
 48113014209,694,Las Colinas Urban Center
 48113014313,710,Hidden Ridge
 48113014314,702,Dallas College North Lake Campus
@@ -8320,7 +6741,7 @@ geoid,station_id,name
 48113019052,746,Galatyn Park
 48113019053,744,Arapaho Center
 48113019101,738,Spring Valley
-48113019302,685,Lovers Lane
+48113019302,678,SMU/Mockingbird
 48113019900,564,Cockrell Hill Transfer Location
 48113020300,596,MLK Jr.
 48113020401,621,Baylor University Medical Center
@@ -8368,9 +6789,9 @@ geoid,station_id,name
 48201310400,232,Lockwood/Eastwood
 48201310500,231,Altic/Howard Hughes
 48201310600,231,Altic/Howard Hughes
-48201310800,228,Cesar Chavez/67th Street
-48201310900,228,Cesar Chavez/67th Street
-48201311001,228,Cesar Chavez/67th Street
+48201310800,227,Magnolia Park Transit Center
+48201310900,227,Magnolia Park Transit Center
+48201311001,227,Magnolia Park Transit Center
 48201312000,219,UH South/University Oaks
 48201312200,225,Elgin/Third Ward
 48201312400,225,Elgin/Third Ward
@@ -8422,7 +6843,7 @@ geoid,station_id,name
 48439106525,656,Trinity Lakes Station
 48439113109,577,Texas Depot
 48439113218,690,North Richland Hills/Smithfield
-48439113712,735,Grapevine-Main Street
+48439113712,736,Grapevine Vintage Railroad Historic Train Depot
 48439113811,683,North Richland Hills/Iron Horse
 48439121702,577,Texas Depot
 48439123302,573,Fort Worth Central
@@ -8498,7 +6919,6 @@ geoid,station_id,name
 49035111500,3763,Central Pointe
 49035111601,3620,Meadowbrook
 49035112101,3516,Murray Central
-49035112202,3464,Fashion Place West
 49035112402,3429,Midvale Center
 49035112404,3441,Midvale Fort Union
 49035112405,3437,Bingham Junction
@@ -8506,16 +6926,12 @@ geoid,station_id,name
 49035112620,3369,Sandy Civic Center
 49035112621,3369,Sandy Civic Center
 49035112700,3381,Sandy Expo
-49035112805,3349,Kimballs Lane
 49035112816,3347,Draper Town Center
 49035112822,3354,Crescent View
-49035112823,3349,Kimballs Lane
 49035112824,3363,South Jordan
 49035112825,3340,Draper
 49035112916,3404,Jordan Valley
-49035112917,3411,2700 West Sugar Factory Road
 49035112918,3421,West Jordan City Center
-49035113101,3382,4800 West Old Bingham Highway
 49035113308,3645,West Valley Central
 49035113310,3645,West Valley Central
 49035113311,3745,River Trail
@@ -8524,7 +6940,7 @@ geoid,station_id,name
 49035114000,3896,Courthouse
 49035114100,3756,Fairmont
 49035114200,3425,Historic Gardner
-49035115210,3352,Daybreak Parkway
+49035115210,3355,South Jordan Downtown
 49035980000,3970,Airport
 49043964305,3764,Kimball Junction Transit Center
 49043964402,3474,St. Regis Hotel
@@ -8603,8 +7019,7 @@ geoid,station_id,name
 51013980200,2198,Ronald Reagan Washington National Airport
 51041100600,1525,Petersburg
 51047930400,2024,Culpeper
-51059420203,2186,Van Dorn Street
-51059420400,2187,Eisenhower Avenue
+51059420400,2180,Huntington
 51059420501,2180,Huntington
 51059420502,2180,Huntington
 51059420503,2180,Huntington
@@ -8613,12 +7028,8 @@ geoid,station_id,name
 51059421002,2175,Franconia–Springfield
 51059422101,2160,Lorton (Auto Train)
 51059430102,2183,Burke Centre
-51059430600,2182,Backlick Road
-51059430902,2181,Rolling Road
-51059431900,2181,Rolling Road
 51059432201,2183,Burke Centre
 51059432202,2183,Burke Centre
-51059452501,2182,Backlick Road
 51059460600,2211,Dunn Loring–Merrifield
 51059461500,2207,Vienna/Fairfax–GMU
 51059461603,2207,Vienna/Fairfax–GMU
@@ -8644,8 +7055,6 @@ geoid,station_id,name
 51059482506,2289,Innovation Center
 51059492500,2178,Clifton
 51085320601,1757,Ashland
-51087200417,1637,Richmond Staples Mill Road
-51087200503,1637,Richmond Staples Mill Road
 51095080104,1520,New France
 51107611020,2305,Ashburn
 51107611031,2305,Ashburn
@@ -8654,26 +7063,15 @@ geoid,station_id,name
 51153901101,2036,Quantico
 51177020206,1992,Spotsylvania
 51179010106,2008,Brooke
-51179010404,2003,Leeland Road
 51191010602,1484,The Depot
-51510200403,2186,Van Dorn Street
-51510200408,2186,Van Dorn Street
-51510200701,2187,Eisenhower Avenue
-51510200703,2189,King Street–Old Town
-51510200704,2187,Eisenhower Avenue
-51510200705,2189,King Street–Old Town
-51510200802,2187,Eisenhower Avenue
+51510200704,2188,Alexandria
+51510200705,2188,Alexandria
+51510200802,2188,Alexandria
 51510201204,2192,Potomac Yard
-51510201300,2190,Braddock Road
-51510201400,2190,Braddock Road
-51510201500,2189,King Street–Old Town
-51510201601,2189,King Street–Old Town
-51510201602,2190,Braddock Road
-51510201802,2190,Braddock Road
-51510201803,2190,Braddock Road
+51510201500,2188,Alexandria
+51510201601,2188,Alexandria
 51510201804,2192,Potomac Yard
-51510201805,2190,Braddock Road
-51510201900,2189,King Street–Old Town
+51510201900,2188,Alexandria
 51510980000,2192,Potomac Yard
 51540000202,1974,Charlottesville
 51540000501,1974,Charlottesville
@@ -8708,16 +7106,9 @@ geoid,station_id,name
 51710004700,1492,NSU
 51710004800,1489,Norfolk
 51710004900,1491,Civic Plaza
-51710006400,1488,Ingleside Road
-51710006902,1486,Newtown Road
-51710007002,1487,Military Highway
 51730811300,1519,Petersburg Trailways Bus Station
-51760020501,1613,Richmond Main Street
-51760020502,1613,Richmond Main Street
-51760030502,1613,Richmond Main Street
 51770001100,1534,Roanoke
 51790000100,1987,Staunton
-51810046010,1486,Newtown Road
 51830370300,1536,Williamsburg
 53007960501,5923,Leavenworth
 53007961001,5890,Wenatchee
@@ -8767,7 +7158,7 @@ geoid,station_id,name
 53033007406,5939,Capitol Hill
 53033007501,5939,Capitol Hill
 53033007502,5939,Capitol Hill
-53033007503,5939,Capitol Hill
+53033007503,5926,Broadway & Marion
 53033007600,5939,Capitol Hill
 53033007901,5939,Capitol Hill
 53033008002,5927,Westlake
@@ -8776,16 +7167,16 @@ geoid,station_id,name
 53033008101,5927,Westlake
 53033008102,5927,Westlake
 53033008200,5927,Westlake
-53033008300,5927,Westlake
-53033008401,5939,Capitol Hill
-53033008402,5939,Capitol Hill
-53033008500,5922,Broadway & Terrace St
-53033008600,5922,Broadway & Terrace St
+53033008300,5926,Broadway & Marion
+53033008401,5926,Broadway & Marion
+53033008402,5926,Broadway & Marion
+53033008500,5926,Broadway & Marion
+53033008600,5926,Broadway & Marion
 53033008700,5917,12th & Jackson
 53033009000,5917,12th & Jackson
-53033009100,5917,12th & Jackson
-53033009200,5913,Seattle King Street
-53033009300,5913,Seattle King Street
+53033009100,5914,International District/Chinatown
+53033009200,5914,International District/Chinatown
+53033009300,5914,International District/Chinatown
 53033009400,5911,Judkins Park
 53033010001,5906,Mount Baker
 53033010002,5907,Beacon Hill
@@ -8807,15 +7198,12 @@ geoid,station_id,name
 53033023808,5932,Bellevue Downtown
 53033024301,5910,Mercer Island
 53033026200,5899,Tukwila
-53033028100,5900,Tukwila International Boulevard
-53033028200,5900,Tukwila International Boulevard
 53033028402,5896,SeaTac/Airport
 53033028801,5891,Angle Lake
 53033028802,5891,Angle Lake
 53033029004,5889,Kent Des Moines
 53033029203,5888,Kent
 53033030003,5887,Star Lake
-53033030006,5885,Federal Way Downtown
 53033030007,5887,Star Lake
 53033030501,5884,Auburn
 53033032313,5958,Marymoor Village
@@ -8826,9 +7214,9 @@ geoid,station_id,name
 53041970900,5857,Chehalis Depot
 53043960100,5952,Eastern Washington Gateway Railroad
 53053060200,5872,Tacoma Dome
-53053061300,5878,6th Ave
+53053061300,5874,St Joseph
 53053061400,5874,St Joseph
-53053061501,5878,6th Ave
+53053061501,5881,Tacoma General
 53053061502,5882,S 4th
 53053061601,5875,Convention Center
 53053061602,5875,Convention Center

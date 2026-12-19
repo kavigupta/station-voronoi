@@ -1,4 +1,5 @@
 import os
+import re
 
 import geopandas as gpd
 import numpy as np
@@ -9,6 +10,10 @@ from station_voronoi.spatial import unit_xyz
 
 MERGE_METERS = 600
 FIELDS = ["station_id", "name", "geoid", "merged_into", "merge_reason"]
+# St and Dr followed by a name are Saint and Doctor
+STREET = re.compile(
+    r"\b(?:Street|St(?!\.? [A-Z])|Road|Rd|Avenue|Ave|Av|Boulevard|Blvd|Drive|Dr(?!\.? [A-Z])|Lane|Way|Place|Parkway|Highway)\b"
+)
 
 
 def ranking(stations):
@@ -38,8 +43,15 @@ def neighborhood_stations(stations, tracts):
     """Each station's tract, and the station it was merged into and why."""
     points = gpd.GeoDataFrame(stations, geometry=gpd.points_from_xy(stations.lon, stations.lat), crs="EPSG:4326")
     inside = gpd.sjoin(points, tracts[["geoid", "geometry"]], predicate="within").drop_duplicates("station_id").reset_index(drop=True)
-    into, reason = merged_into(inside)
-    table = inside[["station_id", "name", "geoid"]].assign(merged_into=into, merge_reason=reason)
+    # streets are often not neighborhoods
+    street = inside.name.str.contains(STREET)
+    into, reason = merged_into(inside[~street].reset_index(drop=True))
+    table = pd.concat(
+        [
+            inside[~street][["station_id", "name", "geoid"]].assign(merged_into=into, merge_reason=reason),
+            inside[street][["station_id", "name", "geoid"]].assign(merged_into=-1, merge_reason="street name"),
+        ]
+    )
     outside = stations[~stations.station_id.isin(inside.station_id)][["station_id", "name"]].assign(
         geoid="", merged_into=-1, merge_reason="in no tract"
     )

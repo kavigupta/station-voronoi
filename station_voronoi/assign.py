@@ -94,7 +94,7 @@ def assign(n, own, weight, distances, edges):
 def build(data_dir, tracts, edges):
     stations = pd.read_csv(os.path.join(data_dir, "stations.csv"), dtype={"wikidata": str}).set_index("station_id")
     kept = pd.read_csv(os.path.join(data_dir, "neighborhood_stations.csv"), dtype={"geoid": str})
-    kept = kept[(kept.merged_into == -1) & kept.geoid.notna()]
+    kept = kept[kept.merge_reason.isna()]
     kept = kept.join(stations[["mode", "lon", "lat", "boardings"]], on="station_id").reset_index(drop=True)
     importance = np.empty(len(kept))
     importance[ranking(kept).index] = np.arange(len(kept))[::-1]
