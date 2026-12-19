@@ -9,11 +9,20 @@ from scipy.spatial import cKDTree
 from station_voronoi.spatial import unit_xyz
 
 MERGE_METERS = 600
-FIELDS = ["station_id", "name", "geoid", "merged_into", "merge_reason"]
+FIELDS = ["station_id", "name", "neighborhood", "geoid", "merged_into", "merge_reason"]
 # St and Dr followed by a name are Saint and Doctor
 STREET = re.compile(
     r"\b(?:Street|St(?!\.? [A-Z])|Road|Rd|Avenue|Ave|Av|Boulevard|Blvd|Drive|Dr(?!\.? [A-Z])|Lane|Way|Place|Parkway|Highway)\b"
 )
+# a hyphen only between a lowercase and an uppercase letter, so 55th-56th-57th Street stays whole
+DASH = re.compile(r"\s*[–—]\s*|\s+-\s+|(?<=[a-z])-(?=[A-Z])")
+
+
+def neighborhood_name(name):
+    """The name's parts between dashes that aren't streets, or "" if all are."""
+    parts = DASH.split(name)
+    kept = [part for part in parts if not STREET.search(part)]
+    return name if len(kept) == len(parts) else "–".join(kept)
 
 
 def ranking(stations):
@@ -43,17 +52,19 @@ def neighborhood_stations(stations, tracts):
     """Each station's tract, and the station it was merged into and why."""
     points = gpd.GeoDataFrame(stations, geometry=gpd.points_from_xy(stations.lon, stations.lat), crs="EPSG:4326")
     inside = gpd.sjoin(points, tracts[["geoid", "geometry"]], predicate="within").drop_duplicates("station_id").reset_index(drop=True)
+    inside["neighborhood"] = inside.name.map(neighborhood_name)
     # streets are often not neighborhoods
-    street = inside.name.str.contains(STREET)
+    street = inside.neighborhood == ""
     into, reason = merged_into(inside[~street].reset_index(drop=True))
+    columns = ["station_id", "name", "neighborhood", "geoid"]
     table = pd.concat(
         [
-            inside[~street][["station_id", "name", "geoid"]].assign(merged_into=into, merge_reason=reason),
-            inside[street][["station_id", "name", "geoid"]].assign(merged_into=-1, merge_reason="street name"),
+            inside[~street][columns].assign(merged_into=into, merge_reason=reason),
+            inside[street][columns].assign(merged_into=-1, merge_reason="street name"),
         ]
     )
     outside = stations[~stations.station_id.isin(inside.station_id)][["station_id", "name"]].assign(
-        geoid="", merged_into=-1, merge_reason="in no tract"
+        neighborhood="", geoid="", merged_into=-1, merge_reason="in no tract"
     )
     return pd.concat([table, outside]).sort_values("station_id")[FIELDS]
 

@@ -47,3 +47,14 @@ def test_stations_named_after_streets_are_left_out():
     stations = frame([(i, name, 0.01 * i, 0, 100 - i) for i, name in enumerate(names)])
     reasons = [reason for _, reason in merges(stations, strips(-0.005, 0.005, 0.015, 0.025, 0.035, 0.045))]
     assert reasons == ["street name", "street name", "", "", "street name"]
+
+
+def test_street_parts_of_dashed_names_are_dropped():
+    expected = {
+        "14th Street–Union Square": "Union Square",
+        "Jackson Heights–Roosevelt Avenue": "Jackson Heights",
+        "Grapevine-Main Street": "Grapevine",
+        "55th-56th-57th Street": "",
+        "Wilkes-Barre": "Wilkes-Barre",
+    }
+    assert {name: neighborhood_stations.neighborhood_name(name) for name in expected} == expected
