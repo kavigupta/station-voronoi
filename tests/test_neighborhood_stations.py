@@ -40,3 +40,10 @@ def test_keeps_best_station_per_tract():
 def test_rail_beats_busier_bus():
     stations = pd.concat([frame([(0, "A", 0.0, 0, 10)]), frame([(1, "B", 0.001, 0, 5000)], "bus")], ignore_index=True)
     assert merges(stations, strips(-0.01, 0.01)) == [(-1, ""), (0, "same tract")]
+
+
+def test_stations_named_after_streets_are_left_out():
+    names = ["Buckeye/Central Ave", "Canal Street", "St. George", "Dr. Martin Luther King, Jr.", "Gallery Place"]
+    stations = frame([(i, name, 0.01 * i, 0, 100 - i) for i, name in enumerate(names)])
+    reasons = [reason for _, reason in merges(stations, strips(-0.005, 0.005, 0.015, 0.025, 0.035, 0.045))]
+    assert reasons == ["street name", "street name", "", "", "street name"]
