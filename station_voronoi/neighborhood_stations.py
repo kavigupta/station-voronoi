@@ -9,6 +9,7 @@ from scipy.spatial import cKDTree
 from station_voronoi.spatial import unit_xyz
 
 MERGE_METERS = 600
+SAME_NAME_METERS = 2000
 FIELDS = ["station_id", "name", "neighborhood", "geoid", "merged_into", "merge_reason"]
 # St and Dr followed by a name are Saint and Doctor
 STREET = re.compile(
@@ -32,15 +33,20 @@ def ranking(stations):
 
 def merged_into(stations):
     """The station each one is merged into and why: going down the ranking, a station is kept unless one already kept is in its
-    tract or, failing that, within MERGE_METERS, in which case it's merged into the closest."""
+    tract, has its neighborhood name within SAME_NAME_METERS, or, failing those, is within MERGE_METERS, in which case it's merged
+    into the closest."""
     xyz = unit_xyz(stations.lon.values, stations.lat.values)
     tree = cKDTree(xyz)
+    names = stations.neighborhood.values
     into, reason = np.full(len(stations), -1), np.full(len(stations), "", dtype=object)
     kept, kept_in = np.zeros(len(stations), bool), {}
     for i in ranking(stations.reset_index(drop=True)).index:
         near = [j for j in tree.query_ball_point(xyz[i], MERGE_METERS) if kept[j]]
+        named = [j for j in tree.query_ball_point(xyz[i], SAME_NAME_METERS) if kept[j] and names[j] == names[i]]
         if stations.geoid.iat[i] in kept_in:
             into[i], reason[i] = kept_in[stations.geoid.iat[i]], "same tract"
+        elif named:
+            into[i], reason[i] = named[0], "same name"
         elif near:
             into[i], reason[i] = min(near, key=lambda j: np.linalg.norm(xyz[i] - xyz[j])), f"within {MERGE_METERS} m"
         else:

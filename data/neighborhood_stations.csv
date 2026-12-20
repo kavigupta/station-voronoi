@@ -1639,7 +1639,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 1637,Richmond Staples Mill Road,,51087200503,-1,street name
 1638,West Field Road,,06081984300,-1,street name
 1639,Rental Car Center,Rental Car Center,06081984300,1633,same tract
-1640,San Bruno,San Bruno,06081604200,-1,
+1640,San Bruno,San Bruno,06081604200,1644,same name
 1641,Needleton,Needleton,08067970706,-1,
 1642,South Hayward,South Hayward,06001435104,-1,
 1643,Long Term Parking,Long Term Parking,06081984300,1633,same tract
@@ -1648,7 +1648,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 1646,South San Francisco,South San Francisco,06081602300,-1,
 1647,Pleasanton,Pleasanton,06001450607,-1,
 1648,South San Francisco,South San Francisco,06081601902,-1,
-1649,Hayward,Hayward,06001436301,-1,
+1649,Hayward,Hayward,06001436301,1651,same name
 1650,Modesto,Modesto,06099002803,-1,
 1651,Hayward,Hayward,06001435400,-1,
 1652,Hinton,Hinton,54089000700,-1,
@@ -2900,7 +2900,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 2898,Lancaster Avenue & Spring Garden Street,,42101010800,-1,street name
 2899,60th Street,,42101009600,-1,street name
 2900,69th Street Transportation Center West Terminal,,42045400500,-1,street name
-2901,Spring Garden,Spring Garden,42101012501,2912,within 600 m
+2901,Spring Garden,Spring Garden,42101012501,2893,same name
 2902,69th Street Transportation Center,,42045400500,-1,street name
 2903,63rd Street,,42101009600,-1,street name
 2904,Lancaster Avenue & Haverford Avenue,,42101010800,-1,street name
@@ -2946,7 +2946,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 2944,Girard Avenue & 54th Street,,42101011200,-1,street name
 2945,Girard Avenue & 52nd Street,,42101011100,-1,street name
 2946,Girard Avenue & Broad Street,,42101014000,-1,street name
-2947,Girard,Girard,42101014000,2912,within 600 m
+2947,Girard,Girard,42101014000,2921,same name
 2948,Haverford Avenue & 62nd Street,,42101010100,-1,street name
 2949,Lancaster Avenue & 47th Street,,42101010500,-1,street name
 2950,Girard Avenue & 16th Street,,42101014000,-1,street name
@@ -3049,7 +3049,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3047,Ardmore,Ardmore,42091205402,-1,
 3048,Riverton,Riverton,34005700200,-1,
 3049,Erie,Erie,42101020000,-1,
-3050,Haverford,Haverford,42045408300,-1,
+3050,Haverford,Haverford,42045408300,3054,same name
 3051,Church,Church,42101029300,-1,
 3052,Bridesburg,Bridesburg,42101029900,-1,
 3053,East Falls,East Falls,42101020701,-1,
@@ -3079,7 +3079,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3077,Stadium-Ithan Avenue,Stadium,42045980100,3086,same tract
 3078,Holmesburg Junction,Holmesburg Junction,42101032900,-1,
 3079,Olney,Olney,42101027300,-1,
-3080,Villanova,Villanova,42045409701,3086,within 600 m
+3080,Villanova,Villanova,42045409701,3086,same name
 3081,Ivy Ridge,Ivy Ridge,42101021600,-1,
 3082,Tulpehocken,Tulpehocken,42101023900,-1,
 3083,Wister,Wister,42101024500,-1,
@@ -3089,7 +3089,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3087,Olney Transportation Center,Olney Transportation Center,42101028200,-1,
 3088,Riverside,Riverside,34005700703,-1,
 3089,Fern Rock Transportation Center,Fern Rock Transportation Center,42101027600,-1,
-3090,Radnor,Radnor,42045409701,3096,within 600 m
+3090,Radnor,Radnor,42045409701,3096,same name
 3091,Upsal,Upsal,42101023600,-1,
 3092,Daylesford,Daylesford,42029300104,-1,
 3093,Paoli,Paoli,42029300103,-1,
@@ -3427,7 +3427,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3425,Historic Gardner,Historic Gardner,49035114200,-1,
 3426,Kings Highway,,36047055200,-1,street name
 3427,Avenue P,,36047043800,-1,street name
-3428,Far Rockaway,Far Rockaway,36081103202,3419,within 600 m
+3428,Far Rockaway,Far Rockaway,36081103202,3419,same name
 3429,Midvale Center,Midvale Center,49035112402,-1,
 3430,Bay Parkway,,36047043200,-1,street name
 3431,Inwood,Inwood,36059411100,-1,
@@ -3516,7 +3516,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3514,New Lots Avenue,,36047092000,-1,street name
 3515,Federal Circle,Federal Circle,36081071600,3482,same tract
 3516,Murray Central,Murray Central,49035112101,-1,
-3517,15th Street–Prospect Park,Prospect Park,36047016900,-1,
+3517,15th Street–Prospect Park,Prospect Park,36047016900,3525,same name
 3518,25th Street,,36047010100,-1,street name
 3519,Howard Beach–JFK Airport,Howard Beach–JFK Airport,36081088400,-1,
 3520,Wanamakers,Wanamakers,42077005302,-1,
@@ -3542,7 +3542,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3540,Elizabeth,Elizabeth,34039039900,-1,
 3541,Roselle Park,Roselle Park,34039033900,-1,
 3542,Tyrone,Tyrone,42013010101,-1,
-3543,President Street–Medgar Evers College,Medgar Evers College,36047031900,-1,
+3543,President Street–Medgar Evers College,Medgar Evers College,36047031900,3554,same name
 3544,Westwood,Westwood,36059411800,3509,same tract
 3545,Aqueduct–North Conduit Avenue,Aqueduct,36081008800,-1,
 3546,Laurelton,Laurelton,36081068200,-1,
@@ -3620,7 +3620,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3618,Fulton Street,,36047003300,-1,street name
 3619,Terminal A,Terminal A,34013980200,3677,same tract
 3620,Meadowbrook,Meadowbrook,49035111601,-1,
-3621,Clinton–Washington Avenues,Clinton–Washington Avenues,36047019700,3605,within 600 m
+3621,Clinton–Washington Avenues,Clinton–Washington Avenues,36047019700,3605,same name
 3622,Lindenhurst,Lindenhurst,36103124002,-1,
 3623,Hoyt–Schermerhorn Streets,Hoyt–Schermerhorn Streets,36047004100,3638,within 600 m
 3624,Wilson Avenue,,36047041100,-1,street name
@@ -3741,7 +3741,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3739,Franklin Street,,36061003300,-1,street name
 3740,Grove Street,,34017007002,-1,street name
 3741,Harborside Financial Center,Harborside Financial Center,34017007602,-1,
-3742,Forest Hills,Forest Hills,36081073700,3749,within 600 m
+3742,Forest Hills,Forest Hills,36081073700,3749,same name
 3743,Canal Street,,36061004700,-1,street name
 3744,Elmont–UBS Arena,Elmont–UBS Arena,36059404800,-1,
 3745,River Trail,River Trail,49035113311,-1,
@@ -3795,7 +3795,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3793,Union Square,Union Square,36061006100,-1,
 3794,Newark Penn Station,Newark Penn Station,34013007900,-1,
 3795,Roosevelt Field Mall Bus Terminal,Roosevelt Field Mall Bus Terminal,36059407301,-1,
-3796,14th Street–Union Square,Union Square,36061005200,3793,within 600 m
+3796,14th Street–Union Square,Union Square,36061005200,3793,same name
 3797,Merillon Avenue,,36059406400,-1,street name
 3798,Hoboken,Hoboken,34017018301,3792,same tract
 3799,Farmingdale,Farmingdale,36059520401,-1,
@@ -3838,16 +3838,16 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 3836,Riverfront Stadium,Riverfront Stadium,34013022900,3827,same tract
 3837,61st Street–Woodside,Woodside,36081026100,-1,
 3838,South Orange,South Orange,34013019300,-1,
-3839,Woodside,Woodside,36081025900,3837,within 600 m
+3839,Woodside,Woodside,36081025900,3837,same name
 3840,69th Street,,36081026300,-1,street name
 3841,33rd Street,,36061007200,-1,street name
 3842,Court Square,Court Square,36081001901,-1,
 3843,Jackson Heights–Roosevelt Avenue,Jackson Heights,36081026700,-1,
 3844,74th Street–Broadway,Broadway,36081028900,3843,within 600 m
 3845,Broad Street Station,,34013022900,-1,street name
-3846,82nd Street–Jackson Heights,Jackson Heights,36081028300,-1,
+3846,82nd Street–Jackson Heights,Jackson Heights,36081028300,3843,same name
 3847,Newark Broad Street,,34013022900,-1,street name
-3848,Court Square–23rd Street,Court Square,36081001903,3842,within 600 m
+3848,Court Square–23rd Street,Court Square,36081001903,3842,same name
 3849,90th Street–Elmhurst Avenue,,36081027701,-1,street name
 3850,33rd Street,,36061010100,-1,street name
 3851,9th Street–Congress Street,,34017000300,-1,street name
@@ -4162,7 +4162,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 4160,233rd Street,,36005042000,-1,street name
 4161,Anderson Street,,34003023100,-1,street name
 4162,Southampton,Southampton,36103190802,-1,
-4163,Woodlawn,Woodlawn,36005045101,-1,
+4163,Woodlawn,Woodlawn,36005045101,4156,same name
 4164,Mount Arlington,Mount Arlington,34027045300,-1,
 4165,Netcong,Netcong,34027046000,-1,
 4166,Nereid Avenue,,36005041800,-1,street name
@@ -4171,7 +4171,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 4169,Wakefield–241st Street,Wakefield,36005043400,-1,
 4170,Lake Hopatcong,Lake Hopatcong,34027045402,-1,
 4171,Riverdale,Riverdale,36005030900,-1,
-4172,Wakefield,Wakefield,36119001505,4169,within 600 m
+4172,Wakefield,Wakefield,36119001505,4169,same name
 4173,Mount Olive,Mount Olive,34027046110,-1,
 4174,Pelham,Pelham,36119005400,-1,
 4175,New Bridge Landing,New Bridge Landing,34003048100,-1,
@@ -4601,7 +4601,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 4599,59th Street (University of Chicago),,17031411100,-1,street name
 4600,55th-56th-57th Street,,17031411000,-1,street name
 4601,Summit,Summit,17031820300,-1,
-4602,Garfield,Garfield,17031400300,-1,
+4602,Garfield,Garfield,17031400300,4607,same name
 4603,Belmont,Belmont,17043846002,-1,
 4604,Downers Grove Main Street,,17043844901,-1,street name
 4605,Fairview Avenue,,17043845602,-1,street name
@@ -4619,7 +4619,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 4617,Western,Western,17031611500,-1,
 4618,Highlands,Highlands,17043845300,4615,same tract
 4619,Western Springs,Western Springs,17031819801,-1,
-4620,47th,47th,17031381400,-1,
+4620,47th,47th,17031381400,4622,same name
 4621,47th Street (Kenwood),,17031390700,-1,street name
 4622,47th,47th,17031835500,-1,
 4623,Stone Avenue,,17031819500,-1,street name
@@ -4642,7 +4642,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 4640,Blissfield West,Blissfield West,26091062200,-1,
 4641,Niles,Niles,26021020500,-1,
 4642,Ashland,Ashland,17031843200,-1,
-4643,Cicero,Cicero,17031814200,-1,
+4643,Cicero,Cicero,17031814200,4649,same name
 4644,27th Street,,17031350100,-1,street name
 4645,Halsted,Halsted,17031840200,-1,
 4646,Edaville,Edaville,25023544200,-1,
@@ -4670,12 +4670,12 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 4668,Museum Campus/11th Street,,17031320600,-1,street name
 4669,Winfield,Winfield,17043841403,-1,
 4670,Austin,Austin,17031813100,-1,
-4671,Cicero,Cicero,17031831400,-1,
+4671,Cicero,Cicero,17031831400,4717,same name
 4672,Polk,Polk,17031838200,-1,
 4673,Oak Park,Oak Park,17031813200,-1,
 4674,Harrison,Harrison,17031839000,4665,within 600 m
 4675,Harlem,Harlem,17031816100,-1,
-4676,Pulaski,Pulaski,17031260700,-1,
+4676,Pulaski,Pulaski,17031260700,4711,same name
 4677,Kedzie-Homan,Kedzie-Homan,17031271300,-1,
 4678,Forest Park,Forest Park,17031816000,-1,
 4679,Chicago Bus Station,Chicago Bus Station,17031841900,4682,same tract
@@ -4728,14 +4728,14 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 4726,Austin,Austin,17031251400,4727,same tract
 4727,Central,Central,17031251400,-1,
 4728,Maywood,Maywood,17031817500,-1,
-4729,Merchandise Mart,Merchandise Mart,17031081800,4736,same tract
+4729,Merchandise Mart,Merchandise Mart,17031081800,4714,within 600 m
 4730,Western Avenue,,17031242800,-1,street name
 4731,Melrose Park,Melrose Park,17031817200,-1,
 4732,Elburn,Elburn,17089854507,-1,
 4733,Bellwood,Bellwood,17031817000,-1,
 4734,Grand,Grand,17031243500,4738,same tract
 4735,Grand,Grand,17031081600,4740,within 600 m
-4736,Chicago,Chicago,17031081800,-1,
+4736,Chicago,Chicago,17031081800,4740,same name
 4737,Berkeley,Berkeley,17031816800,-1,
 4738,Chicago,Chicago,17031243500,-1,
 4739,Villa Park,Villa Park,17043843100,-1,
@@ -5817,7 +5817,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 5815,Wisconsin Forestry Museum,Wisconsin Forestry Museum,55041950300,5808,same tract
 5816,Cascades,Cascades,41051007300,-1,
 5817,Mount Hood Avenue,,41051007300,-1,street name
-5818,North Lombard Transit Center,North Lombard Transit Center,41051003802,5819,within 600 m
+5818,North Lombard Transit Center,North Lombard Transit Center,41051003802,5819,same name
 5819,North Lombard Transit Center,North Lombard Transit Center,41051003801,-1,
 5820,Kenton/North Denver Avenue,,41051003801,-1,street name
 5821,Portland International Airport,Portland International Airport,41051007300,5816,same tract
