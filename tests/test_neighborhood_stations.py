@@ -58,3 +58,13 @@ def test_street_parts_of_dashed_names_are_dropped():
         "Wilkes-Barre": "Wilkes-Barre",
     }
     assert {name: neighborhood_stations.neighborhood_name(name) for name in expected} == expected
+
+
+def test_stations_with_the_same_neighborhood_name_merge():
+    stations = frame([(0, "Jackson Heights–Roosevelt Avenue", 0.0, 0, 100), (1, "82nd Street–Jackson Heights", 0.01, 0, 50)])
+    assert merges(stations, strips(-0.005, 0.005, 0.015)) == [(-1, ""), (0, "same name")]
+
+
+def test_far_apart_stations_with_the_same_name_stay():
+    stations = frame([(0, "Union Station", 0.0, 0, 100), (1, "Union Station", 0.03, 0, 50)])
+    assert merges(stations, strips(-0.01, 0.01, 0.04)) == [(-1, ""), (-1, "")]
