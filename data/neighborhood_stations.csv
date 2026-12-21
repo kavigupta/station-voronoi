@@ -1639,7 +1639,7 @@ station_id,name,geoid,merged_into,merge_reason
 1637,Richmond Staples Mill Road,51087200503,-1,
 1638,West Field Road,06081984300,1633,same tract
 1639,Rental Car Center,06081984300,1633,same tract
-1640,San Bruno,06081604200,-1,
+1640,San Bruno,06081604200,1644,same name
 1641,Needleton,08067970706,-1,
 1642,South Hayward,06001435104,-1,
 1643,Long Term Parking,06081984300,1633,same tract
@@ -1648,7 +1648,7 @@ station_id,name,geoid,merged_into,merge_reason
 1646,South San Francisco,06081602300,-1,
 1647,Pleasanton,06001450607,-1,
 1648,South San Francisco,06081601902,-1,
-1649,Hayward,06001436301,-1,
+1649,Hayward,06001436301,1651,same name
 1650,Modesto,06099002803,-1,
 1651,Hayward,06001435400,-1,
 1652,Hinton,54089000700,-1,
@@ -2900,7 +2900,7 @@ station_id,name,geoid,merged_into,merge_reason
 2898,Lancaster Avenue & Spring Garden Street,42101010800,2879,within 600 m
 2899,60th Street,42101009600,-1,
 2900,69th Street Transportation Center West Terminal,42045400500,2902,same tract
-2901,Spring Garden,42101012501,2912,within 600 m
+2901,Spring Garden,42101012501,2893,same name
 2902,69th Street Transportation Center,42045400500,-1,
 2903,63rd Street,42101009600,2899,same tract
 2904,Lancaster Avenue & Haverford Avenue,42101010800,-1,
@@ -2946,7 +2946,7 @@ station_id,name,geoid,merged_into,merge_reason
 2944,Girard Avenue & 54th Street,42101011200,2937,same tract
 2945,Girard Avenue & 52nd Street,42101011100,-1,
 2946,Girard Avenue & Broad Street,42101014000,2912,within 600 m
-2947,Girard,42101014000,2912,within 600 m
+2947,Girard,42101014000,2921,same name
 2948,Haverford Avenue & 62nd Street,42101010100,2927,same tract
 2949,Lancaster Avenue & 47th Street,42101010500,2940,same tract
 2950,Girard Avenue & 16th Street,42101014000,2912,within 600 m
@@ -3049,7 +3049,7 @@ station_id,name,geoid,merged_into,merge_reason
 3047,Ardmore,42091205402,-1,
 3048,Riverton,34005700200,-1,
 3049,Erie,42101020000,-1,
-3050,Haverford,42045408300,-1,
+3050,Haverford,42045408300,3054,same name
 3051,Church,42101029300,-1,
 3052,Bridesburg,42101029900,-1,
 3053,East Falls,42101020701,-1,
@@ -3079,7 +3079,7 @@ station_id,name,geoid,merged_into,merge_reason
 3077,Stadium-Ithan Avenue,42045980100,3086,same tract
 3078,Holmesburg Junction,42101032900,-1,
 3079,Olney,42101027300,-1,
-3080,Villanova,42045409701,3086,within 600 m
+3080,Villanova,42045409701,3086,same name
 3081,Ivy Ridge,42101021600,-1,
 3082,Tulpehocken,42101023900,-1,
 3083,Wister,42101024500,-1,
@@ -3089,7 +3089,7 @@ station_id,name,geoid,merged_into,merge_reason
 3087,Olney Transportation Center,42101028200,-1,
 3088,Riverside,34005700703,-1,
 3089,Fern Rock Transportation Center,42101027600,-1,
-3090,Radnor,42045409701,3096,within 600 m
+3090,Radnor,42045409701,3096,same name
 3091,Upsal,42101023600,-1,
 3092,Daylesford,42029300104,-1,
 3093,Paoli,42029300103,-1,
@@ -3401,14 +3401,14 @@ station_id,name,geoid,merged_into,merge_reason
 3399,Beach 67th Street,36081095400,-1,
 3400,Beach 60th Street,36081097202,-1,
 3401,North Branch,34035053603,-1,
-3402,86th Street,36047038600,3409,within 600 m
+3402,86th Street,36047038600,-1,
 3403,Beach 44th Street,36081097202,3400,same tract
 3404,Jordan Valley,49035112916,-1,
 3405,Neck Road,36047058600,3412,within 600 m
 3406,Beach 36th Street,36081099200,3413,same tract
-3407,Avenue U,36047039800,3409,within 600 m
+3407,Avenue U,36047039800,3412,same name
 3408,Old Town,36085009601,-1,
-3409,Avenue U,36047040000,-1,
+3409,Avenue U,36047040000,3412,same name
 3410,25th Avenue,36047029800,-1,
 3411,2700 West Sugar Factory Road,49035112917,-1,
 3412,Avenue U,36047058000,-1,
@@ -3416,8 +3416,8 @@ station_id,name,geoid,merged_into,merge_reason
 3414,Island Park,36059416202,-1,
 3415,Bay Parkway,36047029600,-1,
 3416,Grasmere,36085005000,-1,
-3417,Kings Highway,36047041200,-1,
-3418,Kings Highway,36047042600,-1,
+3417,Kings Highway,36047041200,3426,same name
+3418,Kings Highway,36047042600,3426,same name
 3419,Far Rockaway–Mott Avenue,36081100803,-1,
 3420,20th Avenue,36047028800,3423,within 600 m
 3421,West Jordan City Center,49035112918,-1,
@@ -3429,7 +3429,7 @@ station_id,name,geoid,merged_into,merge_reason
 3427,Avenue P,36047043800,-1,
 3428,Far Rockaway,36081103202,3419,within 600 m
 3429,Midvale Center,49035112402,-1,
-3430,Bay Parkway,36047043200,-1,
+3430,Bay Parkway,36047043200,3415,same name
 3431,Inwood,36059411100,-1,
 3432,79th Street,36047018200,-1,
 3433,Avenue N,36047044600,-1,
@@ -3437,12 +3437,12 @@ station_id,name,geoid,merged_into,merge_reason
 3435,White House,34019011100,-1,
 3436,Bay Ridge–95th Street,36047005400,-1,
 3437,Bingham Junction,49035112405,-1,
-3438,20th Avenue,36047025400,3443,within 600 m
+3438,20th Avenue,36047025400,-1,
 3439,Avenue M,36047076800,-1,
 3440,Plainfield,34039039302,-1,
 3441,Midvale Fort Union,49035112404,-1,
 3442,71st Street,36047019000,-1,
-3443,18th Avenue,36047024800,-1,
+3443,18th Avenue,36047024800,3423,same name
 3444,Bay Parkway,36047045000,-1,
 3445,Clifton,36085000600,-1,
 3446,Cedarhurst,36059411200,-1,
@@ -3478,14 +3478,14 @@ station_id,name,geoid,merged_into,merge_reason
 3476,Newkirk Avenue–Little Haiti,36047083000,-1,
 3477,Fanwood,34039038701,-1,
 3478,Cortelyou Road,36047052000,3467,same tract
-3479,Fort Hamilton Parkway,36047011200,3491,within 600 m
+3479,Fort Hamilton Parkway,36047011200,3460,same name
 3480,59th Street,36047007400,-1,
 3481,East Rockaway,36059413001,-1,
 3482,Terminal 1,36081071600,-1,
 3483,Terminal 4,36081071600,3482,same tract
 3484,St. George,36085000300,-1,
 3485,Beverley Road,36047152200,-1,
-3486,Church Avenue,36047049600,-1,
+3486,Church Avenue,36047049600,3500,same name
 3487,53rd Street,36047007600,3480,within 600 m
 3488,Beverly Road,36047082600,3476,within 600 m
 3489,Annandale,34019011001,-1,
@@ -3501,7 +3501,7 @@ station_id,name,geoid,merged_into,merge_reason
 3499,Westfield,34039036600,-1,
 3500,Church Avenue,36047050600,-1,
 3501,Fort Hamilton Parkway,36047050401,-1,
-3502,Church Avenue,36047082400,-1,
+3502,Church Avenue,36047082400,3500,same name
 3503,East 105th Street,36047109800,3492,within 600 m
 3504,Garwood,34039036900,-1,
 3505,8th Street,34017011300,-1,
@@ -3513,7 +3513,7 @@ station_id,name,geoid,merged_into,merge_reason
 3511,Winthrop Street,36047080400,-1,
 3512,Freeport,36059414400,-1,
 3513,Rockville Centre,36059412400,-1,
-3514,New Lots Avenue,36047092000,-1,
+3514,New Lots Avenue,36047092000,3538,same name
 3515,Federal Circle,36081071600,3482,same tract
 3516,Murray Central,49035112101,-1,
 3517,15th Street–Prospect Park,36047016900,-1,
@@ -3542,7 +3542,7 @@ station_id,name,geoid,merged_into,merge_reason
 3540,Elizabeth,34039039900,-1,
 3541,Roselle Park,34039033900,-1,
 3542,Tyrone,42013010101,-1,
-3543,President Street–Medgar Evers College,36047031900,3551,within 600 m
+3543,President Street–Medgar Evers College,36047031900,3528,within 600 m
 3544,Westwood,36059411800,3509,same tract
 3545,Aqueduct–North Conduit Avenue,36081008800,-1,
 3546,Laurelton,36081068200,-1,
@@ -3550,7 +3550,7 @@ station_id,name,geoid,merged_into,merge_reason
 3548,Bellmore,36059415401,-1,
 3549,Kingston Avenue,36047033701,-1,
 3550,Sutter Avenue,36047090800,-1,
-3551,Nostrand Avenue,36047031702,-1,
+3551,Nostrand Avenue,36047031702,3589,same name
 3552,4th Avenue,36047012100,-1,
 3553,Botanic Garden,36047021300,3554,within 600 m
 3554,Franklin Avenue-Medgar Evers College,36047021700,-1,
@@ -3558,15 +3558,15 @@ station_id,name,geoid,merged_into,merge_reason
 3556,34th Street,34017010400,-1,
 3557,Eastern Parkway–Brooklyn Museum,36047017700,3554,within 600 m
 3558,Aqueduct Racetrack,36081008800,3545,same tract
-3559,Van Siclen Avenue,36047115200,-1,
+3559,Van Siclen Avenue,36047115200,3581,same name
 3560,Wantagh,36059415700,-1,
 3561,Smith–9th Streets,36047011902,-1,
 3562,Millington,34027044101,-1,
 3563,Shepherd Avenue,36047116600,-1,
-3564,Liberty Avenue,36047119800,3559,within 600 m
+3564,Liberty Avenue,36047119800,3581,within 600 m
 3565,Stirling,34027044102,3582,same tract
 3566,Park Place,36047030500,3554,within 600 m
-3567,Grand Army Plaza,36047015900,3578,within 600 m
+3567,Grand Army Plaza,36047015900,-1,
 3568,Locust Manor,36081033401,-1,
 3569,Malverne,36059410100,-1,
 3570,Euclid Avenue,36047119600,-1,
@@ -3577,7 +3577,7 @@ station_id,name,geoid,merged_into,merge_reason
 3575,Murray North,49035112101,3516,same tract
 3576,Alabama Avenue,36047119800,3585,within 600 m
 3577,Massapequa,36059521301,-1,
-3578,7th Avenue,36047016100,-1,
+3578,7th Avenue,36047016100,3537,same name
 3579,Union Street,36047011901,-1,
 3580,Massapequa Park,36059521700,-1,
 3581,Van Siclen Avenue,36047114600,-1,
@@ -3596,11 +3596,11 @@ station_id,name,geoid,merged_into,merge_reason
 3594,Carroll Street,36047007700,-1,
 3595,Rockaway Boulevard,36081008600,-1,
 3596,North Elizabeth,34039031500,-1,
-3597,Bergen Street,36047012902,3608,within 600 m
+3597,Bergen Street,36047012902,3615,same name
 3598,Franklin Avenue,36047022700,3589,within 600 m
 3599,Copiague,36103123701,-1,
 3600,Norwood Avenue,36047117400,3606,within 600 m
-3601,104th Street,36081011200,3595,within 600 m
+3601,104th Street,36081011200,3649,same name
 3602,Berkeley Heights,34039038202,-1,
 3603,Bushwick Avenue–Aberdeen Street,36047040500,3604,within 600 m
 3604,Chauncey Street,36047036900,-1,
@@ -3608,7 +3608,7 @@ station_id,name,geoid,merged_into,merge_reason
 3606,Crescent Street,36047117602,-1,
 3607,Union,34039033502,-1,
 3608,Atlantic Avenue–Barclays Center,36047012901,-1,
-3609,111th Street,36081010000,3614,within 600 m
+3609,111th Street,36081010000,3654,same name
 3610,Atlantic Terminal,36047003500,3608,within 600 m
 3611,Lyons,34035054100,-1,
 3612,Far Hills,34035052901,-1,
@@ -3616,11 +3616,11 @@ station_id,name,geoid,merged_into,merge_reason
 3614,Ozone Park–Lefferts Boulevard,36081010600,-1,
 3615,Bergen Street,36047006901,-1,
 3616,Lafayette Avenue,36047018100,3608,within 600 m
-3617,Halsey Street,36047037300,3628,within 600 m
+3617,Halsey Street,36047037300,3650,same name
 3618,Fulton Street,36047003300,3608,within 600 m
 3619,Terminal A,34013980200,3677,same tract
 3620,Meadowbrook,49035111601,-1,
-3621,Clinton–Washington Avenues,36047019700,3605,within 600 m
+3621,Clinton–Washington Avenues,36047019700,3605,same name
 3622,Lindenhurst,36103124002,-1,
 3623,Hoyt–Schermerhorn Streets,36047004100,3638,within 600 m
 3624,Wilson Avenue,36047041100,-1,
@@ -3662,7 +3662,7 @@ station_id,name,geoid,merged_into,merge_reason
 3660,Jamaica,36081020800,-1,
 3661,Myrtle–Wyckoff Avenues,36047043900,-1,
 3662,Flushing Avenue,36047028501,-1,
-3663,Flushing Avenue,36047050700,-1,
+3663,Flushing Avenue,36047050700,3662,same name
 3664,Sutphin Boulevard–Archer Avenue–JFK Airport,36081020800,3660,same tract
 3665,121st Street,36081014400,-1,
 3666,Babylon,36103124602,-1,
@@ -3753,7 +3753,7 @@ station_id,name,geoid,merged_into,merge_reason
 3751,South Salt Lake City,49035111500,3763,same tract
 3752,300 East,49035111400,-1,
 3753,500 East,49035111400,3757,within 600 m
-3754,Spring Street,36061004500,3770,within 600 m
+3754,Spring Street,36061004500,3771,same name
 3755,Harsimus Cove,34017007601,3776,within 600 m
 3756,Fairmont,49035114100,-1,
 3757,700 East,49035104900,-1,
@@ -3955,7 +3955,7 @@ station_id,name,geoid,merged_into,merge_reason
 3953,Little Neck,36081147900,-1,
 3954,Astoria–Ditmars Boulevard,36081011500,-1,
 3955,Port Imperial,34017017900,-1,
-3956,72nd Street,36061015700,3959,within 600 m
+3956,72nd Street,36061015700,3959,same name
 3957,20th Avenue & Steinway Street,36081012301,-1,
 3958,86th Street,36061014602,-1,
 3959,72nd Street,36061015900,-1,
@@ -3971,37 +3971,37 @@ station_id,name,geoid,merged_into,merge_reason
 3969,79th Street,36061016700,3959,within 600 m
 3970,Airport,49035980000,-1,
 3971,96th Street,36061015602,-1,
-3972,86th Street,36061017300,3966,within 600 m
+3972,86th Street,36061017300,3975,same name
 3973,Great Neck,36059300700,-1,
 3974,Tonnelle Avenue,34017014600,-1,
 3975,86th Street,36061017500,-1,
 3976,103rd Street,36061016600,3971,within 600 m
 3977,Roslyn,36059302200,-1,
-3978,96th Street,36061018100,-1,
+3978,96th Street,36061018100,3981,same name
 3979,Central Islip,36103146203,-1,
 3980,Bloomfield,34013015600,-1,
 3981,96th Street,36061018300,-1,
 3982,110th Street,36061017200,3988,within 600 m
-3983,103rd Street,36061018900,3978,within 600 m
+3983,103rd Street,36061018900,3990,same name
 3984,Manhasset,36059301800,-1,
 3985,Morristown,34027043601,-1,
 3986,Tamaqua,42107002600,-1,
-3987,110 St–Malcolm X Plaza,36061021600,3993,within 600 m
+3987,110 St–Malcolm X Plaza,36061021600,3992,within 600 m
 3988,116th Street,36061018200,-1,
 3989,Mastic–Shirley,36103159517,-1,
 3990,103rd Street,36061019100,-1,
 3991,Glen Ridge,34013016000,-1,
 3992,Cathedral Parkway–110th Street,36061019702,-1,
-3993,116th Street,36061021800,-1,
+3993,116th Street,36061021800,3988,same name
 3994,Belleville High School,34013014200,-1,
-3995,Cathedral Parkway–110th Street,36061019900,4003,within 600 m
-3996,125th Street,36061019600,-1,
-3997,116th Street,36061020102,3992,within 600 m
+3995,Cathedral Parkway–110th Street,36061019900,3992,same name
+3996,125th Street,36061019600,4009,same name
+3997,116th Street,36061020102,3988,same name
 3998,Cypress Avenue,36005002702,4001,within 600 m
-3999,Harlem–125th Street,36061019800,3996,within 600 m
+3999,Harlem–125th Street,36061019800,-1,
 4000,Burlington,19057000400,-1,
 4001,Brook Avenue,36005002500,-1,
-4002,125th Street,36061022200,-1,
+4002,125th Street,36061022200,4009,same name
 4003,116th Street–Columbia University,36061020500,-1,
 4004,Ronkonkoma,36103146618,-1,
 4005,Bay Street,34013016700,-1,
@@ -4016,18 +4016,18 @@ station_id,name,geoid,merged_into,merge_reason
 4014,Islip Airport Connection - Westbound,36103158608,4011,same tract
 4015,Lyndhurst,34003031200,-1,
 4016,135th Street,36061022800,-1,
-4017,125th Street,36061021900,-1,
+4017,125th Street,36061021900,4009,same name
 4018,Greenvale,36059517500,-1,
 4019,Lincoln,31109000500,-1,
 4020,3rd Avenue–149th Street,36005006500,-1,
 4021,Longwood Avenue,36005008500,4027,within 600 m
 4022,Jackson Avenue,36005007500,-1,
 4023,Walnut Street,34013016600,-1,
-4024,135th Street,36061021703,-1,
+4024,135th Street,36061021703,4016,same name
 4025,Medford,36103159108,-1,
 4026,149th Street–Hostos,36005005100,-1,
 4027,Prospect Avenue,36005007900,-1,
-4028,145th Street,36061023200,4033,within 600 m
+4028,145th Street,36061023200,4035,same name
 4029,Hunts Point Avenue,36005011900,-1,
 4030,Speonk,36103190503,-1,
 4031,137th Street–City College,36061022301,-1,
@@ -4039,7 +4039,7 @@ station_id,name,geoid,merged_into,merge_reason
 4037,Yankees–East 153rd Street,36005006301,4042,within 600 m
 4038,Yaphank,36103159106,-1,
 4039,Melrose,36005014300,-1,
-4040,145th Street,36061022900,4035,within 600 m
+4040,145th Street,36061022900,4035,same name
 4041,Whitlock Avenue,36005012300,-1,
 4042,161st Street–Yankee Stadium,36005019500,-1,
 4043,Rutherford,34003051300,-1,
@@ -4102,7 +4102,7 @@ station_id,name,geoid,merged_into,merge_reason
 4100,Montclair Heights,34013016100,4070,same tract
 4101,Glen Street,36059517202,4089,same tract
 4102,183rd Street,36005023900,4109,within 600 m
-4103,Pelham Parkway,36005032600,-1,
+4103,Pelham Parkway,36005032600,4099,same name
 4104,190th Street,36061028100,4096,within 600 m
 4105,Third Avenue,36005038500,4107,within 600 m
 4106,Dyckman Street,36061028300,-1,
@@ -4112,7 +4112,7 @@ station_id,name,geoid,merged_into,merge_reason
 4110,Passaic Bus Terminal,34031175401,-1,
 4111,207th Street,36061029900,4119,within 600 m
 4112,Teterboro,34003025100,-1,
-4113,Dyckman Street,36061028700,4106,within 600 m
+4113,Dyckman Street,36061028700,4106,same name
 4114,Allerton Avenue,36005033601,-1,
 4115,Glen Cove,36059517301,-1,
 4116,Garfield,34003021600,-1,
@@ -4124,7 +4124,7 @@ station_id,name,geoid,merged_into,merge_reason
 4122,Greenlawn,36103110502,-1,
 4123,215th Street,36061030700,4119,within 600 m
 4124,Montclair State University,34031154004,-1,
-4125,Gun Hill Road,36005035000,-1,
+4125,Gun Hill Road,36005035000,4136,same name
 4126,Burke Avenue,36005033602,-1,
 4127,Bedford Park Boulevard,36005041300,-1,
 4128,Bedford Park Boulevard–Lehman College,36005040900,4127,within 600 m
@@ -4162,7 +4162,7 @@ station_id,name,geoid,merged_into,merge_reason
 4160,233rd Street,36005042000,-1,
 4161,Anderson Street,34003023100,-1,
 4162,Southampton,36103190802,-1,
-4163,Woodlawn,36005045101,4160,within 600 m
+4163,Woodlawn,36005045101,4156,same name
 4164,Mount Arlington,34027045300,-1,
 4165,Netcong,34027046000,-1,
 4166,Nereid Avenue,36005041800,-1,
@@ -4601,7 +4601,7 @@ station_id,name,geoid,merged_into,merge_reason
 4599,59th Street (University of Chicago),17031411100,4600,within 600 m
 4600,55th-56th-57th Street,17031411000,-1,
 4601,Summit,17031820300,-1,
-4602,Garfield,17031400300,-1,
+4602,Garfield,17031400300,4607,same name
 4603,Belmont,17043846002,-1,
 4604,Downers Grove Main Street,17043844901,-1,
 4605,Fairview Avenue,17043845602,-1,
@@ -4619,7 +4619,7 @@ station_id,name,geoid,merged_into,merge_reason
 4617,Western,17031611500,-1,
 4618,Highlands,17043845300,4615,same tract
 4619,Western Springs,17031819801,-1,
-4620,47th,17031381400,-1,
+4620,47th,17031381400,4622,same name
 4621,47th Street (Kenwood),17031390700,-1,
 4622,47th,17031835500,-1,
 4623,Stone Avenue,17031819500,4625,same tract
@@ -4642,7 +4642,7 @@ station_id,name,geoid,merged_into,merge_reason
 4640,Blissfield West,26091062200,-1,
 4641,Niles,26021020500,-1,
 4642,Ashland,17031843200,-1,
-4643,Cicero,17031814200,-1,
+4643,Cicero,17031814200,4649,same name
 4644,27th Street,17031350100,-1,
 4645,Halsted,17031840200,-1,
 4646,Edaville,25023544200,-1,
@@ -4670,12 +4670,12 @@ station_id,name,geoid,merged_into,merge_reason
 4668,Museum Campus/11th Street,17031320600,4665,same tract
 4669,Winfield,17043841403,-1,
 4670,Austin,17031813100,-1,
-4671,Cicero,17031831400,-1,
+4671,Cicero,17031831400,4717,same name
 4672,Polk,17031838200,-1,
 4673,Oak Park,17031813200,-1,
 4674,Harrison,17031839000,4680,within 600 m
 4675,Harlem,17031816100,-1,
-4676,Pulaski,17031260700,-1,
+4676,Pulaski,17031260700,4711,same name
 4677,Kedzie-Homan,17031271300,-1,
 4678,Forest Park,17031816000,-1,
 4679,Chicago Bus Station,17031841900,4682,same tract
@@ -4728,14 +4728,14 @@ station_id,name,geoid,merged_into,merge_reason
 4726,Austin,17031251400,4727,same tract
 4727,Central,17031251400,-1,
 4728,Maywood,17031817500,-1,
-4729,Merchandise Mart,17031081800,4736,same tract
+4729,Merchandise Mart,17031081800,-1,
 4730,Western Avenue,17031242800,-1,
 4731,Melrose Park,17031817200,-1,
 4732,Elburn,17089854507,-1,
 4733,Bellwood,17031817000,-1,
 4734,Grand,17031243500,4738,same tract
 4735,Grand,17031081600,4740,within 600 m
-4736,Chicago,17031081800,-1,
+4736,Chicago,17031081800,4740,same name
 4737,Berkeley,17031816800,-1,
 4738,Chicago,17031243500,-1,
 4739,Villa Park,17043843100,-1,
