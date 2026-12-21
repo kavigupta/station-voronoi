@@ -40,3 +40,13 @@ def test_keeps_best_station_per_tract():
 def test_rail_beats_busier_bus():
     stations = pd.concat([frame([(0, "A", 0.0, 0, 10)]), frame([(1, "B", 0.001, 0, 5000)], "bus")], ignore_index=True)
     assert merges(stations, strips(-0.01, 0.01)) == [(-1, ""), (0, "same tract")]
+
+
+def test_nearby_stations_with_the_same_name_merge():
+    stations = frame([(0, "Woodlawn", 0.0, 0, 100), (1, "Woodlawn", 0.01, 0, 50)])
+    assert merges(stations, strips(-0.005, 0.005, 0.015)) == [(-1, ""), (0, "same name")]
+
+
+def test_far_apart_stations_with_the_same_name_stay():
+    stations = frame([(0, "Union Station", 0.0, 0, 100), (1, "Union Station", 0.03, 0, 50)])
+    assert merges(stations, strips(-0.01, 0.01, 0.04)) == [(-1, ""), (-1, "")]
