@@ -42,8 +42,31 @@ def test_rail_beats_busier_bus():
     assert merges(stations, strips(-0.01, 0.01)) == [(-1, ""), (0, "same tract")]
 
 
+def test_stations_named_after_streets_are_left_out():
+    names = ["Buckeye/Central Ave", "Canal Street", "St. George", "Dr. Martin Luther King, Jr.", "Gallery Place"]
+    stations = frame([(i, name, 0.01 * i, 0, 100 - i) for i, name in enumerate(names)])
+    reasons = [reason for _, reason in merges(stations, strips(-0.005, 0.005, 0.015, 0.025, 0.035, 0.045))]
+    assert reasons == ["street name", "street name", "", "", "street name"]
+
+
+def test_street_parts_of_dashed_names_are_dropped():
+    expected = {
+        "14th Street–Union Square": "Union Square",
+        "Jackson Heights–Roosevelt Avenue": "Jackson Heights",
+        "Grapevine-Main Street": "Grapevine",
+        "55th-56th-57th Street": "",
+        "Wilkes-Barre": "Wilkes-Barre",
+    }
+    assert {name: neighborhood_stations.neighborhood_name(name) for name in expected} == expected
+
+
 def test_nearby_stations_with_the_same_name_merge():
     stations = frame([(0, "Woodlawn", 0.0, 0, 100), (1, "Woodlawn", 0.01, 0, 50)])
+    assert merges(stations, strips(-0.005, 0.005, 0.015)) == [(-1, ""), (0, "same name")]
+
+
+def test_stations_with_the_same_neighborhood_name_merge():
+    stations = frame([(0, "Jackson Heights–Roosevelt Avenue", 0.0, 0, 100), (1, "82nd Street–Jackson Heights", 0.01, 0, 50)])
     assert merges(stations, strips(-0.005, 0.005, 0.015)) == [(-1, ""), (0, "same name")]
 
 
