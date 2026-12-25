@@ -105,3 +105,14 @@ Covers the US and Puerto Rico.
   - `geoid`: 2020 census tract, blank if outside every tract
   - `merged_into`: winning `station_id`, or -1
   - `merge_reason`: `same tract`, `same name`, `within 600 m`, `street name`, `in no tract`, or blank if kept
+
+### `station-voronoi assign`
+
+`tract_stations.csv`: one row per tract with a station.
+
+- Each station kept in `neighborhood_stations.csv` gets its own tract
+- Any other tract goes to the closest station that has at least half the tract's area within 1.2 km
+  - distance is to the tract's closest point
+  - ties go to the higher-ranked station in `neighborhood-stations`
+- A tract that would be cut off from its station's shape goes to its next choice
+- Columns: `geoid`, `station_id`, `name` (the station's neighborhood name)
