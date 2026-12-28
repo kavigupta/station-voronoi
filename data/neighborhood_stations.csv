@@ -5126,38 +5126,38 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 5124,Griggs Street,,25025000704,-1,street name
 5125,Kenmore,Kenmore,25025010104,-1,
 5126,Blandford Street,,25025010103,-1,street name
-5127,Tufts Medical Center,Tufts Medical Center,25025070201,-1,
+5127,Tufts Medical Center,Tufts Medical Center,25025070201,5143,within 600 m
 5128,BU East,BU East,25025010103,5109,within 600 m
-5129,South Station Bus Terminal,South Station Bus Terminal,25025070104,5145,same tract
+5129,South Station Bus Terminal,South Station Bus Terminal,25025070104,5133,same tract
 5130,Copley,Copley,25025010702,5117,within 600 m
 5131,BU Central,BU Central,25025010103,5109,within 600 m
 5132,Harvard Avenue,,25025000703,-1,street name
-5133,South Station,South Station,25025070104,5145,same tract
+5133,South Station,South Station,25025070104,-1,
 5134,Amory Street,,25025000807,-1,street name
 5135,Babcock Street,,25025000807,-1,street name
-5136,Arlington,Arlington,25025010702,5117,within 600 m
+5136,Arlington,Arlington,25025010702,5143,within 600 m
 5137,Newtonville,Newtonville,25017373300,-1,
 5138,Packards Corner,Packards Corner,25025000703,-1,
-5139,Chinatown,Chinatown,25025070202,5127,within 600 m
+5139,Chinatown,Chinatown,25025070202,5143,within 600 m
 5140,Courthouse station,Courthouse station,25025060604,-1,
 5141,Canfield Street,,26163517500,-1,street name
-5142,South Station,South Station,25025070104,5145,same tract
-5143,Boylston,Boylston,25025981700,5145,within 600 m
+5142,South Station,South Station,25025070104,5133,same tract
+5143,Boylston,Boylston,25025981700,-1,
 5144,Round Lake,Round Lake,17097861403,-1,
-5145,Downtown Crossing,Downtown Crossing,25025070104,-1,
+5145,Downtown Crossing,Downtown Crossing,25025070104,5133,same tract
 5146,Park Street,,25025981700,-1,street name
 5147,Warren Avenue,,26163520200,-1,street name
 5148,Boston Landing,Boston Landing,25025000102,-1,
-5149,State,State,25025030302,5145,within 600 m
+5149,State,State,25025030302,-1,
 5150,Washington Street (Grayslake),,17097861107,-1,street name
-5151,Aquarium,Aquarium,25025030302,-1,
-5152,Government Center,Government Center,25025030302,5145,within 600 m
+5151,Aquarium,Aquarium,25025030302,5149,same tract
+5152,Government Center,Government Center,25025030302,5149,same tract
 5153,Waukegan,Waukegan,17097862200,-1,
 5154,Ferry Street,,26163520200,-1,street name
 5155,Charles/MGH,Charles/MGH,25025020301,-1,
-5156,Bowdoin,Bowdoin,25025030302,5151,same tract
+5156,Bowdoin,Bowdoin,25025030302,5149,same tract
 5157,Brandeis/Roberts,Brandeis/Roberts,25017368400,-1,
-5158,Haymarket,Haymarket,25025030302,5163,within 600 m
+5158,Haymarket,Haymarket,25025030302,5149,same tract
 5159,Kendall/MIT,Kendall/MIT,25017353102,-1,
 5160,Watertown Yard,Watertown Yard,25017370403,-1,
 5161,Central,Central,25017353101,-1,
@@ -5177,10 +5177,10 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 5175,Community College,Community College,25025040600,5183,same tract
 5176,Waltham,Waltham,25017368800,-1,
 5177,Airport Station,Airport Station,25025981300,-1,
-5178,Union Square,Union Square,25017351500,5181,same tract
+5178,Union Square,Union Square,25017351500,-1,
 5179,Kendal Green,Kendal Green,25017367100,-1,
 5180,Wood Island,Wood Island,25025981300,5177,same tract
-5181,East Somerville,East Somerville,25017351500,-1,
+5181,East Somerville,East Somerville,25017351500,5178,same tract
 5182,Ingleside,Ingleside,17097860905,5168,same tract
 5183,Sullivan Square,Sullivan Square,25025040600,-1,
 5184,Round Lake Beach,Round Lake Beach,17097861202,-1,
@@ -5935,7 +5935,7 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 5933,Westlake & 7th,Westlake & 7th,53033007202,5927,within 600 m
 5934,Bellevue Transit Center,Bellevue Transit Center,53033023807,5932,same tract
 5935,Broadway And Denny,Broadway And Denny,53033007405,5939,within 600 m
-5936,Wilburton,Wilburton,53033023702,-1,
+5936,Wilburton,Wilburton,53033023702,5944,same tract
 5937,Broadway & Denny,Broadway & Denny,53033007405,5939,within 600 m
 5938,Westlake & 9th-Denny,Westlake & 9th-Denny,53033007202,-1,
 5939,Capitol Hill,Capitol Hill,53033007502,-1,
@@ -5943,9 +5943,9 @@ station_id,name,neighborhood,geoid,merged_into,merge_reason
 5941,Westlake & Thomas,Westlake & Thomas,53033007203,5938,within 600 m
 5942,Terry & Thomas,Terry & Thomas,53033007303,5938,within 600 m
 5943,Terry & Mercer,Terry & Mercer,53033007303,5938,within 600 m
-5944,Spring District,Spring District,53033023702,5936,same tract
+5944,Spring District,Spring District,53033023702,-1,
 5945,Westlake & Mercer,Westlake & Mercer,53033007203,-1,
-5946,BelRed,BelRed,53033023702,5936,same tract
+5946,BelRed,BelRed,53033023702,5944,same tract
 5947,Lake Union Park,Lake Union Park,53033006600,5945,within 600 m
 5948,Fairview & Campus Drive,,53033006600,-1,street name
 5949,Overlake Village,Overlake Village,53033022803,-1,

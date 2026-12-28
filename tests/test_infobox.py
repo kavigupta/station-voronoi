@@ -59,3 +59,22 @@ def test_footnotes_and_other_tables_are_ignored():
     html = page([("Passengers", "2024", "6,786<sup>[1]</sup> daily")])
     assert ridership('<table class="wikitable"><tr><td>5</td></tr></table>' + html) == (6786, "daily")
     assert ridership("<p>No infobox</p>") is None
+
+
+def test_full_width_rows_under_passengers_are_counted():
+    html = (
+        '<table class="infobox"><tr><th colspan="2" class="infobox-header">Passengers</th></tr>'
+        '<tr class="infobox-hiddenrow"><td colspan="2" class="infobox-full-data"><link/></td></tr>'
+        '<tr><td colspan="2" class="infobox-full-data">3,645 boardings (projected)<sup>[1]</sup></td></tr>'
+        "</table>"
+    )
+    assert ridership(html) == (3645, "guessed daily")
+    subbox = '<td colspan="2" class="infobox-full-data"><table class="infobox-subbox"><tr><td>12 (Route 9)</td></tr></table></td>'
+    html = (
+        '<table class="infobox"><tr><th class="infobox-header">Passengers</th></tr>'
+        f"<tr>{subbox}</tr>"
+        '<tr><th class="infobox-label">2025</th><td class="infobox-data">1,397,190</td></tr>'
+        '<tr><td colspan="2" class="infobox-full-data">9th Avenue Station</td></tr></table>'
+    )
+    assert ridership(html) == (1397190 / 365, "guessed annual")
+    assert ridership(page([("Passengers", "", "50,000/year (1928) 4,000/day (1957) 22/day (2004)")])) == (22, "daily")
