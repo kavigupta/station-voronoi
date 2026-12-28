@@ -74,11 +74,13 @@ def test_street_parts_of_dashed_names_are_dropped():
 def test_transit_suffixes_and_qualifiers_are_dropped():
     expected = {
         "Back Bay Station": "Back Bay",
-        "South Station Bus Terminal": "South Station",
+        "City Point Bus Terminal": "City Point",
         "Downtown Transit Center": "Downtown",
         "Glenn Heights Park & Ride": "Glenn Heights",
-        "Tampa Union Station": "Tampa Union Station",
-        "Union Station": "Union Station",
+        "Tampa Union Station": "",
+        "Union Station": "",
+        "Airport Terminal A": "",
+        "Grapevine Vintage Railroad Historic Train Depot": "",
         "McKinney & Fairmount (S)": "McKinney & Fairmount",
         "103rd Street (Washington Heights)": "Washington Heights",
     }

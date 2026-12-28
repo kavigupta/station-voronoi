@@ -30,6 +30,11 @@ TRANSIT_SUFFIX = re.compile(rf"\s+(?:{STATION}|(?:{MODE}|Transfer)\s+Cent(?:er|r
 # what's left of e.g. Union Station, Tampa Union Station or Boston North Station isn't a place
 GENERIC = {"", "Main", "Terminal", "The"}
 GENERIC_LAST = {"Central", "East", "Lower", "North", "Penn", "Pennsylvania", "South", "Union", "Upper", "West"}
+STATION_WORD = re.compile(r"(?:[Ss]tation|Depot|Terminals?)\b")
+# heritage, tourist, amusement and zoo railways
+ATTRACTION = re.compile(
+    r"\b(?:Railroad|Railway|Rail Road|Trains?|Trolley|Tram|Monorail|Express|Safari|Scenic|Steamers|Historical|Narrow Gauge)\b"
+)
 PARENTHESIZED = re.compile(r"^(.*?)\s*\(([^)]*)\)$")
 # e.g. (S), (northbound), (Metrorail), (Jackson, Mississippi); others, like (Hyde Park), name the neighborhood
 QUALIFIER = re.compile(
@@ -38,20 +43,25 @@ QUALIFIER = re.compile(
 
 
 def without_transit_suffix(name):
-    """The name without trailing words saying it's a station, e.g. Back Bay for Back Bay Station, unless only a generic name is left."""
-    while (shorter := TRANSIT_SUFFIX.sub("", name)) != name and shorter not in GENERIC and shorter.split()[-1] not in GENERIC_LAST:
-        name = shorter
-    return name
+    """The name without trailing words saying it's a station, e.g. Back Bay for Back Bay Station, or "" if only a generic name is left."""
+    shorter = name
+    while (stripped := TRANSIT_SUFFIX.sub("", shorter)) != shorter:
+        shorter = stripped
+    if shorter != name and (shorter in GENERIC or shorter.split()[-1] in GENERIC_LAST):
+        return ""
+    return shorter
 
 
 def neighborhood_name(name):
     """
     The name without a transit suffix or a qualifier in parentheses, keeping its parts between dashes or in parentheses that aren't
-    streets, or "" if all are.
+    streets, or "" if all are, or if it still names a station or names a tourist railway.
     """
     if match := PARENTHESIZED.match(name):
         name = match[1] if QUALIFIER.match(match[2]) else f"{match[1]} – {match[2]}"
     name = without_transit_suffix(name)
+    if STATION_WORD.search(name) or ATTRACTION.search(name):
+        return ""
     parts = DASH.split(name)
     kept = [part for part in parts if not STREET.search(part)]
     return name if len(kept) == len(parts) else "–".join(kept)
