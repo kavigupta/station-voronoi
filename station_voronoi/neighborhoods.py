@@ -14,6 +14,7 @@ from station_voronoi.spatial import EARTH_RADIUS, unit_xyz
 RADIUS = 1200
 SHARE = 0.5
 SAMPLES = 400
+SAME_NAME_METERS = 2000
 FIELDS = ["neighborhood_id", "name", "kind", "stations", "squares", "lon", "lat", "tracts", "geoids"]
 KINDS = ["rail", "bus", "square"]
 # St and Dr followed by a name are Saint and Doctor
@@ -87,14 +88,28 @@ def places(stations, squares):
     return table.sort_values(["rank", "importance", "place_id"], ascending=[True, False, True]).reset_index(drop=True)
 
 
+def same_name(names, lon, lat):
+    """The place each one, in ranking order, merges into: the first earlier place with its name within SAME_NAME_METERS, or itself."""
+    xyz = unit_xyz(lon, lat)
+    tree = cKDTree(xyz)
+    into = np.arange(len(names))
+    for i in range(len(names)):
+        named = [j for j in tree.query_ball_point(xyz[i], SAME_NAME_METERS) if j < i and into[j] == j and names[j] == names[i]]
+        if named:
+            into[i] = min(named)
+    return into
+
+
 def neighborhoods(table, tracts, edges):
     """
-    One row per distinct set of tracts: each place not named after a street gets its own tract and the eligible tracts connected to it.
+    One row per distinct set of tracts: each place not named after a street gets its own tract and the eligible tracts connected to it,
+    unless it merges into a more important place of the same name.
     """
     table = table.assign(neighborhood=table.name.map(neighborhood_name))
     points = gpd.GeoDataFrame(table, geometry=gpd.points_from_xy(table.lon, table.lat), crs="EPSG:4326")
     inside = gpd.sjoin(points[table.neighborhood != ""], tracts[["geometry"]], predicate="within")
     inside = inside[~inside.index.duplicated()].sort_index()
+    into = inside.index.values[same_name(inside.neighborhood.values, inside.lon.values, inside.lat.values)]
     own = dict(zip(inside.index, inside.index_right, strict=True))
     members = defaultdict(set)
     for i, j in eligible(np.asarray(tracts.geometry.values), inside.lon.values, inside.lat.values):
@@ -104,10 +119,15 @@ def neighborhoods(table, tracts, edges):
         neighbors[a].append(b)
         neighbors[b].append(a)
     groups = defaultdict(list)
+    shape_of = {}
     for p, start in own.items():
-        groups[tuple(sorted(contiguous(members[p] | {start}, start, neighbors)))].append(p)
+        if into[inside.index.get_loc(p)] == p:
+            shape_of[p] = tuple(sorted(contiguous(members[p] | {start}, start, neighbors)))
+    for p, winner in zip(inside.index, into, strict=True):
+        groups[shape_of[winner]].append(p)
     rows = []
     for shape, ps in groups.items():
+        ps = sorted(ps)
         top = table.loc[ps[0]]
         rows.append(
             dict(

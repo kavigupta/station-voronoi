@@ -46,6 +46,13 @@ def test_neighborhoods_overlap_and_identical_ones_are_merged():
     ]
 
 
+def test_places_with_the_same_name_merge_nearby_only():
+    tracts, edges = strips(*np.arange(-0.0025, 0.04, 0.005))
+    rows = [("bus", 0, "A", 0.015, 10), ("square", 1, "A", 0.0, 900), ("square", 2, "A", 0.035, 900)]
+    out = neighborhoods.neighborhoods(table(rows), tracts, edges)
+    assert sorted(zip(out.stations, out.squares, out.geoids, strict=True)) == [("", "node/2", "5 6 7"), ("0", "node/1", "1 2 3 4 5")]
+
+
 def test_tracts_cut_off_from_the_place_are_left_out():
     tracts, _ = strips(*np.arange(-0.0025, 0.02, 0.005))
     assert shapes([("rail", 0, "A", 0.0, 1)], tracts, [(0, 1), (2, 3)]) == [("A", "rail", "0 1")]

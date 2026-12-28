@@ -107,7 +107,9 @@ Covers the US and Puerto Rico.
 - Left out: places whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`, and places in no tract
 - Tracts: the place's own tract, plus each tract with at least half its area within 1.2 km of the place, kept only if connected to
   the place's own tract through such tracts
-- Places with the identical set of tracts are one neighborhood, e.g. Davis station and Davis Square
+- Merging, so these are one neighborhood:
+  - places within 2 km with the same name, e.g. Union Square station and Union Square: the less important one takes the other's tracts
+  - places with the identical set of tracts, e.g. Davis station and Davis Square
 - Columns:
   - `neighborhood_id`
   - `name`: its places' names joined with ` / `, most important first: rail, then bus, then squares, then more boardings or views
