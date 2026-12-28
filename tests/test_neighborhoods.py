@@ -69,3 +69,17 @@ def test_street_parts_of_dashed_names_are_dropped():
         "Wilkes-Barre": "Wilkes-Barre",
     }
     assert {name: neighborhoods.neighborhood_name(name) for name in expected} == expected
+
+
+def test_transit_suffixes_and_qualifiers_are_dropped():
+    expected = {
+        "Back Bay Station": "Back Bay",
+        "South Station Bus Terminal": "South Station",
+        "Downtown Transit Center": "Downtown",
+        "Glenn Heights Park & Ride": "Glenn Heights",
+        "Tampa Union Station": "Tampa Union Station",
+        "Union Station": "Union Station",
+        "McKinney & Fairmount (S)": "McKinney & Fairmount",
+        "103rd Street (Washington Heights)": "Washington Heights",
+    }
+    assert {name: neighborhoods.neighborhood_name(name) for name in expected} == expected

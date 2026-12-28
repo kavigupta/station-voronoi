@@ -92,7 +92,12 @@ Covers the US and Puerto Rico.
 
 `neighborhoods.csv`: one row per neighborhood. Every station gets one, and they overlap freely.
 
-- Name: the station's name without the parts between dashes that are streets, e.g. `Union Square` for `14th Street–Union Square`
+- Name: the station's name
+  - without words saying it's a station, e.g. `Back Bay` for `Back Bay Station`, `City Point` for `City Point Bus Terminal`, unless
+    only a generic word would be left, as in `Union Station`, `Tampa Union Station`, `North Station`
+  - without qualifiers in parentheses, e.g. `(S)`, `(northbound)`, `(Metrorail)`
+  - without the parts between dashes or in parentheses that are streets, e.g. `Union Square` for `14th Street–Union Square`,
+    `Washington Heights` for `103rd Street (Washington Heights)`
 - Left out: stations whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`, and stations in no tract
 - Tracts: the station's own tract, plus each tract with at least half its area within 1.2 km of the station, kept only if connected to
   the station's own tract through such tracts

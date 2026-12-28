@@ -24,8 +24,34 @@ STREET = re.compile(
 DASH = re.compile(r"\s*[–—]\s*|\s+-\s+|(?<=[a-z])-(?=[A-Z])")
 
 
+MODE = r"(?:Amtrak|Bus|Ferry|Intermodal|Light Rail|Metro|Monorail|Rail|Railroad|Railway|Subway|Train|Tram|Transit|Transportation)"
+STATION = rf"(?:{MODE}\s+)?(?:Passenger\s+)?(?:[Ss]tation|Depot|Terminal|Stop|Platform)"
+TRANSIT_SUFFIX = re.compile(rf"\s+(?:{STATION}|(?:{MODE}|Transfer)\s+Cent(?:er|re)|Park (?:&|and) Ride)$")
+# what's left of e.g. Union Station, Tampa Union Station or Boston North Station isn't a place
+GENERIC = {"", "Main", "Terminal", "The"}
+GENERIC_LAST = {"Central", "East", "Lower", "North", "Penn", "Pennsylvania", "South", "Union", "Upper", "West"}
+PARENTHESIZED = re.compile(r"^(.*?)\s*\(([^)]*)\)$")
+# e.g. (S), (northbound), (Metrorail), (Jackson, Mississippi); others, like (Hyde Park), name the neighborhood
+QUALIFIER = re.compile(
+    r"^(?:[A-Z]{1,4}|.*[Bb]ound.*|.*,.*|.*/.*|.* Line|Metro\w*|Rail\w*|Auto Train|Park Train|Zoo Stop|Near|Far|under construction)$"
+)
+
+
+def without_transit_suffix(name):
+    """The name without trailing words saying it's a station, e.g. Back Bay for Back Bay Station, unless only a generic name is left."""
+    while (shorter := TRANSIT_SUFFIX.sub("", name)) != name and shorter not in GENERIC and shorter.split()[-1] not in GENERIC_LAST:
+        name = shorter
+    return name
+
+
 def neighborhood_name(name):
-    """The name's parts between dashes that aren't streets, or "" if all are."""
+    """
+    The name without a transit suffix or a qualifier in parentheses, keeping its parts between dashes or in parentheses that aren't
+    streets, or "" if all are.
+    """
+    if match := PARENTHESIZED.match(name):
+        name = match[1] if QUALIFIER.match(match[2]) else f"{match[1]} – {match[2]}"
+    name = without_transit_suffix(name)
     parts = DASH.split(name)
     kept = [part for part in parts if not STREET.search(part)]
     return name if len(kept) == len(parts) else "–".join(kept)
