@@ -62,13 +62,16 @@ def boardings(rows):
     """Daily boardings summed over the counts in each system's first row, with each unit's source, or None."""
     per_system = {}
     for header, label, data in rows:
-        if not (header in ("Passengers", "Traffic") and DATE.search(label) or label == "Passengers"):
+        if not (header in ("Passengers", "Traffic") and (DATE.search(label) or not label) or label == "Passengers"):
             continue
         found = []
         row = [(value, unit) for value, unit in counts(data) if value]
         # weekend counts are an alternative to weekday ones, when there are any
         if not all(WEEKEND.search(unit) for _, unit in row):
             row = [(value, unit) for value, unit in row if not WEEKEND.search(unit)]
+        # a row giving counts from several years gives the latest year's
+        years = [max(re.findall(r"(?:19|20)\d\d", " ".join(re.findall(r"\(([^()]*)\)", unit))), default="") for _, unit in row]
+        row = [c for c, year in zip(row, years, strict=True) if year in ("", max(years, default=""))]
         for value, unit in row:
             text = f"{label} {unit}"
             # a unit stated once for the row applies to counts that state none
@@ -101,20 +104,29 @@ def rows(html):
     # nested boxes' cells and line breaks would otherwise run into their neighbors' text
     for tag in table.find_all(["br", "tr", "th", "td"]):
         tag.insert_before(" ")
-    result, header = [], ""
+    result, header, first = [], "", False
     for tr in table.find_all("tr"):
         if tr.find_parent("table") is not table:
             continue
         cells = {}
         for cell in tr.find_all(["th", "td"], recursive=False):
             kind = next(
-                (c.removeprefix("infobox-") for c in cell.get("class", []) if c in ("infobox-header", "infobox-label", "infobox-data")),
+                (
+                    c.removeprefix("infobox-")
+                    for c in cell.get("class", [])
+                    if c in ("infobox-header", "infobox-label", "infobox-data", "infobox-full-data")
+                ),
                 None,
             )
             if kind:
                 cells[kind] = " ".join(cell.get_text().split())
         if "header" in cells:
-            header = cells["header"]
+            header, first = cells["header"], True
         elif "data" in cells:
             result.append((header, cells.get("label", ""), cells["data"]))
+        # a full-width cell is its header's data only as the first row under it, and not when it holds a subbox
+        elif first and cells.get("full-data") and not tr.find("table"):
+            result.append((header, "", cells["full-data"]))
+        if "header" not in cells and any(cells.values()):
+            first = False
     return result
