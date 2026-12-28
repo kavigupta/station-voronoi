@@ -82,7 +82,7 @@ def places(stations, squares):
     stations = stations.assign(kind=stations["mode"], importance=stations.boardings, place_id=stations.station_id.astype(str))
     squares = squares.assign(kind="square", importance=squares.views, place_id=squares.osm_type + "/" + squares.osm_id.astype(str))
     columns = ["kind", "place_id", "name", "lon", "lat", "importance"]
-    table = pd.concat([stations[columns], squares[columns]], ignore_index=True)
+    table = pd.concat([stations[columns], squares[columns]], ignore_index=True).astype(dict(lon=float, lat=float, importance=float))
     table["rank"] = table.kind.map(KINDS.index)
     return table.sort_values(["rank", "importance", "place_id"], ascending=[True, False, True]).reset_index(drop=True)
 
