@@ -10,13 +10,12 @@ from scipy.spatial import cKDTree
 
 from station_voronoi.spatial import EARTH_RADIUS, unit_xyz
 
-# a tract joins a place's neighborhood when at least SHARE of its area is within RADIUS of the place
+# a tract joins a station's neighborhood when at least SHARE of its area is within RADIUS of the station
 RADIUS = 1200
 SHARE = 0.5
 SAMPLES = 400
 SAME_NAME_METERS = 2000
-FIELDS = ["neighborhood_id", "name", "kind", "stations", "squares", "lon", "lat", "tracts", "geoids"]
-KINDS = ["rail", "bus", "square"]
+FIELDS = ["neighborhood_id", "name", "mode", "stations", "lon", "lat", "tracts", "geoids"]
 # St and Dr followed by a name are Saint and Doctor
 STREET = re.compile(
     r"\b(?:Street|St(?!\.? [A-Z])|Road|Rd|Avenue|Ave|Av|Boulevard|Blvd|Drive|Dr(?!\.? [A-Z])|Lane|Way|Place|Parkway|Highway)\b"
@@ -52,7 +51,7 @@ def sample(geom):
 
 
 def eligible(geoms, lon, lat):
-    """Pairs (tract, place) where the tract can join the place's neighborhood."""
+    """Pairs (tract, station) where the tract can join the station's neighborhood."""
     tree = cKDTree(unit_xyz(lon, lat))
     scale = np.radians(1) * EARTH_RADIUS
     result = []
@@ -78,18 +77,14 @@ def contiguous(members, start, neighbors):
     return seen
 
 
-def places(stations, squares):
-    """Stations and squares as one table, most important first: rail, then bus, then squares, then more boardings or views."""
-    stations = stations.assign(kind=stations["mode"], importance=stations.boardings, place_id=stations.station_id.astype(str))
-    squares = squares.assign(kind="square", importance=squares.views, place_id=squares.osm_type + "/" + squares.osm_id.astype(str))
-    columns = ["kind", "place_id", "name", "lon", "lat", "importance"]
-    table = pd.concat([stations[columns], squares[columns]], ignore_index=True).astype(dict(lon=float, lat=float, importance=float))
-    table["rank"] = table.kind.map(KINDS.index)
-    return table.sort_values(["rank", "importance", "place_id"], ascending=[True, False, True]).reset_index(drop=True)
+def ranking(stations):
+    """Stations sorted most important first: rail before bus, then more boardings."""
+    stations = stations.assign(rail=stations["mode"] == "rail")
+    return stations.sort_values(["rail", "boardings", "station_id"], ascending=[False, False, True]).reset_index(drop=True)
 
 
 def same_name(names, lon, lat):
-    """The place each one, in ranking order, merges into: the first earlier place with its name within SAME_NAME_METERS, or itself."""
+    """The station each one, in ranking order, merges into: the first earlier one with its name within SAME_NAME_METERS, or itself."""
     xyz = unit_xyz(lon, lat)
     tree = cKDTree(xyz)
     into = np.arange(len(names))
@@ -100,12 +95,12 @@ def same_name(names, lon, lat):
     return into
 
 
-def neighborhoods(table, tracts, edges):
+def neighborhoods(stations, tracts, edges):
     """
-    One row per distinct set of tracts: each place not named after a street gets its own tract and the eligible tracts connected to it,
-    unless it merges into a more important place of the same name.
+    One row per distinct set of tracts: each station not named after a street gets its own tract and the eligible tracts connected to
+    it, unless it merges into a more important station of the same name.
     """
-    table = table.assign(neighborhood=table.name.map(neighborhood_name))
+    table = ranking(stations).assign(neighborhood=lambda t: t.name.map(neighborhood_name))
     points = gpd.GeoDataFrame(table, geometry=gpd.points_from_xy(table.lon, table.lat), crs="EPSG:4326")
     inside = gpd.sjoin(points[table.neighborhood != ""], tracts[["geometry"]], predicate="within")
     inside = inside[~inside.index.duplicated()].sort_index()
@@ -132,9 +127,8 @@ def neighborhoods(table, tracts, edges):
         rows.append(
             dict(
                 name=" / ".join(dict.fromkeys(table.neighborhood[ps])),
-                kind=top.kind,
-                stations=" ".join(table.place_id[p] for p in ps if table.kind[p] != "square"),
-                squares=" ".join(table.place_id[p] for p in ps if table.kind[p] == "square"),
+                mode=top["mode"],
+                stations=" ".join(str(table.station_id[p]) for p in ps),
                 lon=round(top.lon, 6),
                 lat=round(top.lat, 6),
                 tracts=len(shape),
@@ -148,6 +142,5 @@ def neighborhoods(table, tracts, edges):
 
 def build(data_dir, tracts, edges):
     stations = pd.read_csv(os.path.join(data_dir, "stations.csv"), dtype={"wikidata": str})
-    squares = pd.read_csv(os.path.join(data_dir, "squares.csv"), dtype={"wikidata": str})
-    table = neighborhoods(places(stations, squares), tracts, edges)
+    table = neighborhoods(stations, tracts, edges)
     table.to_csv(os.path.join(data_dir, "neighborhoods.csv"), index=False, lineterminator="\n")

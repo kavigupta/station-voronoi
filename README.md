@@ -88,34 +88,22 @@ Covers the US and Puerto Rico.
   - `views`, `boardings`, `boardings_source`, `wikidata`: of its stop with the most views
   - `osm_ids`: space-separated `type/id`s
 
-### `station-voronoi fetch-squares`
-
-`squares.csv`: one row per OpenStreetMap place named after a square, e.g. `Davis Square`, `Uphams Corner`, `Cleveland Circle`.
-
-- Any `place` tag with a name ending in `Square`, `Corner` or `Circle`
-- Left out: `place=square` without a Wikidata item, which are mostly plazas and memorial intersections
-- Columns:
-  - `osm_type`, `osm_id`, `name`, `lon`, `lat`, `wikidata`
-  - `place`: OpenStreetMap `place` tag, e.g. `neighbourhood`, `hamlet`
-  - `views`: page views of its English Wikipedia article over the last 60 days, 0 without one
-
 ### `station-voronoi neighborhoods`
 
-`neighborhoods.csv`: one row per neighborhood. Every station and square gets one, and they overlap freely.
+`neighborhoods.csv`: one row per neighborhood. Every station gets one, and they overlap freely.
 
-- Name: the place's name without the parts between dashes that are streets, e.g. `Union Square` for `14th Street–Union Square`
-- Left out: places whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`, and places in no tract
-- Tracts: the place's own tract, plus each tract with at least half its area within 1.2 km of the place, kept only if connected to
-  the place's own tract through such tracts
+- Name: the station's name without the parts between dashes that are streets, e.g. `Union Square` for `14th Street–Union Square`
+- Left out: stations whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`, and stations in no tract
+- Tracts: the station's own tract, plus each tract with at least half its area within 1.2 km of the station, kept only if connected to
+  the station's own tract through such tracts
 - Merging, so these are one neighborhood:
-  - places within 2 km with the same name, e.g. Union Square station and Union Square: the less important one takes the other's tracts
-  - places with the identical set of tracts, e.g. Davis station and Davis Square
+  - stations within 2 km with the same name: the less important one takes the other's tracts
+  - stations with the identical set of tracts
 - Columns:
   - `neighborhood_id`
-  - `name`: its places' names joined with ` / `, most important first: rail, then bus, then squares, then more boardings or views
-  - `kind`: `rail`, `bus` or `square`, of its most important place
+  - `name`: its stations' names joined with ` / `, most important first: rail before bus, then more boardings
+  - `mode`: `rail` or `bus`, of its most important station
   - `stations`: space-separated `station_id`s
-  - `squares`: space-separated OpenStreetMap `type/id`s
-  - `lon`, `lat`: its most important place
+  - `lon`, `lat`: its most important station
   - `tracts`: number of tracts
   - `geoids`: space-separated 2020 census tracts
