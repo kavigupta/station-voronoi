@@ -88,31 +88,32 @@ Covers the US and Puerto Rico.
   - `views`, `boardings`, `boardings_source`, `wikidata`: of its stop with the most views
   - `osm_ids`: space-separated `type/id`s
 
-### `station-voronoi neighborhood-stations`
+### `station-voronoi fetch-squares`
 
-`neighborhood_stations.csv`: one row per station, saying whether it gets its own neighborhood.
+`squares.csv`: one row per OpenStreetMap place named after a square, e.g. `Davis Square`, `Uphams Corner`, `Cleveland Circle`.
 
-- Neighborhood name: the station's name without the parts between dashes that are streets, e.g. `Union Square` for `14th Street–Union Square`
-- Left out: stations whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`
-- Ranking: rail before bus, then more boardings
-- Merging: going down the ranking, keep each other station unless a kept station is
-  - in its tract: merge into that station
-  - otherwise within 2 km with the same neighborhood name: merge into that station
-  - otherwise within 600 m: merge into the closest such station
+- Any `place` tag with a name ending in `Square`, `Corner` or `Circle`
+- Left out: `place=square` without a Wikidata item, which are mostly plazas and memorial intersections
 - Columns:
-  - `station_id`, `name`
-  - `neighborhood`: neighborhood name, blank for `street name` and `in no tract`
-  - `geoid`: 2020 census tract, blank if outside every tract
-  - `merged_into`: winning `station_id`, or -1
-  - `merge_reason`: `same tract`, `same name`, `within 600 m`, `street name`, `in no tract`, or blank if kept
+  - `osm_type`, `osm_id`, `name`, `lon`, `lat`, `wikidata`
+  - `place`: OpenStreetMap `place` tag, e.g. `neighbourhood`, `hamlet`
+  - `views`: page views of its English Wikipedia article over the last 60 days, 0 without one
 
-### `station-voronoi assign`
+### `station-voronoi neighborhoods`
 
-`tract_stations.csv`: one row per tract with a station.
+`neighborhoods.csv`: one row per neighborhood. Every station and square gets one, and they overlap freely.
 
-- Each station kept in `neighborhood_stations.csv` gets its own tract
-- Any other tract goes to the closest station that has at least half the tract's area within 1.2 km
-  - distance is to the tract's closest point
-  - ties go to the higher-ranked station in `neighborhood-stations`
-- A tract that would be cut off from its station's shape goes to its next choice
-- Columns: `geoid`, `station_id`, `name` (the station's neighborhood name)
+- Name: the place's name without the parts between dashes that are streets, e.g. `Union Square` for `14th Street–Union Square`
+- Left out: places whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`, and places in no tract
+- Tracts: the place's own tract, plus each tract with at least half its area within 1.2 km of the place, kept only if connected to
+  the place's own tract through such tracts
+- Places with the identical set of tracts are one neighborhood, e.g. Davis station and Davis Square
+- Columns:
+  - `neighborhood_id`
+  - `name`: its places' names joined with ` / `, most important first: rail, then bus, then squares, then more boardings or views
+  - `kind`: `rail`, `bus` or `square`, of its most important place
+  - `stations`: space-separated `station_id`s
+  - `squares`: space-separated OpenStreetMap `type/id`s
+  - `lon`, `lat`: its most important place
+  - `tracts`: number of tracts
+  - `geoids`: space-separated 2020 census tracts
