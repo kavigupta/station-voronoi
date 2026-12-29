@@ -109,7 +109,7 @@ Covers the US and Puerto Rico.
   - stations with the identical set of tracts
 - Columns:
   - `neighborhood_id`
-  - `name`: its stations' names joined with ` / `, most important first: rail before bus, then more boardings
+  - `name`: its stations' names joined with ` / `, most important first: rail before bus, then more boardings, leaving out any name that appears as whole words in another (`Davis / Davis Square` becomes `Davis Square`)
   - `mode`: `rail` or `bus`, of its most important station
   - `stations`: space-separated `station_id`s
   - `lon`, `lat`: its most important station
