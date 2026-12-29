@@ -34,7 +34,7 @@ def test_neighborhoods_overlap_and_identical_ones_are_merged():
     tracts, edges = strips(*np.arange(-0.0025, 0.04, 0.005))
     rows = [("rail", 0, "A", 0.0, 100), ("bus", 1, "B", 0.03, 5000), ("bus", 2, "A Plaza", 0.0, 900), ("rail", 3, "C", 0.015, 10)]
     assert shapes(rows, tracts, edges) == [
-        ("A / A Plaza", "rail", "0 1 2"),
+        ("A Plaza", "rail", "0 1 2"),
         ("B", "bus", "4 5 6 7"),
         ("C", "rail", "1 2 3 4 5"),
     ]
@@ -85,3 +85,9 @@ def test_transit_suffixes_and_qualifiers_are_dropped():
         "103rd Street (Washington Heights)": "Washington Heights",
     }
     assert {name: neighborhoods.neighborhood_name(name) for name in expected} == expected
+
+
+def test_names_contained_in_another_are_left_out_of_joined_names():
+    assert neighborhoods.joined_name(["Davis", "Davis Square", "Davis"]) == "Davis Square"
+    assert neighborhoods.joined_name(["Park", "Parkside"]) == "Park / Parkside"
+    assert neighborhoods.joined_name(["Kendall", "MIT"]) == "Kendall / MIT"

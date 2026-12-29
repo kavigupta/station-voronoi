@@ -131,6 +131,12 @@ def same_name(names, lon, lat):
     return into
 
 
+def joined_name(names):
+    """The names joined by " / ", leaving out any that appears as whole words in another."""
+    names = list(dict.fromkeys(names))
+    return " / ".join(n for n in names if not any(m != n and re.search(rf"\b{re.escape(n)}\b", m) for m in names))
+
+
 def neighborhoods(stations, tracts, edges):
     """
     One row per distinct set of tracts: each station not named after a street gets its own tract and the eligible tracts connected to
@@ -162,7 +168,7 @@ def neighborhoods(stations, tracts, edges):
         top = table.loc[ps[0]]
         rows.append(
             dict(
-                name=" / ".join(dict.fromkeys(table.neighborhood[ps])),
+                name=joined_name(table.neighborhood[ps]),
                 mode=top["mode"],
                 stations=" ".join(str(table.station_id[p]) for p in ps),
                 lon=round(top.lon, 6),
