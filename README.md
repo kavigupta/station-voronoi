@@ -88,31 +88,30 @@ Covers the US and Puerto Rico.
   - `views`, `boardings`, `boardings_source`, `wikidata`: of its stop with the most views
   - `osm_ids`: space-separated `type/id`s
 
-### `station-voronoi neighborhood-stations`
+### `station-voronoi neighborhoods`
 
-`neighborhood_stations.csv`: one row per station, saying whether it gets its own neighborhood.
+`neighborhoods.csv`: one row per neighborhood. Every station gets one, and they overlap freely.
 
-- Neighborhood name: the station's name without the parts between dashes that are streets, e.g. `Union Square` for `14th Street–Union Square`
-- Left out: stations whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`
-- Ranking: rail before bus, then more boardings
-- Merging: going down the ranking, keep each other station unless a kept station is
-  - in its tract: merge into that station
-  - otherwise within 2 km with the same neighborhood name: merge into that station
-  - otherwise within 600 m: merge into the closest such station
+- Name: the station's name
+  - without words saying it's a station, e.g. `Back Bay` for `Back Bay Station`, `City Point` for `City Point Bus Terminal`
+  - without qualifiers in parentheses, e.g. `(S)`, `(northbound)`, `(Metrorail)`
+  - without the parts between dashes or in parentheses that are streets, e.g. `Union Square` for `14th Street–Union Square`,
+    `Washington Heights` for `103rd Street (Washington Heights)`
+- Left out:
+  - stations whose whole name is a street, e.g. `Buckeye/Central Ave`, `Canal Street`
+  - stations whose name only says it's a station, e.g. `Union Station`, `Tampa Union Station`, `North Station`, `Airport Terminal A`
+  - tourist and heritage railways, by words like `Railroad`, `Scenic` or `Trolley` left in the name
+  - stations in no tract
+- Tracts: the station's own tract, plus each tract with at least half its area within 1.2 km of the station, kept only if connected to
+  the station's own tract through such tracts
+- Merging, so these are one neighborhood:
+  - stations within 2 km with the same name, ignoring case and punctuation: the less important one takes the other's tracts
+  - stations with the identical set of tracts
 - Columns:
-  - `station_id`, `name`
-  - `neighborhood`: neighborhood name, blank for `street name` and `in no tract`
-  - `geoid`: 2020 census tract, blank if outside every tract
-  - `merged_into`: winning `station_id`, or -1
-  - `merge_reason`: `same tract`, `same name`, `within 600 m`, `street name`, `in no tract`, or blank if kept
-
-### `station-voronoi assign`
-
-`tract_stations.csv`: one row per tract with a station.
-
-- Each station kept in `neighborhood_stations.csv` gets its own tract
-- Any other tract goes to the closest station that has at least half the tract's area within 1.2 km
-  - distance is to the tract's closest point
-  - ties go to the higher-ranked station in `neighborhood-stations`
-- A tract that would be cut off from its station's shape goes to its next choice
-- Columns: `geoid`, `station_id`, `name` (the station's neighborhood name)
+  - `neighborhood_id`
+  - `name`: its stations' names joined with ` / `, most important first: rail before bus, then more boardings, leaving out any name that appears as whole words in another (`Davis / Davis Square` becomes `Davis Square`)
+  - `mode`: `rail` or `bus`, of its most important station
+  - `stations`: space-separated `station_id`s
+  - `lon`, `lat`: its most important station
+  - `tracts`: number of tracts
+  - `geoids`: space-separated 2020 census tracts
