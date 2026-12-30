@@ -48,6 +48,13 @@ def test_stations_with_the_same_name_merge_nearby_only():
     assert sorted(zip(out.stations, out.geoids, strict=True)) == [("0 1", "1 2 3 4 5"), ("2", "5 6 7")]
 
 
+def test_names_differing_in_punctuation_merge():
+    tracts, edges = strips(*np.arange(-0.0025, 0.04, 0.005))
+    rows = [("rail", 0, "Packard's Corner", 0.015, 10), ("rail", 1, "Packards Corner", 0.02, 5)]
+    out = neighborhoods.neighborhoods(table(rows), tracts, edges)
+    assert list(zip(out.name, out.stations, strict=True)) == [("Packard's Corner", "0 1")]
+
+
 def test_tracts_cut_off_from_the_station_are_left_out():
     tracts, _ = strips(*np.arange(-0.0025, 0.02, 0.005))
     assert shapes([("rail", 0, "A", 0.0, 1)], tracts, [(0, 1), (2, 3)]) == [("A", "rail", "0 1")]

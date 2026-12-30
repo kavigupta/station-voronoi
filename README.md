@@ -105,7 +105,7 @@ Covers the US and Puerto Rico.
 - Tracts: the station's own tract, plus each tract with at least half its area within 1.2 km of the station, kept only if connected to
   the station's own tract through such tracts
 - Merging, so these are one neighborhood:
-  - stations within 2 km with the same name: the less important one takes the other's tracts
+  - stations within 2 km with the same name, ignoring case and punctuation: the less important one takes the other's tracts
   - stations with the identical set of tracts
 - Columns:
   - `neighborhood_id`

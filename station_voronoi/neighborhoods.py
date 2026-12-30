@@ -119,8 +119,16 @@ def ranking(stations):
     return stations.sort_values(["rail", "boardings", "station_id"], ascending=[False, False, True]).reset_index(drop=True)
 
 
+def name_key(name):
+    return re.sub(r"[^\w\s]", "", name).casefold()
+
+
 def same_name(names, lon, lat):
-    """The station each one, in ranking order, merges into: the first earlier one with its name within SAME_NAME_METERS, or itself."""
+    """
+    The station each one, in ranking order, merges into: the first earlier one with its name, ignoring case and punctuation, within
+    SAME_NAME_METERS, or itself.
+    """
+    names = [name_key(n) for n in names]
     xyz = unit_xyz(lon, lat)
     tree = cKDTree(xyz)
     into = np.arange(len(names))
@@ -132,8 +140,11 @@ def same_name(names, lon, lat):
 
 
 def joined_name(names):
-    """The names joined by " / ", leaving out any that appears as whole words in another."""
-    names = list(dict.fromkeys(names))
+    """The names joined by " / ", leaving out repeats ignoring case and punctuation and any that appears as whole words in another."""
+    first = {}
+    for n in names:
+        first.setdefault(name_key(n), n)
+    names = list(first.values())
     return " / ".join(n for n in names if not any(m != n and re.search(rf"\b{re.escape(n)}\b", m) for m in names))
 
 
